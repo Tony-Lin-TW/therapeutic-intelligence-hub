@@ -1,0 +1,287 @@
+area: oncology
+area_label: Oncology
+group: Sarcoma and connective tissue tumors
+diseases:
+  - id: sts
+    name: Soft tissue sarcoma
+    also_known_as:
+      - leiomyosarcoma
+      - liposarcoma
+      - synovial sarcoma
+    search_terms:
+      - soft tissue sarcoma
+    overview: More than 70 subtypes grouped under one name. Expert pathology review changes the diagnosis in a meaningful
+      share of cases, and care in sarcoma centers improves survival.
+    workup:
+      - Core needle biopsy planned with the surgeon
+      - expert pathology with FISH/NGS for fusions
+      - MRI of primary
+      - chest CT
+      - HLA and MAGE-A4 for synovial sarcoma
+    guidelines:
+      - society: ESMO
+        topic: Soft tissue and visceral sarcomas (ESMO-EURACAN)
+        year: null
+      - society: NCCN
+        topic: Soft Tissue Sarcoma
+        year: null
+      - society: UK
+        topic: British Sarcoma Group guidelines
+        year: null
+    where_guidelines_differ: 'Perioperative chemotherapy is the main controversy: offered selectively in Europe
+      for high-risk limb sarcoma and less uniformly in the US.'
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: sts-01
+        stage: Localized
+        line: Surgery
+        population: Limb or trunk, intermediate/high grade
+        first_choice:
+          - Wide excision + pre- or postoperative radiotherapy
+        alternatives:
+          - Neoadjuvant doxorubicin-ifosfamide in high-risk patients
+        evidence:
+          - ISG-STS 1001
+          - O'Sullivan NCIC
+        fda_dates: []
+        key_point: 'Preoperative radiotherapy: more wound problems, less late fibrosis.'
+      - id: sts-02
+        stage: Localized
+        line: Retroperitoneal
+        population: Resectable
+        first_choice:
+          - En bloc resection in a sarcoma center
+        alternatives:
+          - Preoperative radiotherapy for liposarcoma in selected cases
+        evidence:
+          - STRASS
+        fda_dates: []
+        key_point: First operation is the best chance of cure.
+      - id: sts-03
+        stage: Metastatic
+        line: 1st line
+        population: Most subtypes
+        first_choice:
+          - Doxorubicin
+        alternatives:
+          - Doxorubicin + ifosfamide if response is needed
+          - Doxorubicin + trabectedin for leiomyosarcoma
+        evidence:
+          - EORTC 62012
+          - LMS-04
+        fda_dates: []
+        key_point: LMS-04 improved survival in leiomyosarcoma.
+      - id: sts-04
+        stage: Metastatic
+        line: 2nd line
+        population: Liposarcoma or leiomyosarcoma
+        first_choice:
+          - Trabectedin
+          - Eribulin (liposarcoma)
+        alternatives:
+          - Gemcitabine-docetaxel
+          - Pazopanib (not liposarcoma)
+        evidence:
+          - ET743-SAR-3007
+          - PALETTE
+        fda_dates: []
+        key_point: Match drug to histology.
+      - id: sts-05
+        stage: Metastatic
+        line: Later line
+        population: Synovial sarcoma, MAGE-A4-positive, eligible HLA
+        first_choice:
+          - Afamitresgene autoleucel (TCR-T)
+        alternatives:
+          - Ifosfamide
+          - Pazopanib
+        evidence:
+          - SPEARHEAD-1
+        fda_dates: []
+        key_point: First engineered T-cell therapy approved for a solid tumor.
+      - id: sts-06
+        stage: Metastatic
+        line: Subtype-specific
+        population: ASPS, PEComa, angiosarcoma, NTRK fusion
+        first_choice:
+          - Atezolizumab (ASPS)
+          - nab-Sirolimus (PEComa)
+          - Paclitaxel (angiosarcoma)
+          - TRK inhibitor (NTRK)
+        alternatives:
+          - Clinical trial
+        evidence:
+          - AMPECT
+          - ML39345
+        fda_dates: []
+        key_point: Subtype diagnosis drives choice.
+  - id: desmoid-tgct
+    name: Desmoid tumor and tenosynovial giant cell tumor
+    also_known_as:
+      - aggressive fibromatosis
+      - TGCT
+      - CSF1R
+    search_terms:
+      - desmoid tumor
+      - desmoid fibromatosis
+      - tenosynovial giant cell tumor
+    overview: Two locally aggressive, non-metastasizing tumors where function and symptoms matter more than size.
+    workup:
+      - 'Desmoid: CTNNB1/APC mutation and colonoscopy if APC'
+      - 'TGCT: MRI, joint function'
+    guidelines:
+      - society: Desmoid Tumor Working Group
+        topic: Global consensus on desmoid management
+        year: null
+      - society: NCCN
+        topic: Soft Tissue Sarcoma
+        year: null
+      - society: ESMO
+        topic: Soft tissue and visceral sarcomas
+        year: null
+    where_guidelines_differ: Surgery is no longer the first step for most desmoids.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: desmoid-tgct-01
+        stage: Desmoid
+        line: Initial
+        population: Newly diagnosed
+        first_choice:
+          - Active surveillance
+        alternatives:
+          - Early treatment for critical sites
+        evidence:
+          - Prospective observational studies
+        fda_dates: []
+        key_point: Many stabilize or regress spontaneously.
+      - id: desmoid-tgct-02
+        stage: Desmoid
+        line: Systemic
+        population: Progressing or symptomatic
+        first_choice:
+          - Nirogacestat
+          - Sorafenib
+        alternatives:
+          - Methotrexate-vinblastine
+          - Liposomal doxorubicin
+        evidence:
+          - DeFi
+          - Alliance A091105
+        fda_dates: []
+        key_point: Nirogacestat can cause ovarian dysfunction.
+      - id: desmoid-tgct-03
+        stage: TGCT
+        line: Systemic
+        population: Symptomatic, surgery likely to cause morbidity
+        first_choice:
+          - Pimicotinib
+          - Vimseltinib
+        alternatives:
+          - Pexidartinib under restricted access where still available
+        evidence:
+          - MANEUVER
+          - MOTION
+        fda_dates:
+          - '2025-02-14'
+          - '2026-11-13'
+        key_point: CSF1R inhibitors relieve pain and stiffness. Expect periorbital edema and raised CK.
+  - id: bone-sarcoma
+    name: Osteosarcoma, Ewing sarcoma and giant cell tumor of bone
+    also_known_as:
+      - bone sarcoma
+    search_terms:
+      - osteosarcoma
+      - Ewing sarcoma
+      - bone sarcoma
+    overview: Bone sarcomas peak in adolescence. Multi-agent chemotherapy converted them from mostly fatal to mostly
+      curable when localized.
+    workup:
+      - MRI of the whole bone
+      - chest CT
+      - biopsy in a specialist center
+      - EWSR1 fusion
+      - fertility preservation
+      - echocardiography
+    guidelines:
+      - society: ESMO
+        topic: Bone sarcomas (ESMO-EURACAN-GENTURIS-ERN PaedCan)
+        year: null
+      - society: NCCN
+        topic: Bone Cancer
+        year: null
+    where_guidelines_differ: Agreement is strong on first-line chemotherapy; relapse regimens vary.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: bone-sarcoma-01
+        stage: Osteosarcoma
+        line: Localized
+        population: Up to age 40
+        first_choice:
+          - Methotrexate, doxorubicin, cisplatin (MAP) before and after surgery
+        alternatives:
+          - Doxorubicin-cisplatin in older adults
+        evidence:
+          - EURAMOS-1
+        fda_dates: []
+        key_point: Do not intensify chemotherapy for poor necrosis; no benefit shown.
+      - id: bone-sarcoma-02
+        stage: Osteosarcoma
+        line: Relapsed
+        population: Lung or bone relapse
+        first_choice:
+          - Resection of all metastases
+        alternatives:
+          - Regorafenib or cabozantinib
+          - High-dose ifosfamide
+        evidence:
+          - REGOBONE
+          - CABONE
+        fda_dates: []
+        key_point: Surgery is needed for cure.
+      - id: bone-sarcoma-03
+        stage: Ewing sarcoma
+        line: 1st line
+        population: Localized or metastatic
+        first_choice:
+          - VDC/IE every 2 weeks with surgery and/or radiotherapy
+        alternatives:
+          - Consolidation by response
+        evidence:
+          - EE2012
+          - AEWS0031
+        fda_dates: []
+        key_point: Interval compression improves survival.
+      - id: bone-sarcoma-04
+        stage: Ewing sarcoma
+        line: Relapsed
+        population: Recurrent or refractory
+        first_choice:
+          - High-dose ifosfamide
+        alternatives:
+          - Topotecan-cyclophosphamide
+          - Irinotecan-temozolomide
+        evidence:
+          - rEECur
+        fda_dates: []
+        key_point: Time to relapse is the main prognostic factor.
+      - id: bone-sarcoma-05
+        stage: Giant cell tumor of bone
+        line: Systemic
+        population: Unresectable or morbid surgery
+        first_choice:
+          - Denosumab
+        alternatives:
+          - Curettage or resection
+        evidence:
+          - Phase 2 denosumab
+        fda_dates: []
+        key_point: Rebound growth and hypercalcemia after stopping.

@@ -1,0 +1,430 @@
+area: oncology
+area_label: Oncology
+group: Head, neck and thyroid oncology
+diseases:
+  - id: hnscc
+    name: Head and neck squamous cell carcinoma
+    also_known_as:
+      - HNSCC
+      - oropharynx
+      - HPV
+      - larynx
+    search_terms:
+      - head and neck squamous cell carcinoma
+      - head and neck cancer
+    overview: Tobacco/alcohol-related and HPV-related cancers behave differently. Treatment aims for cure while
+      keeping speech and swallowing.
+    workup:
+      - p16/HPV for oropharynx
+      - PD-L1 CPS
+      - MRI/CT and PET-CT
+      - dental, nutrition and swallowing assessment
+      - hearing and renal function before cisplatin
+    guidelines:
+      - society: ESMO
+        topic: Squamous cell carcinoma of the head and neck (EHNS-ESMO-ESTRO)
+        year: null
+      - society: NCCN
+        topic: Head and Neck Cancers
+        year: null
+      - society: ASCO
+        topic: Head and neck cancer guidelines
+        year: null
+    where_guidelines_differ: Perioperative pembrolizumab is accepted for resectable disease, but its fit in centers
+      that favor definitive chemoradiotherapy is debated. De-escalation for HPV-positive disease remains experimental.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: hnscc-01
+        stage: Early
+        line: Local
+        population: Stage I–II
+        first_choice:
+          - Surgery or radiotherapy alone
+        alternatives:
+          - Transoral surgery for oropharynx
+        evidence:
+          - Standard practice
+        fda_dates: []
+        key_point: Single-modality treatment where possible.
+      - id: hnscc-02
+        stage: Locally advanced
+        line: Perioperative
+        population: Resectable, PD-L1 CPS 1 or higher
+        first_choice:
+          - Neoadjuvant and adjuvant pembrolizumab with surgery and risk-adapted (chemo)radiotherapy
+        alternatives:
+          - Surgery then radiotherapy with cisplatin for ENE or positive margins
+        evidence:
+          - KEYNOTE-689
+          - NIVOPOSTOP
+        fda_dates: []
+        key_point: Do not delay surgery.
+      - id: hnscc-03
+        stage: Locally advanced
+        line: Definitive
+        population: Unresectable or organ preservation
+        first_choice:
+          - High-dose or weekly cisplatin + radiotherapy
+        alternatives:
+          - Cetuximab, docetaxel or carboplatin-5FU + radiotherapy if cisplatin-ineligible
+        evidence:
+          - MACH-NC
+          - NRG-HN004
+        fda_dates: []
+        key_point: Adding PD-(L)1 to definitive chemoradiotherapy did not improve outcomes in major trials.
+      - id: hnscc-04
+        stage: Recurrent or metastatic
+        line: 1st line
+        population: PD-L1 CPS 1 or higher
+        first_choice:
+          - Pembrolizumab, with platinum-5FU if rapid response is needed
+        alternatives:
+          - Cetuximab + platinum-5FU or taxane
+        evidence:
+          - KEYNOTE-048
+        fda_dates: []
+        key_point: Monotherapy is most effective at CPS 20 or higher.
+      - id: hnscc-05
+        stage: Recurrent or metastatic
+        line: 2nd line
+        population: After platinum and PD-(L)1 therapy, excluding HPV-positive oropharynx
+        first_choice:
+          - Subcutaneous amivantamab
+        alternatives:
+          - Cetuximab with or without taxane
+          - Methotrexate
+        evidence:
+          - OrigAMI-4
+        fda_dates:
+          - '2026-11-05'
+        key_point: Accelerated approval. EGFR/MET bispecific; expect skin and nail toxicity.
+      - id: hnscc-06
+        stage: Recurrent or metastatic
+        line: 2nd line
+        population: No prior immunotherapy
+        first_choice:
+          - Nivolumab or pembrolizumab
+        alternatives:
+          - Cetuximab + taxane
+        evidence:
+          - CheckMate 141
+          - KEYNOTE-040
+        fda_dates: []
+        key_point: Consider salvage surgery or re-irradiation first.
+  - id: npc
+    name: Nasopharyngeal carcinoma
+    also_known_as:
+      - EBV
+      - NPC
+    search_terms:
+      - nasopharyngeal carcinoma
+    overview: An EBV-associated cancer common in southern China, Taiwan and Southeast Asia. It is highly sensitive
+      to radiotherapy and chemotherapy.
+    workup:
+      - Plasma EBV DNA before and after treatment
+      - MRI of the nasopharynx and neck
+      - PET-CT
+      - audiometry
+      - dental care
+    guidelines:
+      - society: ESMO
+        topic: Nasopharyngeal carcinoma (with EURACAN)
+        year: null
+      - society: CSCO
+        topic: Nasopharyngeal carcinoma
+        year: null
+      - society: ASCO
+        topic: Chemoradiotherapy for stage II–IVA NPC (with CSCO)
+        year: null
+      - society: NCCN
+        topic: Head and Neck Cancers
+        year: null
+    where_guidelines_differ: Asian guidelines integrate PD-1 inhibitors into curative treatment earlier than Western
+      ones.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: npc-01
+        stage: Early
+        line: Radiotherapy
+        population: Stage I
+        first_choice:
+          - Intensity-modulated radiotherapy
+        alternatives:
+          - Add chemotherapy for bulky stage II
+        evidence:
+          - IMRT series
+        fda_dates: []
+        key_point: Protect salivary glands.
+      - id: npc-02
+        stage: Locally advanced
+        line: Definitive
+        population: Stage III–IVA
+        first_choice:
+          - Gemcitabine-cisplatin induction, then cisplatin chemoradiotherapy
+        alternatives:
+          - Add PD-1 inhibitor
+          - Metronomic capecitabine as adjuvant
+        evidence:
+          - GP induction trial
+          - CONTINUUM
+        fda_dates: []
+        key_point: EBV DNA after treatment predicts relapse.
+      - id: npc-03
+        stage: Recurrent or metastatic
+        line: 1st line
+        population: Untreated
+        first_choice:
+          - Gemcitabine-cisplatin + PD-1 inhibitor (toripalimab, penpulimab, tislelizumab or camrelizumab by region)
+        alternatives:
+          - Local therapy to limited metastases
+        evidence:
+          - JUPITER-02
+          - RATIONALE-309
+          - CAPTAIN-1st
+        fda_dates:
+          - '2025-04-23'
+        key_point: Locoregional radiotherapy helps in de novo metastatic disease.
+      - id: npc-04
+        stage: Recurrent or metastatic
+        line: 2nd line
+        population: After platinum
+        first_choice:
+          - PD-1 inhibitor if not used
+        alternatives:
+          - Capecitabine, docetaxel or gemcitabine
+        evidence:
+          - POLARIS-02
+        fda_dates: []
+        key_point: Endoscopic surgery for small local recurrence.
+  - id: dtc
+    name: Differentiated thyroid cancer
+    also_known_as:
+      - papillary
+      - follicular
+      - oncocytic
+      - radioiodine
+    search_terms:
+      - differentiated thyroid cancer
+      - thyroid cancer
+    overview: Most differentiated thyroid cancers have an excellent outlook. The current emphasis is on avoiding
+      overtreatment, and reserving kinase inhibitors for progressive radioiodine-refractory disease.
+    workup:
+      - Neck ultrasound and FNA
+      - thyroglobulin with antibodies
+      - TSH
+      - molecular testing (BRAF, RET, NTRK, ALK) in advanced disease
+    guidelines:
+      - society: ATA
+        topic: Adult differentiated thyroid cancer
+        year: 2025
+      - society: ESMO
+        topic: Thyroid cancer
+        year: null
+      - society: NCCN
+        topic: Thyroid Carcinoma
+        year: null
+    where_guidelines_differ: The 2025 ATA guideline further supports lobectomy, selective radioiodine and active
+      surveillance, in line with long Japanese experience.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: dtc-01
+        stage: Localized
+        line: Low risk
+        population: Papillary, up to 1 cm, no high-risk features
+        first_choice:
+          - Active surveillance
+          - Lobectomy
+        alternatives:
+          - Thermal ablation in expert centers
+        evidence:
+          - Kuma Hospital cohort
+        fda_dates: []
+        key_point: Surgery is not urgent for microcarcinoma.
+      - id: dtc-02
+        stage: Localized
+        line: Surgery
+        population: 1–4 cm, no extrathyroidal extension
+        first_choice:
+          - Lobectomy or total thyroidectomy
+        alternatives:
+          - Completion thyroidectomy if high-risk pathology
+        evidence:
+          - Cohort data
+        fda_dates: []
+        key_point: Discuss lifelong hormone replacement.
+      - id: dtc-03
+        stage: Postoperative
+        line: Radioiodine
+        population: High or selected intermediate risk
+        first_choice:
+          - Radioactive iodine
+        alternatives:
+          - No radioiodine in low risk
+        evidence:
+          - ESTIMABL2
+          - IoN
+        fda_dates: []
+        key_point: Response-adapted follow-up by thyroglobulin.
+      - id: dtc-04
+        stage: Advanced
+        line: Radioiodine-refractory
+        population: Progressive or symptomatic
+        first_choice:
+          - Lenvatinib
+        alternatives:
+          - Sorafenib
+          - Selpercatinib (RET), TRK inhibitors (NTRK)
+          - Cabozantinib after VEGFR therapy
+        evidence:
+          - SELECT
+          - DECISION
+          - COSMIC-311
+        fda_dates: []
+        key_point: Observe indolent disease, since treatment toxicity is considerable.
+  - id: mtc
+    name: Medullary thyroid cancer
+    also_known_as:
+      - MTC
+      - RET
+      - MEN2
+      - calcitonin
+    search_terms:
+      - medullary thyroid cancer
+      - medullary thyroid carcinoma
+    overview: Arises from C cells. About a quarter are hereditary through germline RET mutations.
+    workup:
+      - Calcitonin and CEA
+      - germline RET for all
+      - somatic RET/RAS
+      - exclude pheochromocytoma before surgery
+    guidelines:
+      - society: ATA
+        topic: Medullary thyroid carcinoma
+        year: null
+      - society: ESMO
+        topic: Thyroid cancer
+        year: null
+      - society: NCCN
+        topic: Thyroid Carcinoma
+        year: null
+    where_guidelines_differ: Agreement is high; timing of prophylactic thyroidectomy depends on the RET codon.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: mtc-01
+        stage: Localized
+        line: Surgery
+        population: Any
+        first_choice:
+          - Total thyroidectomy + central neck dissection
+        alternatives:
+          - Prophylactic thyroidectomy in RET carriers
+        evidence:
+          - ATA risk levels
+        fda_dates: []
+        key_point: Levothyroxine replacement without TSH suppression.
+      - id: mtc-02
+        stage: Advanced
+        line: 1st line
+        population: RET-mutated, progressive
+        first_choice:
+          - Selpercatinib
+        alternatives:
+          - Pralsetinib where available
+        evidence:
+          - LIBRETTO-531
+        fda_dates: []
+        key_point: Superior PFS and tolerability to older TKIs.
+      - id: mtc-03
+        stage: Advanced
+        line: 1st line
+        population: RET wild-type, progressive
+        first_choice:
+          - Cabozantinib
+          - Vandetanib
+        alternatives:
+          - Clinical trial
+        evidence:
+          - EXAM
+          - ZETA
+        fda_dates: []
+        key_point: QTc monitoring with vandetanib.
+  - id: atc
+    name: Anaplastic thyroid cancer
+    also_known_as:
+      - ATC
+      - BRAF V600E
+    search_terms:
+      - anaplastic thyroid cancer
+    overview: A medical emergency and one of the most lethal cancers, although BRAF-directed therapy has improved
+      outcomes.
+    workup:
+      - Rapid BRAF V600E IHC and NGS
+      - airway assessment
+      - PET-CT
+      - early goals-of-care discussion
+    guidelines:
+      - society: ATA
+        topic: Anaplastic thyroid cancer
+        year: null
+      - society: NCCN
+        topic: Thyroid Carcinoma
+        year: null
+      - society: ESMO
+        topic: Thyroid cancer
+        year: null
+    where_guidelines_differ: 'Consensus on speed: molecular results within days, not weeks.'
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: atc-01
+        stage: Any stage
+        line: 1st line
+        population: BRAF V600E
+        first_choice:
+          - Dabrafenib + trametinib, often with pembrolizumab, then surgery if response
+        alternatives:
+          - Surgery first for IVA
+        evidence:
+          - ROAR
+        fda_dates: []
+        key_point: Neoadjuvant approach has the best reported survival.
+      - id: atc-02
+        stage: Localized
+        line: Multimodal
+        population: BRAF wild-type, resectable
+        first_choice:
+          - Surgery + chemoradiotherapy
+        alternatives:
+          - Hypofractionated radiotherapy
+        evidence:
+          - Cohort data
+        fda_dates: []
+        key_point: Decide airway management before crisis.
+      - id: atc-03
+        stage: Metastatic
+        line: Systemic
+        population: BRAF wild-type
+        first_choice:
+          - Clinical trial
+          - Taxane-platinum
+        alternatives:
+          - RET or NTRK inhibitor if fusion
+          - Lenvatinib + pembrolizumab
+        evidence:
+          - ATLEP
+        fda_dates: []
+        key_point: Offer hospice-based care early if chosen.

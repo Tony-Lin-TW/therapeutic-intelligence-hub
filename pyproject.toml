@@ -1,0 +1,23 @@
+[project]
+name = "therapeutic-intelligence-hub"
+version = "2.0.0"
+description = "Open reference of treatment pathways, guidelines, trials and new approvals"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 200
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "C4", "SIM"]
+ignore = ["S311", "SIM105"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S"]
+"hub/sources.py" = ["S314"]
+"hub/database.py" = ["S608"]
+"app/views/*" = ["E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

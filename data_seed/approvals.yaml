@@ -1,0 +1,1353 @@
+# Checked against the FDA lists named in "source" on 2026-12-25. Uses are paraphrased.
+- date: '2026-12-21'
+  brand: Zenddmya
+  generic: anitocabtagene autoleucel
+  use: Relapsed/refractory multiple myeloma after 3 or more prior lines (accelerated)
+  disease: myeloma
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-12-18'
+  brand: Lohypto
+  generic: lorundrostat
+  use: Hypertension, add-on therapy
+  disease: hypertension
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-12-17'
+  brand: Glemway
+  generic: semaglutide and cagrilintide
+  use: Weight management in adults with obesity or overweight
+  disease: obesity
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-12-14'
+  brand: Khondaya
+  generic: ianalumab
+  use: Severe Sjögren disease
+  disease: sjogren-myositis
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-12-10'
+  brand: Talvey
+  generic: talquetamab
+  use: With daratumumab, with or without pomalidomide, relapsed/refractory myeloma after 1 or more lines
+  disease: myeloma
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-12-10'
+  brand: Tecvayli
+  generic: teclistamab
+  use: Monotherapy in earlier-line relapsed/refractory myeloma
+  disease: myeloma
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-12-03'
+  brand: Velexbru
+  generic: tirabrutinib
+  use: Relapsed/refractory primary CNS lymphoma (accelerated)
+  disease: pcnsl
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-11-24'
+  brand: Ekitna
+  generic: bezuclastinib
+  use: Advanced GIST with sunitinib after imatinib
+  disease: gist
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-11-23'
+  brand: Wilserdly
+  generic: giredestrant
+  use: Adjuvant ER-positive, HER2-negative breast cancer, intermediate to high risk
+  disease: breast-hr
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-11-23'
+  brand: Welgemda
+  generic: ribitol
+  use: Limb-girdle muscular dystrophy type 2I/R9
+  disease: dmd
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-11-18'
+  brand: Livsayis
+  generic: cemdisiran
+  use: AChR antibody-positive generalized myasthenia gravis
+  disease: mg
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-11-18'
+  brand: Infilbray
+  generic: venglustat
+  use: Neurological symptoms of type 3 Gaucher disease
+  disease: lysosomal
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-11-17'
+  brand: Lembaz
+  generic: adrabetadex
+  use: Severe Niemann-Pick disease type C
+  disease: lysosomal
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-11-17'
+  brand: Nelkarmi
+  generic: neladalkib
+  use: ALK-positive NSCLC after prior ALK therapy (accelerated)
+  disease: nsclc-met
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-11-16'
+  brand: Wilserdly
+  generic: giredestrant
+  use: With everolimus, ESR1-mutated advanced breast cancer
+  disease: breast-hr
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-11-13'
+  brand: Imfinzi + Padcev
+  generic: durvalumab + enfortumab vedotin
+  use: Perioperative muscle-invasive bladder cancer, cisplatin-ineligible
+  disease: urothelial
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-11-13'
+  brand: Klygefa
+  generic: gefurulimab
+  use: AChR antibody-positive generalized myasthenia gravis
+  disease: mg
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-11-13'
+  brand: Pimjetmi
+  generic: pimicotinib
+  use: Symptomatic tenosynovial giant cell tumor
+  disease: desmoid-tgct
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-11-09'
+  brand: Sunharbo
+  generic: asundexian
+  use: Stroke risk reduction after ischemic stroke or high-risk TIA
+  disease: stroke
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-11-05'
+  brand: Rybrevant SC
+  generic: amivantamab and hyaluronidase
+  use: Recurrent/metastatic head and neck cancer after platinum and PD-(L)1 therapy (accelerated)
+  disease: hnscc
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-10-26'
+  brand: Talzenna
+  generic: talazoparib
+  use: With enzalutamide, HRR-mutated metastatic hormone-sensitive prostate cancer
+  disease: prostate-adv
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-10-22'
+  brand: Keytruda
+  generic: pembrolizumab
+  use: TMB-high (13 or more mut/Mb) solid tumors, traditional approval with revised indication
+  disease: tumor-agnostic
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-10-20'
+  brand: Hibsago
+  generic: bepirovirsen
+  use: Chronic hepatitis B without cirrhosis
+  disease: viral-hepatitis
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-10-19'
+  brand: Jemperli
+  generic: dostarlimab
+  use: dMMR locally advanced rectal cancer (accelerated)
+  disease: rectal
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-10-14'
+  brand: Anktiva
+  generic: nogapendekin alfa inbakicept
+  use: With BCG, BCG-unresponsive bladder cancer, expanded to papillary-only disease
+  disease: urothelial
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-10-09'
+  brand: Hovilpri
+  generic: pritelivir
+  use: Herpes simplex lesions in immunocompromised adults
+  disease: herpes-cmv
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-10-08'
+  brand: Tecentriq
+  generic: atezolizumab
+  use: With chemotherapy, adjuvant stage III dMMR colon cancer
+  disease: colon-early
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-10-07'
+  brand: Tukysa
+  generic: tucatinib
+  use: With trastuzumab and pertuzumab, maintenance HER2-positive metastatic breast cancer
+  disease: breast-her2
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-10-02'
+  brand: Jaypirca
+  generic: pirtobrutinib
+  use: Previously untreated CLL/SLL without 17p deletion
+  disease: cll
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-09-28'
+  brand: Emcitate
+  generic: tiratricol
+  use: Peripheral thyrotoxicosis in MCT8 deficiency
+  disease: metabolic-inborn
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-09-25'
+  brand: Gazyva
+  generic: obinutuzumab
+  use: Relapsing or steroid-dependent childhood nephrotic syndrome
+  disease: nephrotic
+  agency: FDA
+  source: FDA breakthrough therapy approvals 2026
+  url: https://www.fda.gov/media/196974/download
+- date: '2026-09-25'
+  brand: Atebrioz
+  generic: zilurgisertib
+  use: Fibrodysplasia ossificans progressiva
+  disease: bone-growth
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-09-25'
+  brand: Juvmo
+  generic: tavapadon
+  use: Parkinson disease
+  disease: parkinson
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-09-24'
+  brand: Welireg
+  generic: belzutifan
+  use: With lenvatinib, clear cell renal cancer after PD-(L)1 therapy
+  disease: rcc
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-09-23'
+  brand: Lyrfigtu
+  generic: lirafugratinib
+  use: Previously treated FGFR2-rearranged cholangiocarcinoma
+  disease: btc
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-09-23'
+  brand: Onswik
+  generic: insulin efsitora alfa
+  use: Type 2 diabetes, once-weekly basal insulin
+  disease: t2d
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-09-18'
+  brand: Inluriyo
+  generic: imlunestrant
+  use: With abemaciclib, ESR1-mutated advanced breast cancer
+  disease: breast-hr
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-09-11'
+  brand: Pixclara
+  generic: floretyrosine F 18
+  use: PET imaging to separate recurrent glioma from treatment effect
+  disease: gbm
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-09-11'
+  brand: Isembyld
+  generic: apitegromab
+  use: Spinal muscular atrophy on SMN2-targeted therapy
+  disease: sma
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-09-09'
+  brand: Hyrnuo
+  generic: sevabertinib
+  use: HER2-mutant non-squamous NSCLC, broadened use (accelerated)
+  disease: nsclc-met
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-09-04'
+  brand: Etcamah
+  generic: camizestrant
+  use: With a CDK4/6 inhibitor for emergent ESR1 mutation in advanced breast cancer (accelerated)
+  disease: breast-hr
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-09-03'
+  brand: Zanvastro
+  generic: zilganersen
+  use: Alexander disease
+  disease: leukodystrophy-neuro
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-08-28'
+  brand: Mimrylo
+  generic: rusfertide
+  use: Erythrocytosis in polycythemia vera
+  disease: mpn
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-08-27'
+  brand: Lisraya
+  generic: brepocitinib
+  use: Dermatomyositis
+  disease: sjogren-myositis
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-08-26'
+  brand: Rasonque
+  generic: daraxonrasib
+  use: Metastatic pancreatic adenocarcinoma
+  disease: pdac
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-08-25'
+  brand: Ziihera
+  generic: zanidatamab
+  use: First-line HER2-positive gastroesophageal adenocarcinoma
+  disease: gastric
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-08-19'
+  brand: Pasatru
+  generic: garetosmab
+  use: Fibrodysplasia ossificans progressiva
+  disease: bone-growth
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-08-13'
+  brand: Zenbexus
+  generic: iberdomide
+  use: With daratumumab and dexamethasone, relapsed/refractory myeloma (accelerated)
+  disease: myeloma
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-08-13'
+  brand: Tauklarify
+  generic: florquinitau F 18
+  use: PET imaging of tau tangles in Alzheimer evaluation
+  disease: alzheimer
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-08-06'
+  brand: Tudriqev
+  generic: vusolimogene oderparepvec
+  use: With nivolumab, melanoma after PD-1 therapy (accelerated)
+  disease: melanoma
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-08-05'
+  brand: Orzeyful
+  generic: oveporexton
+  use: Narcolepsy type 1
+  disease: narcolepsy-insomnia
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-07-31'
+  brand: Pluvicto
+  generic: lutetium Lu 177 vipivotide tetraxetan
+  use: PSMA-positive metastatic hormone-sensitive prostate cancer
+  disease: prostate-adv
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-07-24'
+  brand: Simtriyo
+  generic: centanafadine
+  use: ADHD
+  disease: narcolepsy-insomnia
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-07-24'
+  brand: Lytenava
+  generic: bevacizumab-vikg
+  use: Wet age-related macular degeneration
+  disease: amd
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-07-22'
+  brand: Jideytro
+  generic: zidesamtinib
+  use: ROS1-positive NSCLC after a ROS1 inhibitor
+  disease: nsclc-met
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-07-15'
+  brand: Lipfendra
+  generic: enlicitide decanoate
+  use: LDL cholesterol lowering (oral PCSK9 inhibitor)
+  disease: lipids
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-07-14'
+  brand: Revtorpyk
+  generic: gedatolisib
+  use: With fulvestrant, advanced breast cancer without detected PIK3CA mutation
+  disease: breast-hr
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-07-14'
+  brand: Retevmo
+  generic: selpercatinib
+  use: RET fusion-positive solid tumors, traditional approval
+  disease: tumor-agnostic
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-07-10'
+  brand: Keytruda + Padcev
+  generic: pembrolizumab + enfortumab vedotin
+  use: Perioperative muscle-invasive bladder cancer, cystectomy candidates
+  disease: urothelial
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-07-09'
+  brand: Sarclisa SC
+  generic: isatuximab
+  use: Subcutaneous form for multiple myeloma indications
+  disease: myeloma
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-07-07'
+  brand: Trutakna
+  generic: atacicept
+  use: Proteinuria in IgA nephropathy
+  disease: igan
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-06-30'
+  brand: Tregzi
+  generic: allogeneic regulatory T-cell immunotherapy
+  use: Matched-donor transplantation for hematologic malignancy
+  disease: hct-gvhd
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-06-26'
+  brand: Lumvoa
+  generic: veligrotug
+  use: Thyroid eye disease
+  disease: dry-eye-ted
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-06-24'
+  brand: Trodelvy
+  generic: sacituzumab govitecan
+  use: First-line metastatic TNBC, alone or with pembrolizumab
+  disease: breast-tnbc
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-06-24'
+  brand: Ibrance
+  generic: palbociclib
+  use: Maintenance in HR-positive, HER2-positive metastatic breast cancer
+  disease: breast-her2
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-06-24'
+  brand: Tryngolza
+  generic: olezarsen
+  use: Severe hypertriglyceridemia
+  disease: lipids
+  agency: FDA
+  source: FDA breakthrough therapy approvals 2026
+  url: https://www.fda.gov/media/196974/download
+- date: '2026-06-17'
+  brand: Utebzi
+  generic: tebipenem pivoxil
+  use: Complicated UTI with limited oral options
+  disease: uti-gonorrhea
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-06-12'
+  brand: Truqap
+  generic: capivasertib
+  use: With abiraterone, PTEN-deficient metastatic hormone-sensitive prostate cancer
+  disease: prostate-adv
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-06-12'
+  brand: Welireg
+  generic: belzutifan
+  use: With pembrolizumab, adjuvant clear cell renal cancer
+  disease: rcc
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-06-12'
+  brand: Ambelvist
+  generic: gadoquatrane
+  use: MRI contrast agent
+  disease: null
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-05-29'
+  brand: Cypsedo
+  generic: cipepofol
+  use: Induction of general anesthesia
+  disease: null
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-05-29'
+  brand: Xocova
+  generic: ensitrelvir
+  use: COVID-19 post-exposure prophylaxis
+  disease: cap-respiratory
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-05-29'
+  brand: Zaynich
+  generic: cefepime and zidebactam
+  use: Complicated urinary tract infection
+  disease: uti-gonorrhea
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-05-28'
+  brand: Imfinzi
+  generic: durvalumab
+  use: With BCG, BCG-naive high-risk non-muscle-invasive bladder cancer
+  disease: urothelial
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-05-27'
+  brand: Decnupaz
+  generic: pivekimab sunirine
+  use: Blastic plasmacytoid dendritic cell neoplasm
+  disease: rare-heme
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-05-22'
+  brand: Datroway
+  generic: datopotamab deruxtecan
+  use: Metastatic TNBC, not candidates for PD-(L)1 therapy
+  disease: breast-tnbc
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-05-22'
+  brand: Hepcludex
+  generic: bulevirtide
+  use: Chronic hepatitis delta
+  disease: viral-hepatitis
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-05-15'
+  brand: Enhertu
+  generic: trastuzumab deruxtecan
+  use: Neoadjuvant and post-neoadjuvant HER2-positive early breast cancer
+  disease: breast-her2
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-05-15'
+  brand: Tecentriq
+  generic: atezolizumab
+  use: Adjuvant bladder cancer with ctDNA molecular residual disease
+  disease: urothelial
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-05-15'
+  brand: Baxfendy
+  generic: baxdrostat
+  use: Hypertension, add-on therapy
+  disease: hypertension
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-05-13'
+  brand: Beqalzi
+  generic: sonrotoclax
+  use: Relapsed/refractory mantle cell lymphoma (accelerated)
+  disease: mcl
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-05-13'
+  brand: Inqovi
+  generic: decitabine and cedazuridine
+  use: With venetoclax, newly diagnosed AML unfit for intensive therapy
+  disease: aml
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-05-08'
+  brand: Bizengri
+  generic: zenocutuzumab
+  use: NRG1 fusion-positive cholangiocarcinoma
+  disease: btc
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-05-01'
+  brand: Veppanu
+  generic: vepdegestrant
+  use: ESR1-mutated advanced breast cancer
+  disease: breast-hr
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-04-30'
+  brand: Auvelity
+  generic: dextromethorphan and bupropion
+  use: Agitation in Alzheimer dementia
+  disease: alzheimer
+  agency: FDA
+  source: FDA breakthrough therapy approvals 2026
+  url: https://www.fda.gov/media/196974/download
+- date: '2026-04-20'
+  brand: Idvynso
+  generic: doravirine and islatravir
+  use: HIV-1, virologically suppressed adults
+  disease: hiv
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-04-01'
+  brand: Foundayo
+  generic: orforglipron
+  use: Chronic weight management (oral GLP-1)
+  disease: obesity
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-03-26'
+  brand: Awiqli
+  generic: insulin icodec
+  use: Type 2 diabetes, once-weekly basal insulin
+  disease: t2d
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-03-25'
+  brand: Lifyorli
+  generic: relacorilant
+  use: With nab-paclitaxel, platinum-resistant ovarian cancer
+  disease: ovarian
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-03-24'
+  brand: Avlayah
+  generic: tividenofusp alfa
+  use: Neurologic manifestations of Hunter syndrome (MPS II)
+  disease: lysosomal
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-03-20'
+  brand: Opdivo
+  generic: nivolumab
+  use: With AVD, untreated stage III–IV classic Hodgkin lymphoma
+  disease: hodgkin
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-03-19'
+  brand: Imcivree
+  generic: setmelanotide
+  use: Acquired hypothalamic obesity
+  disease: obesity
+  agency: FDA
+  source: FDA breakthrough therapy approvals 2026
+  url: https://www.fda.gov/media/196974/download
+- date: '2026-03-17'
+  brand: Icotyde
+  generic: icotrokinra
+  use: Moderate-to-severe plaque psoriasis (oral)
+  disease: psoriasis
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-03-17'
+  brand: Lynavoy
+  generic: linerixibat
+  use: Cholestatic pruritus in primary biliary cholangitis
+  disease: pbc
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-03-05'
+  brand: Tecvayli
+  generic: teclistamab
+  use: With daratumumab, relapsed/refractory myeloma after 1 or more lines
+  disease: myeloma
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-02-27'
+  brand: Yuviwel
+  generic: navepegritide
+  use: Achondroplasia with open growth plates
+  disease: bone-growth
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-02-26'
+  brand: Hernexeos
+  generic: zongertinib
+  use: HER2-mutant non-squamous NSCLC, broadened use (accelerated)
+  disease: nsclc-met
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-02-24'
+  brand: Braftovi
+  generic: encorafenib
+  use: With cetuximab and fluorouracil-based chemotherapy, BRAF V600E colorectal cancer
+  disease: crc-met
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-02-23'
+  brand: Loargys
+  generic: pegzilarginase
+  use: Arginase 1 deficiency
+  disease: metabolic-inborn
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-02-20'
+  brand: Bysanti
+  generic: milsaperidone
+  use: Schizophrenia and bipolar I mania
+  disease: schizophrenia
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-02-19'
+  brand: Calquence + Venclexta
+  generic: acalabrutinib + venetoclax
+  use: CLL/SLL
+  disease: cll
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-02-12'
+  brand: Adquey
+  generic: difamilast
+  use: Mild-to-moderate atopic dermatitis
+  disease: atopic-derm
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2026-02-10'
+  brand: Keytruda
+  generic: pembrolizumab
+  use: With paclitaxel, with or without bevacizumab, platinum-resistant ovarian cancer (CPS 1 or higher)
+  disease: ovarian
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-01-27'
+  brand: Darzalex Faspro
+  generic: daratumumab and hyaluronidase
+  use: With VRd, newly diagnosed transplant-ineligible myeloma
+  disease: myeloma
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2026-01-12'
+  brand: Zycubo
+  generic: copper histidinate
+  use: Menkes disease
+  disease: metabolic-inborn
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026
+- date: '2025-12-30'
+  brand: Nereus
+  generic: tradipitant
+  use: Vomiting associated with motion
+  disease: null
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-12-23'
+  brand: Yartemlea
+  generic: narsoplimab
+  use: Transplant-associated thrombotic microangiopathy
+  disease: hct-gvhd
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-12-19'
+  brand: Myqorzo
+  generic: aficamten
+  use: Symptomatic obstructive hypertrophic cardiomyopathy
+  disease: hcm-attr
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-12-17'
+  brand: Rubraca
+  generic: rucaparib
+  use: BRCA-mutated castration-resistant prostate cancer, regular approval
+  disease: prostate-adv
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-12-17'
+  brand: Rybrevant SC
+  generic: amivantamab and hyaluronidase
+  use: Subcutaneous form for all approved NSCLC indications
+  disease: nsclc-met
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-12-16'
+  brand: Exdensur
+  generic: depemokimab
+  use: Severe eosinophilic asthma, add-on maintenance
+  disease: asthma
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-12-15'
+  brand: Enhertu
+  generic: trastuzumab deruxtecan
+  use: With pertuzumab, first-line HER2-positive metastatic breast cancer
+  disease: breast-her2
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-12-12'
+  brand: Zejula combination
+  generic: niraparib + abiraterone
+  use: BRCA2-mutated metastatic hormone-sensitive prostate cancer
+  disease: prostate-adv
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-12-12'
+  brand: Lerochol
+  generic: lerodalcibep
+  use: LDL cholesterol lowering
+  disease: lipids
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-12-12'
+  brand: Nuzolvence
+  generic: zoliflodacin
+  use: Uncomplicated urogenital gonorrhea
+  disease: uti-gonorrhea
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-12-12'
+  brand: Cardamyst
+  generic: etripamil
+  use: Paroxysmal supraventricular tachycardia
+  disease: null
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-12-04'
+  brand: Breyanzi
+  generic: lisocabtagene maraleucel
+  use: Relapsed/refractory marginal zone lymphoma
+  disease: fl-mzl
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-12-03'
+  brand: Jaypirca
+  generic: pirtobrutinib
+  use: Relapsed/refractory CLL/SLL, traditional approval
+  disease: cll
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-11-25'
+  brand: Voyxact
+  generic: sibeprenlimab
+  use: Proteinuria in IgA nephropathy
+  disease: igan
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-11-25'
+  brand: Imfinzi
+  generic: durvalumab
+  use: With FLOT, resectable gastric/GEJ adenocarcinoma
+  disease: gastric
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-11-21'
+  brand: Keytruda + Padcev
+  generic: pembrolizumab + enfortumab vedotin
+  use: Perioperative muscle-invasive bladder cancer, cisplatin-ineligible
+  disease: urothelial
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-11-19'
+  brand: Imdelltra
+  generic: tarlatamab
+  use: Extensive-stage SCLC after platinum, traditional approval
+  disease: sclc
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-11-19'
+  brand: Hyrnuo
+  generic: sevabertinib
+  use: HER2-mutant NSCLC, previously treated (accelerated)
+  disease: nsclc-met
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-11-19'
+  brand: Darzalex Faspro
+  generic: daratumumab and hyaluronidase
+  use: AL amyloidosis, traditional approval
+  disease: rare-heme
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-11-19'
+  brand: Koselugo
+  generic: selumetinib
+  use: Adults with NF1 plexiform neurofibromas
+  disease: peds-solid
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-11-18'
+  brand: Epkinly
+  generic: epcoritamab
+  use: With lenalidomide-rituximab, relapsed/refractory follicular lymphoma
+  disease: fl-mzl
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-11-18'
+  brand: Redemplo
+  generic: plozasiran
+  use: Familial chylomicronemia syndrome
+  disease: lipids
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-11-13'
+  brand: Komzifti
+  generic: ziftomenib
+  use: Relapsed/refractory NPM1-mutant AML
+  disease: aml
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-11-06'
+  brand: Darzalex Faspro
+  generic: daratumumab and hyaluronidase
+  use: High-risk smoldering multiple myeloma
+  disease: myeloma
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-11-03'
+  brand: Kygevvi
+  generic: doxecitine and doxribtimine
+  use: Thymidine kinase 2 deficiency
+  disease: metabolic-inborn
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-10-24'
+  brand: Revuforj
+  generic: revumenib
+  use: Relapsed/refractory NPM1-mutant AML
+  disease: aml
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-10-24'
+  brand: Lynkuet
+  generic: elinzanetant
+  use: Menopausal vasomotor symptoms
+  disease: menopause
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-10-23'
+  brand: Blenrep
+  generic: belantamab mafodotin
+  use: With bortezomib-dexamethasone, relapsed/refractory myeloma
+  disease: myeloma
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-10-08'
+  brand: Libtayo
+  generic: cemiplimab
+  use: Adjuvant high-risk cutaneous squamous cell carcinoma
+  disease: cscc
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-10-07'
+  brand: Jascayd
+  generic: nerandomilast
+  use: Idiopathic pulmonary fibrosis
+  disease: ipf-ild
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-10-02'
+  brand: Zepzelca + Tecentriq
+  generic: lurbinectedin + atezolizumab
+  use: Extensive-stage SCLC maintenance
+  disease: sclc
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-09-30'
+  brand: Rhapsido
+  generic: remibrutinib
+  use: Chronic spontaneous urticaria
+  disease: csu
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-09-25'
+  brand: Inluriyo
+  generic: imlunestrant
+  use: ESR1-mutated advanced breast cancer
+  disease: breast-hr
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-09-25'
+  brand: Palsonify
+  generic: paltusotine
+  use: Acromegaly
+  disease: adrenal-pituitary
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-09-19'
+  brand: Forzinity
+  generic: elamipretide
+  use: Barth syndrome
+  disease: null
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-09-19'
+  brand: Keytruda Qlex
+  generic: pembrolizumab and berahyaluronidase alfa
+  use: Subcutaneous form for solid tumor indications
+  disease: null
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-09-09'
+  brand: Inlexzo
+  generic: gemcitabine intravesical system
+  use: BCG-unresponsive bladder cancer with CIS
+  disease: urothelial
+  agency: FDA
+  source: FDA oncology approvals
+  url: https://www.fda.gov/OncApprovals
+- date: '2025-08-29'
+  brand: Wayrilz
+  generic: rilzabrutinib
+  use: Immune thrombocytopenia
+  disease: itp
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-08-21'
+  brand: Dawnzera
+  generic: donidalorsen
+  use: Hereditary angioedema prophylaxis
+  disease: hae
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-08-12'
+  brand: Brinsupri
+  generic: brensocatib
+  use: Non-cystic fibrosis bronchiectasis
+  disease: cf-bronchiectasis
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-08-08'
+  brand: Hernexeos
+  generic: zongertinib
+  use: HER2-mutant NSCLC, previously treated (accelerated)
+  disease: nsclc-met
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-08-06'
+  brand: Modeyso
+  generic: dordaviprone
+  use: H3 K27M-mutant diffuse midline glioma (accelerated)
+  disease: dmg
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-07-31'
+  brand: Vizz
+  generic: aceclidine
+  use: Presbyopia
+  disease: null
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-07-28'
+  brand: Sephience
+  generic: sepiapterin
+  use: Phenylketonuria
+  disease: metabolic-inborn
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-07-23'
+  brand: Anzupgo
+  generic: delgocitinib
+  use: Chronic hand eczema
+  disease: atopic-derm
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-07-03'
+  brand: Ekterly
+  generic: sebetralstat
+  use: Acute hereditary angioedema attacks (oral)
+  disease: hae
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-07-02'
+  brand: Zegfrovy
+  generic: sunvozertinib
+  use: EGFR exon 20 insertion NSCLC (accelerated)
+  disease: nsclc-met
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-07-02'
+  brand: Lynozyfic
+  generic: linvoseltamab
+  use: Relapsed/refractory multiple myeloma (accelerated)
+  disease: myeloma
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-06-16'
+  brand: Andembry
+  generic: garadacimab
+  use: Hereditary angioedema prophylaxis
+  disease: hae
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-06-11'
+  brand: Ibtrozi
+  generic: taletrectinib
+  use: ROS1-positive NSCLC
+  disease: nsclc-met
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-06-09'
+  brand: Enflonsia
+  generic: clesrovimab
+  use: RSV prevention in infants
+  disease: cap-respiratory
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-05-28'
+  brand: Tryptyr
+  generic: acoltremon
+  use: Dry eye disease
+  disease: dry-eye-ted
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-05-14'
+  brand: Emrelis
+  generic: telisotuzumab vedotin
+  use: NSCLC with high c-Met protein overexpression
+  disease: nsclc-met
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-05-08'
+  brand: Avmapki Fakzynja Co-Pack
+  generic: avutometinib and defactinib
+  use: KRAS-mutated low-grade serous ovarian cancer
+  disease: ovarian
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-04-29'
+  brand: Imaavy
+  generic: nipocalimab
+  use: Generalized myasthenia gravis
+  disease: mg
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-04-23'
+  brand: penpulimab-kcqx
+  generic: penpulimab
+  use: Nasopharyngeal carcinoma
+  disease: npc
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-04-02'
+  brand: Vanrafia
+  generic: atrasentan
+  use: Proteinuria in IgA nephropathy
+  disease: igan
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-03-28'
+  brand: Qfitlia
+  generic: fitusiran
+  use: Hemophilia A or B prophylaxis
+  disease: hemophilia
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-03-25'
+  brand: Blujepa
+  generic: gepotidacin
+  use: Uncomplicated UTI
+  disease: uti-gonorrhea
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-02-14'
+  brand: Romvimza
+  generic: vimseltinib
+  use: Tenosynovial giant cell tumor
+  disease: desmoid-tgct
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-02-11'
+  brand: Gomekli
+  generic: mirdametinib
+  use: NF1 plexiform neurofibromas
+  disease: peds-solid
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-01-30'
+  brand: Journavx
+  generic: suzetrigine
+  use: Moderate-to-severe acute pain
+  disease: back-pain
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-01-21'
+  brand: Grafapex
+  generic: treosulfan
+  use: Conditioning before transplant for AML/MDS
+  disease: hct-gvhd
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025
+- date: '2025-01-17'
+  brand: Datroway
+  generic: datopotamab deruxtecan
+  use: HR-positive, HER2-negative breast cancer after endocrine and chemotherapy
+  disease: breast-hr
+  agency: FDA
+  source: FDA novel drug approvals
+  url: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025

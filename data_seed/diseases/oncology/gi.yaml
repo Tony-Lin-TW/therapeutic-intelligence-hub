@@ -1,0 +1,1304 @@
+area: oncology
+area_label: Oncology
+group: Gastrointestinal oncology
+diseases:
+  - id: esophageal
+    name: Esophageal and gastroesophageal junction cancer
+    also_known_as:
+      - ESCC
+      - esophageal adenocarcinoma
+      - GEJ
+    search_terms:
+      - esophageal cancer
+      - oesophageal cancer
+      - esophageal squamous cell carcinoma
+    overview: Two different diseases share one organ. Squamous cancer dominates in Asia and is radiosensitive; adenocarcinoma
+      dominates in the West and is treated like gastric cancer.
+    workup:
+      - Endoscopy with biopsy, EUS, CT and PET-CT
+      - PD-L1 CPS/TPS, HER2, MMR/MSI and CLDN18.2 (adenocarcinoma)
+      - nutrition assessment
+      - bronchoscopy for upper or mid-thoracic tumors
+    guidelines:
+      - society: ESMO
+        topic: Oesophageal cancer (living guideline)
+        year: null
+      - society: NCCN
+        topic: Esophageal and EGJ Cancers
+        year: null
+      - society: JES
+        topic: Esophageal cancer practice guidelines
+        year: null
+      - society: ASCO
+        topic: Locally advanced esophageal carcinoma
+        year: null
+    where_guidelines_differ: For resectable squamous disease Western practice favors chemoradiotherapy then surgery,
+      while Japan favors neoadjuvant triplet chemotherapy (JCOG1109). For adenocarcinoma, perioperative FLOT has
+      overtaken chemoradiotherapy after ESOPEC.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: esophageal-01
+        stage: Early
+        line: Endoscopic
+        population: T1a, low-risk features
+        first_choice:
+          - Endoscopic resection
+        alternatives:
+          - Esophagectomy for deep submucosal invasion
+        evidence:
+          - Cohort data
+        fda_dates: []
+        key_point: Ablate residual Barrett mucosa in adenocarcinoma.
+      - id: esophageal-02
+        stage: Resectable
+        line: Perioperative
+        population: Squamous cell carcinoma
+        first_choice:
+          - Neoadjuvant chemoradiotherapy, then surgery
+          - Neoadjuvant docetaxel-cisplatin-5FU, then surgery
+        alternatives:
+          - Definitive chemoradiotherapy with salvage surgery
+        evidence:
+          - CROSS
+          - JCOG1109
+        fda_dates: []
+        key_point: Add adjuvant nivolumab for residual disease after chemoradiotherapy and surgery.
+      - id: esophageal-03
+        stage: Resectable
+        line: Perioperative
+        population: Adenocarcinoma of esophagus or GEJ
+        first_choice:
+          - Perioperative FLOT, with durvalumab for gastric/GEJ adenocarcinoma
+        alternatives:
+          - Neoadjuvant chemoradiotherapy if FLOT is unsuitable
+        evidence:
+          - ESOPEC
+          - MATTERHORN
+        fda_dates:
+          - '2025-11-25'
+        key_point: Fitness and dose intensity determine benefit.
+      - id: esophageal-04
+        stage: Resected
+        line: Adjuvant
+        population: Residual disease after chemoradiotherapy
+        first_choice:
+          - Nivolumab for 1 year
+        alternatives:
+          - Surveillance after complete response
+        evidence:
+          - CheckMate 577
+        fda_dates: []
+        key_point: Benefit is on disease-free survival.
+      - id: esophageal-05
+        stage: Metastatic
+        line: 1st line
+        population: Squamous, PD-L1 positive
+        first_choice:
+          - Platinum-fluoropyrimidine or platinum-paclitaxel + PD-1 inhibitor
+        alternatives:
+          - Nivolumab + ipilimumab
+        evidence:
+          - KEYNOTE-590
+          - CheckMate 648
+          - RATIONALE-306
+          - ESCORT-1st
+        fda_dates: []
+        key_point: Benefit is small when PD-L1 is below 1. Dual immunotherapy carries early progression risk.
+      - id: esophageal-06
+        stage: Metastatic
+        line: 2nd line
+        population: Squamous
+        first_choice:
+          - PD-1 inhibitor if not used
+        alternatives:
+          - Paclitaxel, docetaxel or irinotecan
+        evidence:
+          - RATIONALE-302
+          - ATTRACTION-3
+        fda_dates: []
+        key_point: Address dysphagia with stent, radiotherapy or feeding access.
+  - id: gastric
+    name: Gastric and GEJ adenocarcinoma
+    also_known_as:
+      - stomach cancer
+      - HER2
+      - CLDN18.2
+    search_terms:
+      - gastric cancer
+      - gastroesophageal
+    overview: 'First-line treatment of advanced disease is chosen by four biomarkers: HER2, PD-L1, MSI and claudin
+      18.2. H. pylori eradication prevents a substantial share of cases.'
+    workup:
+      - HER2 IHC/ISH, PD-L1 CPS, MMR/MSI, CLDN18.2 IHC, EBV
+      - staging laparoscopy for T3–4 or N+
+      - H. pylori testing and eradication
+      - DPYD testing before fluoropyrimidines
+    guidelines:
+      - society: ESMO
+        topic: Gastric cancer (living guideline)
+        year: null
+      - society: NCCN
+        topic: Gastric Cancer
+        year: null
+      - society: JGCA
+        topic: Japanese gastric cancer treatment guidelines
+        year: null
+      - society: ASCO
+        topic: 'Advanced gastroesophageal cancer: immunotherapy and targeted therapy'
+        year: null
+    where_guidelines_differ: East Asia favors D2 gastrectomy first and adjuvant chemotherapy; Europe and the US
+      favor perioperative FLOT, now with durvalumab. PD-L1 cut-offs for immunotherapy also differ between agencies.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: gastric-01
+        stage: Early
+        line: Endoscopic
+        population: T1a differentiated, limited size, non-ulcerated
+        first_choice:
+          - Endoscopic submucosal dissection
+        alternatives:
+          - Gastrectomy
+        evidence:
+          - JCOG0607
+        fda_dates: []
+        key_point: Follow with H. pylori eradication and surveillance.
+      - id: gastric-02
+        stage: Resectable
+        line: Perioperative
+        population: Stage II–III
+        first_choice:
+          - Perioperative FLOT + durvalumab
+        alternatives:
+          - D2 gastrectomy then adjuvant S-1, S-1-docetaxel or CAPOX
+        evidence:
+          - MATTERHORN
+          - FLOT4
+          - JACCRO GC-07
+          - CLASSIC
+        fda_dates:
+          - '2025-11-25'
+        key_point: MATTERHORN improved event-free and overall survival.
+      - id: gastric-03
+        stage: Resectable
+        line: Perioperative
+        population: MSI-H/dMMR
+        first_choice:
+          - Neoadjuvant immunotherapy or upfront surgery
+        alternatives:
+          - Omit chemotherapy in selected patients
+        evidence:
+          - NEONIPIGA
+          - INFINITY
+        fda_dates: []
+        key_point: Chemotherapy benefit is doubtful in this subgroup.
+      - id: gastric-04
+        stage: Metastatic
+        line: 1st line
+        population: HER2-positive
+        first_choice:
+          - Zanidatamab + chemotherapy, with or without tislelizumab
+        alternatives:
+          - Trastuzumab + chemotherapy, with pembrolizumab if PD-L1 CPS 1 or higher
+        evidence:
+          - HERIZON-GEA-01
+          - KEYNOTE-811
+          - ToGA
+        fda_dates:
+          - '2026-08-25'
+        key_point: Diarrhea prophylaxis is needed with zanidatamab. Check the label for IHC requirements of each
+          combination.
+      - id: gastric-05
+        stage: Metastatic
+        line: 1st line
+        population: CLDN18.2-positive, HER2-negative
+        first_choice:
+          - Zolbetuximab + fluoropyrimidine-platinum
+        alternatives:
+          - Chemotherapy + PD-1 inhibitor if PD-L1 is high
+        evidence:
+          - SPOTLIGHT
+          - GLOW
+        fda_dates: []
+        key_point: Nausea and vomiting are intense in the first cycles. No randomized comparison with immunotherapy
+          when both markers are positive.
+      - id: gastric-06
+        stage: Metastatic
+        line: 1st line
+        population: HER2-negative, PD-L1 CPS 1 or higher
+        first_choice:
+          - Fluoropyrimidine-platinum + nivolumab, pembrolizumab or tislelizumab
+        alternatives:
+          - Chemotherapy alone if PD-L1 is negative
+        evidence:
+          - CheckMate 649
+          - KEYNOTE-859
+          - RATIONALE-305
+        fda_dates: []
+        key_point: Benefit increases with CPS and is clearest at 5–10 or higher.
+      - id: gastric-07
+        stage: Metastatic
+        line: 1st line
+        population: MSI-H/dMMR
+        first_choice:
+          - PD-1 inhibitor with or without chemotherapy
+        alternatives:
+          - Nivolumab + ipilimumab
+        evidence:
+          - KEYNOTE-062
+          - CheckMate 649
+        fda_dates: []
+        key_point: Durable responses are common.
+      - id: gastric-08
+        stage: Metastatic
+        line: 2nd line
+        population: HER2-positive on repeat biopsy
+        first_choice:
+          - Trastuzumab deruxtecan
+        alternatives:
+          - Ramucirumab + paclitaxel
+        evidence:
+          - DESTINY-Gastric04
+        fda_dates: []
+        key_point: Rebiopsy, since HER2 loss after trastuzumab is frequent.
+      - id: gastric-09
+        stage: Metastatic
+        line: 2nd line
+        population: HER2-negative
+        first_choice:
+          - Ramucirumab + paclitaxel
+        alternatives:
+          - Irinotecan or taxane
+        evidence:
+          - RAINBOW
+        fda_dates: []
+        key_point: Consider neuropathy from prior oxaliplatin.
+      - id: gastric-10
+        stage: Metastatic
+        line: 3rd line
+        population: Pretreated
+        first_choice:
+          - Trifluridine-tipiracil
+        alternatives:
+          - Irinotecan
+          - Trastuzumab deruxtecan if HER2-positive and unused
+        evidence:
+          - TAGS
+        fda_dates: []
+        key_point: Combine with best supportive care.
+  - id: colon-early
+    name: Colon cancer, stage I to III
+    also_known_as:
+      - adjuvant colon cancer
+      - dMMR
+    search_terms:
+      - colon cancer
+      - colorectal cancer
+    overview: 'Surgery cures most early colon cancers. MMR status is decisive: it identifies Lynch syndrome, predicts
+      lack of benefit from fluoropyrimidine alone, and opens immunotherapy.'
+    workup:
+      - MMR/MSI on all tumors
+      - CEA
+      - full colonoscopy
+      - CT chest-abdomen-pelvis
+      - DPYD testing
+      - germline testing if dMMR without MLH1 methylation/BRAF
+    guidelines:
+      - society: ESMO
+        topic: Localised colon cancer
+        year: null
+      - society: NCCN
+        topic: Colon Cancer
+        year: null
+      - society: ASCO
+        topic: Adjuvant therapy for colon cancer
+        year: null
+      - society: JSCCR
+        topic: Colorectal cancer guidelines
+        year: null
+    where_guidelines_differ: Three versus six months of CAPOX is settled for low-risk stage III. Neoadjuvant immunotherapy
+      for dMMR tumors is widely adopted in Europe but formal approvals differ.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: colon-early-01
+        stage: Stage II
+        line: Adjuvant
+        population: Low risk, or dMMR
+        first_choice:
+          - Observation
+        alternatives:
+          - Fluoropyrimidine for intermediate risk pMMR
+        evidence:
+          - QUASAR
+        fda_dates: []
+        key_point: dMMR stage II has an excellent outcome without chemotherapy.
+      - id: colon-early-02
+        stage: Stage II
+        line: Adjuvant
+        population: High risk (T4, perforation, under 12 nodes) and pMMR
+        first_choice:
+          - Fluoropyrimidine with or without oxaliplatin
+        alternatives:
+          - ctDNA-guided decision where validated
+        evidence:
+          - MOSAIC
+          - DYNAMIC
+        fda_dates: []
+        key_point: ctDNA guidance reduced chemotherapy use without loss of outcome in DYNAMIC.
+      - id: colon-early-03
+        stage: Stage III
+        line: Adjuvant
+        population: pMMR, low risk (T1–3 N1)
+        first_choice:
+          - CAPOX for 3 months
+        alternatives:
+          - FOLFOX for 6 months
+        evidence:
+          - IDEA
+        fda_dates: []
+        key_point: Shorter therapy greatly reduces neuropathy.
+      - id: colon-early-04
+        stage: Stage III
+        line: Adjuvant
+        population: pMMR, high risk (T4 or N2)
+        first_choice:
+          - CAPOX or FOLFOX for 6 months
+        alternatives:
+          - CAPOX for 3 months if tolerance is poor
+        evidence:
+          - IDEA
+        fda_dates: []
+        key_point: Low-dose aspirin can be discussed for PI3K-pathway altered tumors (ALASCCA).
+      - id: colon-early-05
+        stage: Stage III
+        line: Adjuvant
+        population: dMMR
+        first_choice:
+          - FOLFOX or CAPOX + atezolizumab
+        alternatives:
+          - Oxaliplatin-based chemotherapy alone
+        evidence:
+          - ATOMIC
+        fda_dates:
+          - '2026-10-08'
+        key_point: First immunotherapy approved in this setting.
+      - id: colon-early-06
+        stage: Localized
+        line: Neoadjuvant
+        population: dMMR, bulky or T4
+        first_choice:
+          - Short-course neoadjuvant nivolumab + ipilimumab, then surgery
+        alternatives:
+          - Upfront surgery
+        evidence:
+          - NICHE-2
+        fda_dates: []
+        key_point: Pathological responses in nearly all patients. Regulatory status varies.
+  - id: crc-met
+    name: Colorectal cancer, metastatic
+    also_known_as:
+      - mCRC
+      - RAS
+      - BRAF V600E
+      - KRAS G12C
+      - MSI-H
+    search_terms:
+      - metastatic colorectal cancer
+      - colorectal cancer
+    overview: RAS, BRAF, HER2 and MMR status plus the side of the primary tumor determine first-line therapy. Always
+      ask whether liver or lung metastases could be resected for cure.
+    workup:
+      - Extended RAS, BRAF V600E, MMR/MSI, HER2, KRAS G12C, NTRK/RET fusions
+      - DPYD and consider UGT1A1
+      - liver MRI if resection considered
+      - liver multidisciplinary review
+    guidelines:
+      - society: ESMO
+        topic: Metastatic colorectal cancer
+        year: 2026
+      - society: NCCN
+        topic: Colon Cancer / Rectal Cancer
+        year: null
+      - society: ASCO
+        topic: Treatment of metastatic colorectal cancer
+        year: null
+      - society: JSCCR
+        topic: Colorectal cancer guidelines
+        year: null
+    where_guidelines_differ: The US and Europe agree on biomarker-first therapy. Use of FOLFOXIRI-bevacizumab, and
+      whether anti-EGFR belongs in right-sided tumors for tumor shrinkage, remains a matter of judgment.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: crc-met-01
+        stage: Metastatic
+        line: Resectable
+        population: Liver- or lung-limited
+        first_choice:
+          - Resection with perioperative or adjuvant oxaliplatin-based chemotherapy
+        alternatives:
+          - Ablation or SBRT for small lesions
+          - Liver transplantation in highly selected patients
+        evidence:
+          - EPOC
+          - TransMet
+          - COLLISION
+        fda_dates: []
+        key_point: Long-term survival is realistic after complete resection.
+      - id: crc-met-02
+        stage: Metastatic
+        line: 1st line
+        population: MSI-H/dMMR
+        first_choice:
+          - Nivolumab + ipilimumab
+          - Pembrolizumab
+        alternatives:
+          - Chemotherapy if immunotherapy is contraindicated
+        evidence:
+          - CheckMate 8HW
+          - KEYNOTE-177
+        fda_dates: []
+        key_point: Dual blockade lowers early progression at the cost of more immune toxicity.
+      - id: crc-met-03
+        stage: Metastatic
+        line: 1st line
+        population: RAS/BRAF wild-type, left-sided
+        first_choice:
+          - FOLFOX or FOLFIRI + panitumumab or cetuximab
+        alternatives:
+          - Chemotherapy + bevacizumab
+        evidence:
+          - PARADIGM
+          - FIRE-3
+        fda_dates: []
+        key_point: Skin toxicity prophylaxis and magnesium monitoring.
+      - id: crc-met-04
+        stage: Metastatic
+        line: 1st line
+        population: RAS-mutated, or right-sided
+        first_choice:
+          - FOLFOX, CAPOX or FOLFIRI + bevacizumab
+        alternatives:
+          - FOLFOXIRI + bevacizumab in fit patients
+        evidence:
+          - TRIBE2
+          - AVF2107g
+        fda_dates: []
+        key_point: De-escalate to fluoropyrimidine-bevacizumab maintenance after 4–6 months.
+      - id: crc-met-05
+        stage: Metastatic
+        line: 1st line
+        population: BRAF V600E
+        first_choice:
+          - Encorafenib + cetuximab + fluorouracil-based chemotherapy
+        alternatives:
+          - FOLFOXIRI + bevacizumab
+        evidence:
+          - BREAKWATER
+        fda_dates:
+          - '2026-02-24'
+        key_point: Improved both progression-free and overall survival over standard chemotherapy in this poor-prognosis
+          group.
+      - id: crc-met-06
+        stage: Metastatic
+        line: 2nd line
+        population: BRAF V600E not treated with a BRAF inhibitor
+        first_choice:
+          - Encorafenib + cetuximab
+        alternatives:
+          - FOLFIRI + anti-angiogenic
+        evidence:
+          - BEACON
+        fda_dates: []
+        key_point: BRAF inhibitor monotherapy does not work because of EGFR feedback.
+      - id: crc-met-07
+        stage: Metastatic
+        line: 2nd line
+        population: No target
+        first_choice:
+          - Switch chemotherapy backbone + bevacizumab, aflibercept or ramucirumab
+        alternatives:
+          - Irinotecan + anti-EGFR if RAS wild-type and unused
+        evidence:
+          - TML
+          - VELOUR
+          - RAISE
+        fda_dates: []
+        key_point: Rechallenge with anti-EGFR can be guided by ctDNA.
+      - id: crc-met-08
+        stage: Metastatic
+        line: Later line
+        population: KRAS G12C
+        first_choice:
+          - Sotorasib + panitumumab
+          - Adagrasib + cetuximab
+        alternatives:
+          - Chemotherapy-based options
+        evidence:
+          - CodeBreaK 300
+          - KRYSTAL-1
+        fda_dates: []
+        key_point: EGFR co-inhibition is required in colorectal cancer.
+      - id: crc-met-09
+        stage: Metastatic
+        line: Later line
+        population: HER2-positive, RAS wild-type
+        first_choice:
+          - Tucatinib + trastuzumab
+        alternatives:
+          - Trastuzumab deruxtecan (IHC 3+)
+        evidence:
+          - MOUNTAINEER
+          - DESTINY-CRC02
+        fda_dates: []
+        key_point: HER2 amplification also predicts anti-EGFR resistance.
+      - id: crc-met-10
+        stage: Metastatic
+        line: Later line
+        population: No target
+        first_choice:
+          - Trifluridine-tipiracil + bevacizumab
+          - Fruquintinib
+        alternatives:
+          - Regorafenib
+        evidence:
+          - SUNLIGHT
+          - FRESCO-2
+          - CORRECT
+        fda_dates: []
+        key_point: Sequence these options rather than choosing only one.
+  - id: rectal
+    name: Rectal cancer
+    also_known_as:
+      - total neoadjuvant therapy
+      - watch and wait
+    search_terms:
+      - rectal cancer
+    overview: Pelvic MRI guides treatment. The goals are cure, local control and, increasingly, preserving the rectum
+      when tumors respond completely.
+    workup:
+      - High-resolution pelvic MRI (CRM, EMVI, sphincter)
+      - MMR/MSI before any treatment
+      - CEA
+      - CT chest-abdomen
+      - full colonoscopy
+    guidelines:
+      - society: ESMO
+        topic: Localised rectal cancer
+        year: null
+      - society: NCCN
+        topic: Rectal Cancer
+        year: null
+      - society: ASCO
+        topic: Locally advanced rectal cancer
+        year: 2024
+      - society: JSCCR
+        topic: Colorectal cancer guidelines
+        year: null
+    where_guidelines_differ: Japan more often uses lateral node dissection and less radiotherapy; the US leans to
+      total neoadjuvant therapy; Europe selects by MRI risk.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: rectal-01
+        stage: Early
+        line: Surgery
+        population: T1–2 N0
+        first_choice:
+          - Total mesorectal excision
+          - Local excision for low-risk T1
+        alternatives:
+          - Organ-preserving chemoradiotherapy in trials or selected patients
+        evidence:
+          - Standard surgical series
+        fda_dates: []
+        key_point: Salvage surgery if high-risk features are found.
+      - id: rectal-02
+        stage: Locally advanced
+        line: Neoadjuvant
+        population: pMMR, high risk (T4, threatened CRM, EMVI, low tumor)
+        first_choice:
+          - Total neoadjuvant therapy, then surgery or watch-and-wait after clinical complete response
+        alternatives:
+          - Chemoradiotherapy then surgery
+        evidence:
+          - RAPIDO
+          - PRODIGE 23
+          - OPRA
+        fda_dates: []
+        key_point: Consolidation chemotherapy after chemoradiotherapy gives higher organ preservation than induction.
+      - id: rectal-03
+        stage: Locally advanced
+        line: Neoadjuvant
+        population: pMMR, lower risk mid or upper rectum
+        first_choice:
+          - Neoadjuvant FOLFOX with selective radiotherapy
+        alternatives:
+          - Short-course radiotherapy or surgery first
+        evidence:
+          - PROSPECT
+        fda_dates: []
+        key_point: Sparing pelvic radiotherapy protects fertility and bowel function.
+      - id: rectal-04
+        stage: Locally advanced
+        line: Neoadjuvant
+        population: dMMR/MSI-H
+        first_choice:
+          - Dostarlimab for 6 months, then non-operative management if complete response
+        alternatives:
+          - Other PD-1 inhibitor strategies
+        evidence:
+          - Cercek dMMR rectal
+          - AZUR-1
+        fda_dates:
+          - '2026-10-19'
+        key_point: Test MMR first. Most patients avoid chemotherapy, radiotherapy and surgery.
+  - id: anal
+    name: Anal squamous cell carcinoma
+    also_known_as:
+      - HPV
+    search_terms:
+      - anal cancer
+      - anal squamous cell carcinoma
+    overview: An HPV-driven cancer that is usually cured by chemoradiotherapy without surgery.
+    workup:
+      - HIV test
+      - p16/HPV
+      - pelvic MRI
+      - PET-CT
+      - gynecologic examination
+    guidelines:
+      - society: ESMO
+        topic: Anal cancer
+        year: null
+      - society: NCCN
+        topic: Anal Carcinoma
+        year: null
+    where_guidelines_differ: Guidelines are closely aligned. Response should not be judged too early, because tumors
+      can regress for up to 26 weeks.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: anal-01
+        stage: Localized
+        line: Definitive
+        population: Stage I–III
+        first_choice:
+          - Chemoradiotherapy with fluoropyrimidine + mitomycin
+        alternatives:
+          - Local excision for very small margin tumors
+        evidence:
+          - ACT II
+        fda_dates: []
+        key_point: Abdominoperineal resection is reserved for salvage.
+      - id: anal-02
+        stage: Metastatic
+        line: 1st line
+        population: Untreated
+        first_choice:
+          - Carboplatin-paclitaxel + retifanlimab
+        alternatives:
+          - Carboplatin-paclitaxel
+        evidence:
+          - POD1UM-303
+          - InterAAct
+        fda_dates: []
+        key_point: First phase 3 trial to show benefit from immunotherapy in this disease.
+  - id: hcc
+    name: Hepatocellular carcinoma
+    also_known_as:
+      - HCC
+      - liver cancer
+      - BCLC
+    search_terms:
+      - hepatocellular carcinoma
+      - liver cancer
+    overview: Treatment depends on both the tumor and the liver behind it. BCLC stage, Child-Pugh class and portal
+      hypertension decide what is safe.
+    workup:
+      - Multiphase CT/MRI (LI-RADS)
+      - Child-Pugh and ALBI
+      - AFP
+      - HBV and HCV testing with antiviral treatment
+      - endoscopy for varices before bevacizumab
+    guidelines:
+      - society: EASL
+        topic: Hepatocellular carcinoma
+        year: 2024
+      - society: AASLD
+        topic: Hepatocellular carcinoma
+        year: null
+      - society: ESMO
+        topic: Hepatocellular carcinoma
+        year: null
+      - society: NCCN
+        topic: Hepatocellular Carcinoma
+        year: null
+      - society: BCLC
+        topic: Staging and treatment strategy
+        year: null
+    where_guidelines_differ: Asian guidelines offer resection and locoregional therapy to more advanced stages than
+      BCLC. Combining TACE with systemic therapy has positive trials but variable approval.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: hcc-01
+        stage: Early
+        line: Curative
+        population: BCLC 0–A
+        first_choice:
+          - Resection
+          - Ablation for lesions up to 2–3 cm
+          - Transplantation within Milan criteria
+        alternatives:
+          - SBRT or radioembolization
+        evidence:
+          - SURF
+          - Milan criteria
+        fda_dates: []
+        key_point: Adjuvant atezolizumab-bevacizumab is not standard, because early benefit was not sustained in
+          IMbrave050.
+      - id: hcc-02
+        stage: Intermediate
+        line: Locoregional
+        population: BCLC B, preserved liver function
+        first_choice:
+          - TACE
+        alternatives:
+          - Radioembolization
+          - TACE + durvalumab-bevacizumab or lenvatinib-pembrolizumab where approved
+          - Systemic therapy if bulky or diffuse
+        evidence:
+          - EMERALD-1
+          - LEAP-012
+        fda_dates: []
+        key_point: Switch early to systemic therapy when TACE fails.
+      - id: hcc-03
+        stage: Advanced
+        line: 1st line
+        population: BCLC C, Child-Pugh A
+        first_choice:
+          - Atezolizumab + bevacizumab
+          - Durvalumab + tremelimumab
+          - Nivolumab + ipilimumab
+        alternatives:
+          - Single-agent durvalumab
+          - Lenvatinib or sorafenib if immunotherapy is unsuitable
+        evidence:
+          - IMbrave150
+          - HIMALAYA
+          - CheckMate 9DW
+          - REFLECT
+        fda_dates: []
+        key_point: Choose dual immunotherapy when bleeding risk is high. Avoid immunotherapy after liver transplantation.
+      - id: hcc-04
+        stage: Advanced
+        line: 2nd line
+        population: After first-line therapy
+        first_choice:
+          - Lenvatinib or sorafenib
+          - Cabozantinib
+          - Regorafenib if sorafenib tolerated
+        alternatives:
+          - Ramucirumab if AFP 400 ng/mL or higher
+          - Nivolumab + ipilimumab
+        evidence:
+          - CELESTIAL
+          - RESORCE
+          - REACH-2
+        fda_dates: []
+        key_point: Second-line trials predate modern immunotherapy.
+      - id: hcc-05
+        stage: Terminal
+        line: Supportive
+        population: BCLC D, decompensated and not a transplant candidate
+        first_choice:
+          - Best supportive and palliative care
+        alternatives:
+          - Transplant evaluation if tumor is within criteria
+        evidence:
+          - BCLC strategy
+        fda_dates: []
+        key_point: Avoid systemic therapy that will not help.
+  - id: btc
+    name: Biliary tract cancer
+    also_known_as:
+      - cholangiocarcinoma
+      - gallbladder cancer
+      - FGFR2
+      - IDH1
+    search_terms:
+      - cholangiocarcinoma
+      - biliary tract cancer
+      - gallbladder cancer
+    overview: Intrahepatic, extrahepatic and gallbladder cancers differ in biology. Up to half of intrahepatic tumors
+      have a targetable alteration, so sequence early.
+    workup:
+      - Drain biliary obstruction and treat cholangitis
+      - NGS with RNA fusions (FGFR2, IDH1, HER2, BRAF, NTRK, RET, NRG1)
+      - MMR/MSI
+      - CA19-9
+      - IgG4 if imaging is atypical
+    guidelines:
+      - society: ESMO
+        topic: Biliary tract cancer
+        year: null
+      - society: EASL
+        topic: Intrahepatic and extrahepatic cholangiocarcinoma
+        year: null
+      - society: NCCN
+        topic: Biliary Tract Cancers
+        year: null
+      - society: ASCO
+        topic: Biliary tract cancer
+        year: null
+    where_guidelines_differ: Adjuvant capecitabine (West) and S-1 (Japan) reflect regional trials. Access to targeted
+      drugs is the largest practical difference.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: btc-01
+        stage: Resectable
+        line: Adjuvant
+        population: After resection
+        first_choice:
+          - Capecitabine for 6 months
+        alternatives:
+          - S-1 (Asia)
+          - Chemoradiotherapy for positive margin
+        evidence:
+          - BILCAP
+          - ASCOT
+        fda_dates: []
+        key_point: Hilar tumors need specialist surgery or transplant protocols.
+      - id: btc-02
+        stage: Advanced
+        line: 1st line
+        population: Untreated
+        first_choice:
+          - Gemcitabine-cisplatin + durvalumab or pembrolizumab
+        alternatives:
+          - Gemcitabine-cisplatin
+          - Gemcitabine-S1
+        evidence:
+          - TOPAZ-1
+          - KEYNOTE-966
+        fda_dates: []
+        key_point: Modest median gain with some long-term survivors.
+      - id: btc-03
+        stage: Advanced
+        line: 2nd line
+        population: FGFR2 fusion or rearrangement
+        first_choice:
+          - Pemigatinib
+          - Futibatinib
+          - Lirafugratinib
+        alternatives:
+          - FOLFOX
+        evidence:
+          - FIGHT-202
+          - FOENIX-CCA2
+          - ReFocus
+        fda_dates:
+          - '2026-09-23'
+        key_point: Pan-FGFR inhibitors cause hyperphosphatemia and eye toxicity; lirafugratinib is FGFR2-selective.
+      - id: btc-04
+        stage: Advanced
+        line: 2nd line
+        population: IDH1 mutation
+        first_choice:
+          - Ivosidenib
+        alternatives:
+          - FOLFOX
+        evidence:
+          - ClarIDHy
+        fda_dates: []
+        key_point: Mainly disease stabilization.
+      - id: btc-05
+        stage: Advanced
+        line: 2nd line
+        population: HER2-positive (IHC 3+)
+        first_choice:
+          - Zanidatamab
+          - Trastuzumab deruxtecan
+        alternatives:
+          - Other HER2-directed therapy
+        evidence:
+          - HERIZON-BTC-01
+          - DESTINY-PanTumor02
+        fda_dates: []
+        key_point: Most common in gallbladder cancer.
+      - id: btc-06
+        stage: Advanced
+        line: 2nd line
+        population: NRG1 fusion, BRAF V600E, MSI-H or NTRK/RET fusion
+        first_choice:
+          - 'Matched therapy: zenocutuzumab, dabrafenib-trametinib, pembrolizumab, TRK or RET inhibitor'
+        alternatives:
+          - FOLFOX
+        evidence:
+          - eNRGy
+          - ROAR
+        fda_dates:
+          - '2026-05-08'
+        key_point: RNA sequencing detects fusions better.
+      - id: btc-07
+        stage: Advanced
+        line: 2nd line
+        population: No target
+        first_choice:
+          - FOLFOX
+        alternatives:
+          - Liposomal irinotecan + 5FU
+        evidence:
+          - ABC-06
+        fda_dates: []
+        key_point: Benefit is small, so consider trials.
+  - id: pdac
+    name: Pancreatic adenocarcinoma
+    also_known_as:
+      - pancreatic cancer
+      - PDAC
+      - KRAS
+      - RAS inhibitor
+    search_terms:
+      - pancreatic cancer
+      - pancreatic adenocarcinoma
+    overview: Nearly all tumors are RAS-driven and most are diagnosed late. In 2026 the first broad RAS inhibitor
+      changed second-line treatment.
+    workup:
+      - Pancreas-protocol CT
+      - CA19-9 after biliary drainage
+      - germline testing for everyone
+      - tumor NGS in advanced disease
+      - enzyme replacement, nutrition and pain control
+      - thrombosis vigilance
+    guidelines:
+      - society: ESMO
+        topic: Pancreatic cancer
+        year: null
+      - society: NCCN
+        topic: Pancreatic Adenocarcinoma
+        year: null
+      - society: ASCO
+        topic: Metastatic, locally advanced and resectable pancreatic cancer
+        year: null
+    where_guidelines_differ: Neoadjuvant therapy for clearly resectable disease is favored more in the US than in
+      Europe. For borderline disease all agree on chemotherapy first.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: pdac-01
+        stage: Resectable
+        line: Adjuvant
+        population: After resection, fit
+        first_choice:
+          - Modified FOLFIRINOX for 6 months
+        alternatives:
+          - Gemcitabine-capecitabine
+          - S-1 (Asia)
+          - Gemcitabine if frail
+        evidence:
+          - PRODIGE 24
+          - ESPAC-4
+          - JASPAC 01
+        fda_dates: []
+        key_point: Start within 12 weeks and once recovered.
+      - id: pdac-02
+        stage: Borderline or locally advanced
+        line: Induction
+        population: Vessel involvement
+        first_choice:
+          - FOLFIRINOX or gemcitabine-nab-paclitaxel, then reassess for surgery
+        alternatives:
+          - Chemoradiotherapy or SBRT in selected patients
+        evidence:
+          - PREOPANC
+          - Alliance A021501
+        fda_dates: []
+        key_point: Imaging underestimates response, so use CA19-9 and exploration.
+      - id: pdac-03
+        stage: Metastatic
+        line: 1st line
+        population: Fit (ECOG 0–1)
+        first_choice:
+          - NALIRIFOX or FOLFIRINOX
+          - Gemcitabine + nab-paclitaxel
+        alternatives:
+          - Gemcitabine-cisplatin if BRCA/PALB2
+        evidence:
+          - NAPOLI-3
+          - PRODIGE 4
+          - MPACT
+        fda_dates: []
+        key_point: Choose by toxicity profile and fitness.
+      - id: pdac-04
+        stage: Metastatic
+        line: 1st line
+        population: Not a candidate for multi-agent chemotherapy
+        first_choice:
+          - Daraxonrasib
+          - Gemcitabine alone
+        alternatives:
+          - Best supportive care
+        evidence: []
+        fda_dates:
+          - '2026-08-26'
+        key_point: The US label includes patients who are not candidates for multi-agent systemic therapy.
+      - id: pdac-05
+        stage: Metastatic
+        line: Maintenance
+        population: Germline BRCA1/2, no progression on platinum
+        first_choice:
+          - Olaparib
+        alternatives:
+          - Continue chemotherapy de-escalated
+        evidence:
+          - POLO
+        fda_dates: []
+        key_point: Improves PFS, not overall survival.
+      - id: pdac-06
+        stage: Metastatic
+        line: 2nd line
+        population: After first-line chemotherapy
+        first_choice:
+          - Daraxonrasib
+        alternatives:
+          - Liposomal irinotecan + 5FU
+          - Gemcitabine-based after FOLFIRINOX
+        evidence:
+          - RASolute 302
+          - NAPOLI-1
+        fda_dates:
+          - '2026-08-26'
+        key_point: Oral RAS(ON) multi-selective inhibitor. Rash, stomatitis and diarrhea are common and need prophylaxis.
+      - id: pdac-07
+        stage: Metastatic
+        line: Later line
+        population: NRG1 fusion, MSI-H, KRAS G12C, NTRK/RET fusion
+        first_choice:
+          - Matched targeted therapy or immunotherapy
+        alternatives:
+          - Clinical trial
+        evidence:
+          - eNRGy
+          - KRYSTAL-1
+        fda_dates: []
+        key_point: Look for fusions especially in KRAS wild-type tumors.
+  - id: net
+    name: Neuroendocrine neoplasms
+    also_known_as:
+      - NET
+      - NEC
+      - carcinoid
+      - somatostatin receptor
+    search_terms:
+      - neuroendocrine tumor
+      - neuroendocrine tumour
+      - neuroendocrine neoplasm
+    overview: Grade (Ki-67), differentiation and somatostatin receptor expression determine whether a tumor is watched,
+      hormonally suppressed, irradiated from within, or treated like small cell carcinoma.
+    workup:
+      - Ki-67 and grade
+      - SSTR PET-CT
+      - chromogranin A and 24-h 5-HIAA if functional
+      - echocardiography in carcinoid syndrome
+      - MEN1 evaluation
+    guidelines:
+      - society: ENETS
+        topic: Neuroendocrine tumour guidance papers
+        year: null
+      - society: ESMO
+        topic: Gastroenteropancreatic NENs
+        year: null
+      - society: NCCN
+        topic: Neuroendocrine and Adrenal Tumors
+        year: 2026
+      - society: NANETS
+        topic: Consensus guidelines
+        year: null
+    where_guidelines_differ: The main open question is timing of radioligand therapy after NETTER-2 supported first-line
+      use in higher-grade tumors.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: net-01
+        stage: Localized
+        line: Surgery
+        population: Resectable NET
+        first_choice:
+          - Resection
+        alternatives:
+          - Surveillance for small non-functioning pancreatic NET (up to 2 cm)
+        evidence:
+          - ENETS guidance
+        fda_dates: []
+        key_point: No proven adjuvant therapy for G1–2.
+      - id: net-02
+        stage: Advanced
+        line: 1st line
+        population: G1–low G2, SSTR-positive
+        first_choice:
+          - Octreotide LAR or lanreotide
+        alternatives:
+          - Watchful waiting if very low burden
+        evidence:
+          - PROMID
+          - CLARINET
+        fda_dates: []
+        key_point: Also controls hormonal symptoms.
+      - id: net-03
+        stage: Advanced
+        line: 1st line
+        population: High G2–G3, SSTR-positive
+        first_choice:
+          - 177Lu-DOTATATE + octreotide
+        alternatives:
+          - Capecitabine-temozolomide (pancreatic)
+          - Somatostatin analog
+        evidence:
+          - NETTER-2
+        fda_dates: []
+        key_point: Consider dosimetry, marrow and renal function.
+      - id: net-04
+        stage: Advanced
+        line: Progression
+        population: SSTR-positive
+        first_choice:
+          - 177Lu-DOTATATE
+        alternatives:
+          - Everolimus
+          - Cabozantinib
+          - Sunitinib (pancreatic)
+        evidence:
+          - NETTER-1
+          - CABINET
+          - RADIANT-4
+        fda_dates: []
+        key_point: Sequence depends on burden, tempo and site.
+      - id: net-05
+        stage: Advanced
+        line: 1st line
+        population: Poorly differentiated neuroendocrine carcinoma
+        first_choice:
+          - Platinum-etoposide
+        alternatives:
+          - FOLFIRI or FOLFOX second line
+        evidence:
+          - NORDIC NEC
+        fda_dates: []
+        key_point: Treat promptly; biology resembles SCLC.
+  - id: gist
+    name: Gastrointestinal stromal tumor
+    also_known_as:
+      - GIST
+      - KIT
+      - PDGFRA
+    search_terms:
+      - gastrointestinal stromal tumor
+      - gastrointestinal stromal tumour
+    overview: Sarcoma of the interstitial cells of Cajal, driven by KIT or PDGFRA. The exact mutation predicts drug
+      response.
+    workup:
+      - KIT/PDGFRA mutation testing before treatment
+      - SDH IHC and NF1/NTRK evaluation if wild-type
+      - mitotic count, size and site for risk
+    guidelines:
+      - society: ESMO
+        topic: GIST (ESMO-EURACAN)
+        year: null
+      - society: NCCN
+        topic: Gastrointestinal Stromal Tumors
+        year: null
+    where_guidelines_differ: Guidelines agree on genotype-first treatment. The second-line standard is shifting
+      to a combination in the US.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: gist-01
+        stage: Localized
+        line: Adjuvant
+        population: High risk, imatinib-sensitive mutation
+        first_choice:
+          - Resection, then imatinib for 3 years
+        alternatives:
+          - Neoadjuvant imatinib to reduce surgery
+        evidence:
+          - SSGXVIII
+        fda_dates: []
+        key_point: No adjuvant imatinib for PDGFRA D842V or SDH-deficient tumors.
+      - id: gist-02
+        stage: Advanced
+        line: 1st line
+        population: KIT exon 11
+        first_choice:
+          - Imatinib
+        alternatives:
+          - Higher-dose imatinib for KIT exon 9
+        evidence:
+          - S0033
+          - EORTC 62005
+        fda_dates: []
+        key_point: Do not interrupt treatment; progression is rapid.
+      - id: gist-03
+        stage: Advanced
+        line: 1st line
+        population: PDGFRA D842V
+        first_choice:
+          - Avapritinib
+        alternatives:
+          - Clinical trial
+        evidence:
+          - NAVIGATOR
+        fda_dates: []
+        key_point: Watch for cognitive effects and intracranial bleeding.
+      - id: gist-04
+        stage: Advanced
+        line: 2nd line
+        population: After imatinib
+        first_choice:
+          - Bezuclastinib + sunitinib
+        alternatives:
+          - Sunitinib alone
+        evidence:
+          - PEAK
+        fda_dates:
+          - '2026-11-24'
+        key_point: The combination covers both ATP-pocket and activation-loop resistance mutations.
+      - id: gist-05
+        stage: Advanced
+        line: 3rd line and beyond
+        population: After sunitinib
+        first_choice:
+          - Regorafenib, then ripretinib
+        alternatives:
+          - Imatinib rechallenge
+        evidence:
+          - GRID
+          - INVICTUS
+        fda_dates: []
+        key_point: Local treatment for focal progression.

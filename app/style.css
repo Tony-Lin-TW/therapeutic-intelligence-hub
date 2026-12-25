@@ -1,0 +1,61 @@
+/* One idea runs through the interface: a textbook with a highlighter.
+   Amber marks what changed in the last 12 months. Nothing else is amber. */
+.block-container { max-width: 1240px; padding-top: 4.5rem; padding-bottom: 3rem; }
+.tih a { color: var(--link); }
+.tih { font-size: 1rem; line-height: 1.5; color: var(--ink); }
+.tih .muted { color: var(--muted); }
+.tih mark { background: linear-gradient(transparent 12%, var(--marker) 12%, var(--marker) 92%, transparent 92%); color: var(--marker-ink); padding: 0 .25em; font-weight: 600; }
+
+.lead { max-width: 72ch; font-size: 1.12rem; line-height: 1.55; margin: 0; }
+.status { display: flex; flex-wrap: wrap; gap: .35rem 1.25rem; font-size: .92rem; color: var(--muted); margin: .25rem 0 .75rem; }
+.status b { color: var(--ink); font-weight: 600; }
+
+/* Pathway: a rail per stage, one stop per clinical situation */
+.stage { margin: 1.6rem 0 0; }
+.stage > h3 { font-size: 1.35rem; margin: 0 0 .5rem; padding: 0; color: var(--ink); }
+.cols, .stop { display: grid; grid-template-columns: minmax(200px, 4fr) minmax(220px, 5fr) minmax(200px, 4fr); gap: 0 1.75rem; }
+.cols { padding: 0 0 .35rem 1.75rem; color: var(--muted); font-size: .9rem; border-bottom: 1px solid var(--line); }
+.stop { position: relative; padding: 1rem 0 1rem 1.75rem; }
+.stop::before { content: ""; position: absolute; left: 5px; top: 0; bottom: 0; width: 2px; background: var(--line); }
+.stop::after { content: ""; position: absolute; left: 0; top: 1.35rem; width: 8px; height: 8px; border-radius: 50%; background: var(--paper); border: 2px solid var(--blue); }
+.stop:last-child::before { bottom: auto; height: 1.6rem; }
+.stop + .stop > div { border-top: 0; }
+.stop .line { font-weight: 700; display: block; }
+.stop ul { margin: 0; padding: 0; list-style: none; }
+.stop li { margin: 0 0 .3rem; padding: 0; }
+.stop .first li { font-weight: 600; }
+.stop .first li + li::before { content: "or "; font-weight: 400; color: var(--muted); }
+.stop .note { grid-column: 1 / -1; margin-top: .45rem; max-width: 95ch; }
+.stop .proof { grid-column: 1 / -1; margin-top: .3rem; font-size: .9rem; color: var(--muted); }
+.stop .proof a { white-space: nowrap; }
+.phone-label { display: none; }
+abbr.drug { text-decoration: underline dotted var(--muted) 1px; text-underline-offset: 3px; cursor: help; }
+
+.plain { width: 100%; border-collapse: collapse; }
+.plain th { text-align: left; font-weight: 600; color: var(--muted); font-size: .9rem; border-bottom: 1px solid var(--line); padding: .4rem .9rem .4rem 0; }
+.plain td { vertical-align: top; border-bottom: 1px solid var(--line); padding: .6rem .9rem .6rem 0; }
+.plain tr:last-child td { border-bottom: 0; }
+.scroll { overflow-x: auto; }
+
+.workup { margin: 0; padding-left: 1.1rem; }
+.workup li { margin: 0 0 .25rem; }
+.differ { border-left: 3px solid var(--blue); padding: .1rem 0 .1rem 1rem; max-width: 80ch; margin: .5rem 0 1.25rem; }
+
+.hit { padding: .8rem 0; border-bottom: 1px solid var(--line); max-width: 90ch; }
+.hit h4 { margin: 0 0 .15rem; font-size: 1.05rem; padding: 0; }
+.day { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0 1.25rem; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.day time { color: var(--muted); font-variant-numeric: tabular-nums; }
+.foot { font-size: .88rem; color: var(--muted); max-width: 95ch; }
+
+@media (max-width: 760px) {
+  .cols { display: none; }
+  .stop { grid-template-columns: 1fr; gap: .6rem 0; }
+  .phone-label { display: block; color: var(--muted); font-size: .88rem; font-weight: 400; }
+  .day { grid-template-columns: 1fr; }
+}
+
+/* Index links: plain text that wraps, no repeated icon */
+[data-testid="stPageLink"] :has(> [data-testid="stIconMaterial"]):not(a), [data-testid="stPageLink"] [data-testid="stIconMaterial"] { display: none; }
+[data-testid="stPageLink"] a { padding: .2rem 0; min-height: 0; background: none; }
+[data-testid="stPageLink"] a:hover span, [data-testid="stPageLink"] a:focus-visible span { text-decoration: underline; }
+[data-testid="stPageLink"] a p, [data-testid="stPageLink"] a span { white-space: normal; overflow: visible; text-overflow: clip; line-height: 1.35; }

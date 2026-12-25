@@ -1,0 +1,653 @@
+area: gi_hepatology
+area_label: Gastroenterology and hepatology
+group: Gastroenterology and hepatology
+diseases:
+  - id: uc
+    name: Ulcerative colitis
+    also_known_as:
+      - JAK
+      - IL-23
+      - S1P
+      - vedolizumab
+    search_terms:
+      - ulcerative colitis
+      - inflammatory bowel disease
+    overview: Continuous colonic inflammation starting at the rectum. Targets have moved from symptom relief to
+      endoscopic healing.
+    workup:
+      - Fecal calprotectin
+      - colonoscopy with biopsies
+      - exclude infection including C. difficile and CMV
+      - TB and hepatitis screen
+    guidelines:
+      - society: ACG
+        topic: Ulcerative colitis
+        year: 2025
+      - society: AGA
+        topic: Moderate-to-severe UC (living guideline)
+        year: 2024
+      - society: ECCO
+        topic: Medical treatment of UC
+        year: 2022
+      - society: BSG
+        topic: Inflammatory bowel disease
+        year: 2025
+    where_guidelines_differ: AGA groups drugs by efficacy tier; European guidance does not rank them. JAK inhibitor
+      use before a TNF inhibitor was restricted in the US.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: uc-01
+        stage: Mild to moderate
+        line: 1st line
+        population: Proctitis to extensive
+        first_choice:
+          - Rectal mesalamine for proctitis
+          - Oral + rectal mesalamine for more extensive disease
+        alternatives:
+          - Budesonide MMX
+        evidence:
+          - ASCEND
+        fda_dates: []
+        key_point: Once-daily dosing is fine.
+      - id: uc-02
+        stage: Moderate to severe
+        line: 1st line advanced
+        population: Steroid-dependent or poor prognosis
+        first_choice:
+          - Vedolizumab, IL-23 inhibitor (guselkumab, mirikizumab, risankizumab), infliximab or S1P modulator
+        alternatives:
+          - Adalimumab
+          - Ustekinumab
+        evidence:
+          - VARSITY
+          - QUASAR
+          - LUCENT
+          - ELEVATE UC
+        fda_dates: []
+        key_point: Start advanced therapy early.
+      - id: uc-03
+        stage: Moderate to severe
+        line: 2nd line
+        population: After TNF inhibitor
+        first_choice:
+          - Upadacitinib
+          - Tofacitinib
+        alternatives:
+          - Switch class
+        evidence:
+          - U-ACHIEVE
+        fda_dates: []
+        key_point: Assess cardiovascular and VTE risk. Vaccinate against zoster.
+      - id: uc-04
+        stage: Acute severe
+        line: Inpatient
+        population: Truelove-Witts criteria
+        first_choice:
+          - IV corticosteroid
+          - rescue with infliximab or cyclosporine at day 3–5
+        alternatives:
+          - Upadacitinib (emerging)
+          - Colectomy
+        evidence:
+          - CYSIF
+          - CONSTRUCT
+        fda_dates: []
+        key_point: VTE prophylaxis and early surgical review.
+  - id: crohn
+    name: Crohn disease
+    also_known_as:
+      - IL-23
+      - anti-TNF
+      - fistula
+    search_terms:
+      - Crohn disease
+      - Crohn's disease
+      - inflammatory bowel disease
+    overview: Patchy transmural inflammation that can narrow or perforate the bowel. Early effective therapy changes
+      the course.
+    workup:
+      - Ileocolonoscopy
+      - MR enterography or bowel ultrasound
+      - pelvic MRI for perianal disease
+      - calprotectin
+      - nutrition and iron
+    guidelines:
+      - society: ACG
+        topic: Crohn's disease
+        year: 2025
+      - society: ECCO
+        topic: Medical and surgical treatment of Crohn's disease
+        year: 2024
+      - society: AGA
+        topic: Moderate-to-severe luminal and fistulizing Crohn's
+        year: null
+      - society: BSG
+        topic: Inflammatory bowel disease
+        year: 2025
+    where_guidelines_differ: All now favor early advanced therapy over step-up after PROFILE. Darvadstrocel, an
+      adipose-derived MSC product for fistulas, was withdrawn in the EU after a negative trial but remains relevant
+      in Japan.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: crohn-01
+        stage: Mild ileocecal
+        line: 1st line
+        population: Low risk
+        first_choice:
+          - Ileal-release budesonide
+        alternatives:
+          - Observation
+          - Exclusive enteral nutrition in children
+        evidence:
+          - Meta-analysis
+        fda_dates: []
+        key_point: Mesalamine is not effective.
+      - id: crohn-02
+        stage: Moderate to severe
+        line: 1st line advanced
+        population: Active inflammation
+        first_choice:
+          - Infliximab with immunomodulator
+          - Adalimumab
+          - IL-23 inhibitor (risankizumab, guselkumab, mirikizumab)
+        alternatives:
+          - Ustekinumab
+          - Vedolizumab
+        evidence:
+          - PROFILE
+          - SONIC
+          - SEQUENCE
+          - GALAXI
+        fda_dates: []
+        key_point: Risankizumab beat ustekinumab after TNF failure.
+      - id: crohn-03
+        stage: Moderate to severe
+        line: 2nd line
+        population: After biologic
+        first_choice:
+          - Upadacitinib
+          - Switch class
+        alternatives:
+          - Combination advanced therapy in trials
+        evidence:
+          - U-EXCEED
+        fda_dates: []
+        key_point: Avoid in pregnancy.
+      - id: crohn-04
+        stage: Perianal fistula
+        line: Treatment
+        population: Complex
+        first_choice:
+          - Seton drainage + infliximab
+        alternatives:
+          - Upadacitinib
+          - Surgical closure
+          - Darvadstrocel where available
+        evidence:
+          - ADMIRE CD
+          - ADMIRE CD II
+          - PISA-II
+        fda_dates: []
+        key_point: Exclude abscess first.
+      - id: crohn-05
+        stage: Limited ileocecal
+        line: Surgical
+        population: Localized disease
+        first_choice:
+          - Laparoscopic resection
+        alternatives:
+          - Early postoperative prophylaxis
+        evidence:
+          - LIR!C
+        fda_dates: []
+        key_point: A valid alternative to biologics.
+  - id: masld
+    name: MASLD and MASH
+    also_known_as:
+      - NAFLD
+      - resmetirom
+      - semaglutide
+      - fibrosis
+    search_terms:
+      - metabolic dysfunction-associated steatotic liver disease
+      - steatohepatitis
+      - MASLD
+    overview: The most common liver disease worldwide. Fibrosis stage, not fat, predicts outcome. Two drug classes
+      are approved for stage F2–F3.
+    workup:
+      - FIB-4, then elastography or ELF
+      - alcohol intake
+      - diabetes and weight
+      - exclude other liver disease
+    guidelines:
+      - society: EASL/EASD/EASO
+        topic: MASLD
+        year: 2024
+      - society: AASLD
+        topic: Practice guidance and pharmacotherapy updates
+        year: null
+      - society: AGA
+        topic: Risk stratification and management of MASLD
+        year: 2026
+    where_guidelines_differ: Non-invasive tests are accepted for treatment selection, so biopsy is seldom needed.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: masld-01
+        stage: Any stage
+        line: Foundation
+        population: All
+        first_choice:
+          - Weight loss of 7–10%, activity, limit alcohol
+        alternatives:
+          - Coffee intake is favorable
+        evidence:
+          - Look AHEAD liver data
+        fda_dates: []
+        key_point: Treat cardiovascular risk; statins are safe.
+      - id: masld-02
+        stage: Fibrosis F2–F3
+        line: Drug therapy
+        population: Non-cirrhotic MASH
+        first_choice:
+          - Resmetirom
+          - Semaglutide
+        alternatives:
+          - Tirzepatide (in trials for this indication)
+        evidence:
+          - MAESTRO-NASH
+          - ESSENCE
+        fda_dates: []
+        key_point: Choose semaglutide with obesity or diabetes; resmetirom acts on the liver.
+      - id: masld-03
+        stage: Cirrhosis
+        line: Surveillance
+        population: F4
+        first_choice:
+          - HCC and varices surveillance
+          - Avoid resmetirom in decompensation
+        alternatives:
+          - Bariatric surgery if compensated
+        evidence:
+          - Baveno VII
+        fda_dates: []
+        key_point: Refer for transplant when decompensated.
+  - id: cirrhosis
+    name: Cirrhosis and complications
+    also_known_as:
+      - ascites
+      - encephalopathy
+      - varices
+    search_terms:
+      - cirrhosis
+      - portal hypertension
+      - hepatic encephalopathy
+      - ascites
+    overview: Prevention of the first decompensation is now the goal. Carvedilol has a central role.
+    workup:
+      - MELD 3.0 and Child-Pugh
+      - elastography with platelets
+      - endoscopy if indicated
+      - diagnostic paracentesis for any new ascites
+      - 6-monthly HCC ultrasound
+    guidelines:
+      - society: Baveno VII
+        topic: Portal hypertension consensus
+        year: 2022
+      - society: AASLD
+        topic: Portal hypertension; ascites; encephalopathy
+        year: 2024
+      - society: EASL
+        topic: Decompensated cirrhosis; encephalopathy
+        year: null
+    where_guidelines_differ: Baveno VII allows non-invasive diagnosis of clinically significant portal hypertension,
+      widening use of beta-blockers.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: cirrhosis-01
+        stage: Compensated
+        line: Prevention
+        population: Clinically significant portal hypertension
+        first_choice:
+          - Carvedilol
+        alternatives:
+          - Band ligation if beta-blocker unsuitable
+        evidence:
+          - PREDESCI
+        fda_dates: []
+        key_point: Treat the cause of liver disease.
+      - id: cirrhosis-02
+        stage: Variceal bleeding
+        line: Acute
+        population: Any
+        first_choice:
+          - Vasoactive drug, antibiotics, endoscopic ligation within 12 hours
+        alternatives:
+          - Preemptive TIPS in high risk
+        evidence:
+          - Early-TIPS trials
+        fda_dates: []
+        key_point: Restrictive transfusion (7 g/dL).
+      - id: cirrhosis-03
+        stage: Ascites
+        line: Treatment
+        population: Grade 2–3
+        first_choice:
+          - Sodium restriction + spironolactone with furosemide
+        alternatives:
+          - Paracentesis with albumin
+          - TIPS
+        evidence:
+          - EASL guidance
+        fda_dates: []
+        key_point: Avoid NSAIDs and ACE inhibitors.
+      - id: cirrhosis-04
+        stage: Hepatorenal syndrome
+        line: Acute
+        population: AKI not responding to volume
+        first_choice:
+          - Terlipressin + albumin
+        alternatives:
+          - Norepinephrine
+        evidence:
+          - CONFIRM terlipressin
+        fda_dates: []
+        key_point: Watch for respiratory failure.
+      - id: cirrhosis-05
+        stage: Encephalopathy
+        line: Prevention
+        population: After first episode
+        first_choice:
+          - Lactulose, add rifaximin after recurrence
+        alternatives:
+          - Correct triggers
+          - Zinc
+        evidence:
+          - RFHE3001
+        fda_dates: []
+        key_point: Do not restrict protein.
+  - id: pbc
+    name: Primary biliary cholangitis and autoimmune liver disease
+    also_known_as:
+      - PBC
+      - PSC
+      - AIH
+      - PPAR
+      - linerixibat
+    search_terms:
+      - primary biliary cholangitis
+      - autoimmune hepatitis
+      - primary sclerosing cholangitis
+    overview: Chronic immune-mediated bile duct or liver injury. PPAR agonists have replaced obeticholic acid, which
+      was withdrawn, and itch now has a targeted drug.
+    workup:
+      - AMA and ANA patterns
+      - ALP and bilirubin
+      - IgG and smooth muscle antibody
+      - elastography
+      - MRCP for PSC
+    guidelines:
+      - society: EASL
+        topic: Primary biliary cholangitis; autoimmune hepatitis
+        year: 2025
+      - society: AASLD
+        topic: PBC; AIH; PSC
+        year: null
+      - society: BSG
+        topic: PBC; AIH; PSC
+        year: null
+    where_guidelines_differ: The definition of adequate response is becoming stricter, moving toward normal alkaline
+      phosphatase.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: pbc-01
+        stage: PBC
+        line: 1st line
+        population: All
+        first_choice:
+          - Ursodeoxycholic acid
+        alternatives:
+          - None
+        evidence:
+          - Global PBC data
+        fda_dates: []
+        key_point: Assess response at 6–12 months.
+      - id: pbc-02
+        stage: PBC
+        line: 2nd line
+        population: Incomplete response
+        first_choice:
+          - Seladelpar
+          - Elafibranor
+        alternatives:
+          - Fibrates off label
+        evidence:
+          - RESPONSE PBC
+          - ELATIVE
+        fda_dates: []
+        key_point: Not for decompensated cirrhosis.
+      - id: pbc-03
+        stage: PBC
+        line: Itch
+        population: Cholestatic pruritus
+        first_choice:
+          - Cholestyramine
+          - Linerixibat
+        alternatives:
+          - Rifampicin
+          - Bezafibrate
+        evidence:
+          - GLISTEN
+        fda_dates:
+          - '2026-03-17'
+        key_point: IBAT inhibitor; diarrhea is common.
+      - id: pbc-04
+        stage: Autoimmune hepatitis
+        line: 1st line
+        population: Active
+        first_choice:
+          - Prednisolone or budesonide + azathioprine
+        alternatives:
+          - Mycophenolate
+        evidence:
+          - CAMARO
+        fda_dates: []
+        key_point: Check TPMT. Aim for normal transaminases and IgG.
+      - id: pbc-05
+        stage: PSC
+        line: Management
+        population: Any
+        first_choice:
+          - Dominant stricture dilatation
+          - cancer surveillance
+          - annual colonoscopy with IBD
+        alternatives:
+          - Transplantation
+        evidence:
+          - DILSTENT
+        fda_dates: []
+        key_point: No approved drug.
+  - id: upper-gi
+    name: H. pylori, reflux disease and eosinophilic esophagitis
+    also_known_as:
+      - GERD
+      - vonoprazan
+      - EoE
+    search_terms:
+      - Helicobacter pylori
+      - gastroesophageal reflux
+      - eosinophilic esophagitis
+    overview: 'Upper GI conditions with important recent shifts: bismuth quadruple therapy first for H. pylori,
+      acid pump blockers for reflux and biologics for eosinophilic esophagitis.'
+    workup:
+      - Urea breath or stool antigen test
+      - endoscopy for alarm features
+      - at least 6 biopsies for EoE
+      - pH monitoring before surgery
+    guidelines:
+      - society: ACG
+        topic: Helicobacter pylori infection
+        year: 2024
+      - society: ACG
+        topic: GERD
+        year: 2022
+      - society: ACG
+        topic: Eosinophilic esophagitis
+        year: 2025
+      - society: Maastricht VI
+        topic: H. pylori consensus
+        year: 2022
+    where_guidelines_differ: Where bismuth is unavailable, high-dose dual therapy with vonoprazan is popular in
+      Asia.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: upper-gi-01
+        stage: H. pylori
+        line: 1st line
+        population: Any positive adult
+        first_choice:
+          - Bismuth quadruple therapy for 14 days
+        alternatives:
+          - Rifabutin triple
+          - Vonoprazan-amoxicillin dual
+        evidence:
+          - PHALCON-HP
+        fda_dates: []
+        key_point: Avoid clarithromycin without susceptibility testing. Confirm eradication.
+      - id: upper-gi-02
+        stage: Reflux disease
+        line: 1st line
+        population: Typical symptoms
+        first_choice:
+          - PPI once daily before a meal for 8 weeks, then lowest effective dose
+        alternatives:
+          - Potassium-competitive acid blocker for severe esophagitis
+        evidence:
+          - PHALCON-EE
+        fda_dates: []
+        key_point: Endoscopy if alarm features.
+      - id: upper-gi-03
+        stage: Eosinophilic esophagitis
+        line: 1st line
+        population: Symptomatic with 15 or more eosinophils/hpf
+        first_choice:
+          - PPI
+          - Topical budesonide or fluticasone
+          - Food elimination
+        alternatives:
+          - Dupilumab
+          - Dilation for strictures
+        evidence:
+          - LIBERTY EoE TREET
+        fda_dates: []
+        key_point: Reassess with biopsies.
+  - id: celiac-ibs
+    name: Celiac disease and irritable bowel syndrome
+    also_known_as:
+      - gluten
+      - linaclotide
+      - rifaximin
+    search_terms:
+      - celiac disease
+      - coeliac disease
+      - irritable bowel syndrome
+    overview: Two causes of chronic abdominal symptoms that are easily confused. Test for celiac disease before
+      starting a gluten-free diet.
+    workup:
+      - tTG-IgA with total IgA while eating gluten
+      - duodenal biopsy
+      - calprotectin
+      - Rome IV criteria
+    guidelines:
+      - society: BSG
+        topic: Adult coeliac disease
+        year: 2026
+      - society: ACG
+        topic: Celiac disease
+        year: 2023
+      - society: AGA
+        topic: Pharmacologic management of IBS-C and IBS-D
+        year: 2022
+      - society: ACG
+        topic: Irritable bowel syndrome
+        year: 2021
+    where_guidelines_differ: Biopsy-free diagnosis is accepted in children with very high tTG and increasingly in
+      adults in Europe.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: celiac-ibs-01
+        stage: Celiac disease
+        line: Treatment
+        population: Confirmed
+        first_choice:
+          - Lifelong gluten-free diet with dietitian
+        alternatives:
+          - Correct iron, folate, vitamin D
+        evidence:
+          - BSG guidance
+        fda_dates: []
+        key_point: 'Persistent symptoms: check adherence first.'
+      - id: celiac-ibs-02
+        stage: IBS
+        line: 1st line
+        population: Any subtype
+        first_choice:
+          - Low-FODMAP diet with reintroduction
+          - soluble fiber
+          - gut-directed therapy
+        alternatives:
+          - Peppermint oil
+          - Low-dose tricyclic
+        evidence:
+          - ATLANTIS
+        fda_dates: []
+        key_point: Tricyclics help pain in primary care.
+      - id: celiac-ibs-03
+        stage: IBS with constipation
+        line: Drug therapy
+        population: Persistent
+        first_choice:
+          - Linaclotide
+          - Tenapanor
+        alternatives:
+          - Plecanatide
+          - Lubiprostone
+        evidence:
+          - Phase 3 trials
+        fda_dates: []
+        key_point: Diarrhea is the main effect.
+      - id: celiac-ibs-04
+        stage: IBS with diarrhea
+        line: Drug therapy
+        population: Persistent
+        first_choice:
+          - Rifaximin
+          - Eluxadoline
+        alternatives:
+          - Loperamide
+          - Ondansetron
+        evidence:
+          - TARGET
+          - TRITON IBS
+        fda_dates: []
+        key_point: No eluxadoline after cholecystectomy.

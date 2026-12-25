@@ -1,0 +1,738 @@
+area: oncology
+area_label: Oncology
+group: Genitourinary oncology
+diseases:
+  - id: prostate-local
+    name: Prostate cancer, localized and biochemical recurrence
+    also_known_as:
+      - PSA
+      - active surveillance
+    search_terms:
+      - localized prostate cancer
+      - prostate cancer
+    overview: Many localized prostate cancers never cause harm. Risk grouping by PSA, grade group and stage separates
+      men who can be watched from those who need treatment.
+    workup:
+      - MRI before biopsy
+      - grade group
+      - PSMA PET for unfavorable intermediate and high risk
+      - germline testing in high-risk disease or strong family history
+      - life expectancy above or below 10 years
+    guidelines:
+      - society: EAU
+        topic: Prostate cancer
+        year: 2026
+      - society: ESMO
+        topic: Prostate cancer
+        year: null
+      - society: AUA
+        topic: Clinically localized prostate cancer (with ASTRO)
+        year: null
+      - society: NCCN
+        topic: Prostate Cancer
+        year: null
+    where_guidelines_differ: EAU relies on MRI-directed pathways, while the US more often adds genomic classifiers.
+      PSMA PET has overtaken conventional imaging for staging and recurrence.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: prostate-local-01
+        stage: Localized
+        line: Low risk
+        population: Grade group 1
+        first_choice:
+          - Active surveillance
+        alternatives:
+          - Watchful waiting if limited life expectancy
+        evidence:
+          - ProtecT
+        fda_dates: []
+        key_point: Low mortality at 15 years regardless of treatment.
+      - id: prostate-local-02
+        stage: Localized
+        line: Intermediate risk
+        population: Grade group 2–3
+        first_choice:
+          - Radical prostatectomy
+          - Radiotherapy with short-course ADT if unfavorable
+        alternatives:
+          - Surveillance in selected grade group 2
+          - Brachytherapy
+        evidence:
+          - ProtecT
+          - PACE-B
+        fda_dates: []
+        key_point: 'Decide on side-effect profile: continence and erectile function versus bowel effects.'
+      - id: prostate-local-03
+        stage: Localized
+        line: High risk
+        population: Grade group 4–5, PSA above 20, or cT3
+        first_choice:
+          - Radiotherapy + long-course ADT, with abiraterone for very high risk or node-positive
+        alternatives:
+          - Prostatectomy with multimodal plan
+        evidence:
+          - STAMPEDE
+          - DART 01/05
+        fda_dates: []
+        key_point: Abiraterone for 2 years improved survival in very high risk disease.
+      - id: prostate-local-04
+        stage: Biochemical recurrence
+        line: Salvage
+        population: After prostatectomy
+        first_choice:
+          - Early salvage radiotherapy with or without ADT
+        alternatives:
+          - Observation if slow PSA doubling time
+        evidence:
+          - RADICALS-RT
+          - SPPORT
+        fda_dates: []
+        key_point: Treat at low PSA levels.
+      - id: prostate-local-05
+        stage: Biochemical recurrence
+        line: Systemic
+        population: High-risk (PSA doubling time 9 months or less), no metastases on conventional imaging
+        first_choice:
+          - Enzalutamide with or without leuprolide
+        alternatives:
+          - Observation
+          - Intermittent ADT
+        evidence:
+          - EMBARK
+        fda_dates: []
+        key_point: Survival benefit reported with the combination.
+  - id: prostate-adv
+    name: Prostate cancer, metastatic
+    also_known_as:
+      - mHSPC
+      - mCSPC
+      - mCRPC
+      - PARP inhibitor
+      - PSMA radioligand
+    search_terms:
+      - metastatic prostate cancer
+      - prostate cancer
+    overview: Metastatic disease is first sensitive to hormone suppression, then becomes castration-resistant. Treatment
+      is now intensified early and selected by HRR genes, PTEN and PSMA. FDA labels use the term "androgen pathway
+      modulation-naive or -sensitive" for hormone-sensitive disease.
+    workup:
+      - Germline and tumor HRR testing (BRCA1/2, ATM, PALB2, CDK12)
+      - PTEN IHC
+      - PSMA PET
+      - disease volume and de novo versus recurrent
+      - bone health
+      - cardiovascular risk
+    guidelines:
+      - society: ESMO
+        topic: Advanced prostate cancer
+        year: 2026
+      - society: EAU
+        topic: Prostate cancer
+        year: 2026
+      - society: ASCO
+        topic: Metastatic castration-sensitive and castration-resistant prostate cancer
+        year: null
+      - society: NCCN
+        topic: Prostate Cancer
+        year: null
+    where_guidelines_differ: ADT alone is now considered undertreatment for most fit men. Guidelines are still absorbing
+      four 2025–2026 biomarker-selected approvals in hormone-sensitive disease, so sequencing advice is changing
+      quickly.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: prostate-adv-01
+        stage: Hormone-sensitive
+        line: 1st line
+        population: All fit patients
+        first_choice:
+          - ADT + abiraterone, apalutamide, darolutamide or enzalutamide
+        alternatives:
+          - ADT alone only if very frail
+        evidence:
+          - LATITUDE
+          - TITAN
+          - ARCHES
+          - ARANOTE
+        fda_dates: []
+        key_point: Choose the partner by comorbidity and interactions.
+      - id: prostate-adv-02
+        stage: Hormone-sensitive
+        line: 1st line
+        population: High volume, especially de novo, chemotherapy-fit
+        first_choice:
+          - ADT + docetaxel + darolutamide or abiraterone
+        alternatives:
+          - ADT + androgen receptor pathway inhibitor
+        evidence:
+          - ARASENS
+          - PEACE-1
+        fda_dates: []
+        key_point: Do not add docetaxel without a pathway inhibitor.
+      - id: prostate-adv-03
+        stage: Hormone-sensitive
+        line: 1st line
+        population: Low volume, de novo
+        first_choice:
+          - ADT + pathway inhibitor + radiotherapy to the prostate
+        alternatives:
+          - Metastasis-directed therapy in selected oligometastatic disease
+        evidence:
+          - STAMPEDE arm H
+          - PEACE-1
+        fda_dates: []
+        key_point: Survival benefit of local radiotherapy is limited to low-volume disease.
+      - id: prostate-adv-04
+        stage: Hormone-sensitive
+        line: 1st line
+        population: BRCA2 mutation; other HRR mutations
+        first_choice:
+          - 'BRCA2: niraparib + abiraterone + prednisone'
+          - 'HRR: talazoparib + enzalutamide'
+        alternatives:
+          - ADT + pathway inhibitor
+        evidence:
+          - AMPLITUDE
+          - TALAPRO-3
+        fda_dates:
+          - '2025-12-12'
+          - '2026-10-26'
+        key_point: Anemia is the leading toxicity. Test early, since archival tissue degrades.
+      - id: prostate-adv-05
+        stage: Hormone-sensitive
+        line: 1st line
+        population: PTEN-deficient
+        first_choice:
+          - Capivasertib + abiraterone + prednisone + ADT
+        alternatives:
+          - ADT + pathway inhibitor
+        evidence:
+          - CAPItello-281
+        fda_dates:
+          - '2026-06-12'
+        key_point: Monitor glucose, rash and diarrhea.
+      - id: prostate-adv-06
+        stage: Hormone-sensitive
+        line: 1st line
+        population: PSMA-positive
+        first_choice:
+          - 177Lu-PSMA-617 + ADT + pathway inhibitor
+        alternatives:
+          - ADT + pathway inhibitor
+        evidence:
+          - PSMAddition
+        fda_dates:
+          - '2026-07-31'
+        key_point: Dry mouth and cytopenias. Survival data still maturing.
+      - id: prostate-adv-07
+        stage: Castration-resistant, non-metastatic
+        line: 1st line
+        population: PSA doubling time 10 months or less
+        first_choice:
+          - Apalutamide, darolutamide or enzalutamide + ADT
+        alternatives:
+          - Observation if slow PSA kinetics
+        evidence:
+          - SPARTAN
+          - ARAMIS
+          - PROSPER
+        fda_dates: []
+        key_point: Darolutamide has little CNS penetration.
+      - id: prostate-adv-08
+        stage: Castration-resistant
+        line: 1st line
+        population: HRR (especially BRCA) mutation, no prior pathway inhibitor
+        first_choice:
+          - PARP inhibitor + pathway inhibitor (olaparib-abiraterone, niraparib-abiraterone, talazoparib-enzalutamide)
+        alternatives:
+          - Pathway inhibitor alone
+        evidence:
+          - PROpel
+          - MAGNITUDE
+          - TALAPRO-2
+        fda_dates: []
+        key_point: Benefit concentrates in BRCA1/2.
+      - id: prostate-adv-09
+        stage: Castration-resistant
+        line: After pathway inhibitor
+        population: HRR/BRCA mutation
+        first_choice:
+          - Olaparib
+          - Rucaparib (BRCA)
+        alternatives:
+          - Docetaxel
+        evidence:
+          - PROfound
+          - TRITON3
+        fda_dates:
+          - '2025-12-17'
+        key_point: Avoid switching between androgen receptor inhibitors, since response is short.
+      - id: prostate-adv-10
+        stage: Castration-resistant
+        line: After pathway inhibitor
+        population: PSMA-positive
+        first_choice:
+          - 177Lu-PSMA-617
+          - Docetaxel
+        alternatives:
+          - Radium-223 with or without enzalutamide for bone-only symptomatic disease
+        evidence:
+          - PSMAfore
+          - VISION
+          - PEACE-3
+        fda_dates: []
+        key_point: Add a bone-protecting agent with radium-223.
+      - id: prostate-adv-11
+        stage: Castration-resistant
+        line: After docetaxel
+        population: Prior pathway inhibitor and docetaxel
+        first_choice:
+          - Cabazitaxel
+          - 177Lu-PSMA-617
+        alternatives:
+          - Pembrolizumab if MSI-H
+          - Platinum for neuroendocrine features
+        evidence:
+          - CARD
+          - VISION
+        fda_dates: []
+        key_point: Biopsy if PSA is low relative to disease burden.
+  - id: urothelial
+    name: Urothelial and bladder cancer
+    also_known_as:
+      - NMIBC
+      - MIBC
+      - enfortumab vedotin
+      - FGFR3
+    search_terms:
+      - bladder cancer
+      - urothelial carcinoma
+    overview: 'Depth of invasion splits care into three worlds: non-muscle-invasive (bladder-directed), muscle-invasive
+      (curative multimodal) and metastatic. Enfortumab vedotin plus pembrolizumab has reset standards in two of
+      them.'
+    workup:
+      - Complete TURBT with muscle in specimen
+      - upper-tract imaging
+      - FGFR3 and HER2 testing in advanced disease
+      - cisplatin eligibility
+      - baseline neuropathy, glucose and skin before enfortumab vedotin
+    guidelines:
+      - society: EAU
+        topic: Non-muscle-invasive, muscle-invasive and upper tract tumours
+        year: null
+      - society: ESMO
+        topic: Bladder cancer (with interim updates)
+        year: null
+      - society: AUA
+        topic: NMIBC and MIBC (with SUO)
+        year: 2026
+      - society: NCCN
+        topic: Bladder Cancer
+        year: null
+    where_guidelines_differ: AUA and EAU use different NMIBC risk groupings. In muscle-invasive disease the perioperative
+      options multiplied within one year, and no trial compares them directly.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: urothelial-01
+        stage: Non-muscle-invasive
+        line: Low and intermediate
+        population: Ta low grade
+        first_choice:
+          - TURBT + single immediate intravesical chemotherapy
+        alternatives:
+          - Induction intravesical chemotherapy or BCG for intermediate risk
+        evidence:
+          - EORTC meta-analysis
+        fda_dates: []
+        key_point: Avoid instillation if perforation is suspected.
+      - id: urothelial-02
+        stage: Non-muscle-invasive
+        line: High risk
+        population: BCG-naive
+        first_choice:
+          - Induction and maintenance BCG, with or without durvalumab
+        alternatives:
+          - Radical cystectomy for very high risk
+        evidence:
+          - POTOMAC
+        fda_dates:
+          - '2026-05-28'
+        key_point: Repeat TURBT for T1 disease. Balance added immune toxicity.
+      - id: urothelial-03
+        stage: Non-muscle-invasive
+        line: BCG-unresponsive
+        population: CIS with or without papillary disease
+        first_choice:
+          - Radical cystectomy
+        alternatives:
+          - Nogapendekin alfa inbakicept + BCG
+          - Gemcitabine intravesical system
+          - Nadofaragene firadenovec
+          - Pembrolizumab
+        evidence:
+          - QUILT-3.032
+          - SunRISe-1
+          - KEYNOTE-057
+        fda_dates:
+          - '2025-09-09'
+          - '2026-10-14'
+        key_point: Cystectomy remains the most reliable cure. Delayed cystectomy risks progression.
+      - id: urothelial-04
+        stage: Muscle-invasive
+        line: Perioperative
+        population: Cystectomy candidate, cisplatin-eligible
+        first_choice:
+          - Enfortumab vedotin + pembrolizumab before and after surgery
+          - Gemcitabine-cisplatin + durvalumab before, durvalumab after surgery
+        alternatives:
+          - Dose-dense MVAC
+        evidence:
+          - KEYNOTE-B15
+          - NIAGARA
+          - VESPER
+        fda_dates:
+          - '2026-07-10'
+        key_point: High pathological complete response rates are prompting bladder-sparing trials.
+      - id: urothelial-05
+        stage: Muscle-invasive
+        line: Perioperative
+        population: Cisplatin-ineligible or declines cisplatin
+        first_choice:
+          - Enfortumab vedotin + pembrolizumab
+          - Enfortumab vedotin + durvalumab
+        alternatives:
+          - Upfront cystectomy
+        evidence:
+          - KEYNOTE-905
+          - VOLGA
+        fda_dates:
+          - '2025-11-21'
+          - '2026-11-13'
+        key_point: First regimens to improve survival over surgery alone in this group.
+      - id: urothelial-06
+        stage: Muscle-invasive
+        line: Bladder preservation
+        population: Solitary tumor, no hydronephrosis or extensive CIS
+        first_choice:
+          - Maximal TURBT + chemoradiotherapy
+        alternatives:
+          - Partial cystectomy in selected cases
+        evidence:
+          - BC2001
+        fda_dates: []
+        key_point: Needs lifelong cystoscopic surveillance.
+      - id: urothelial-07
+        stage: Muscle-invasive
+        line: Adjuvant
+        population: High pathologic risk after surgery
+        first_choice:
+          - Nivolumab
+          - Atezolizumab if ctDNA-positive
+        alternatives:
+          - Platinum chemotherapy if none given before
+        evidence:
+          - CheckMate 274
+          - IMvigor011
+        fda_dates:
+          - '2026-05-15'
+        key_point: First approval guided by ctDNA molecular residual disease.
+      - id: urothelial-08
+        stage: Metastatic
+        line: 1st line
+        population: Regardless of cisplatin eligibility
+        first_choice:
+          - Enfortumab vedotin + pembrolizumab
+        alternatives:
+          - Gemcitabine-cisplatin + nivolumab
+          - Platinum then avelumab maintenance
+        evidence:
+          - EV-302
+          - CheckMate 901
+          - JAVELIN Bladder 100
+        fda_dates: []
+        key_point: Survival nearly doubled versus chemotherapy. Watch for neuropathy, severe skin reactions and
+          hyperglycemia.
+      - id: urothelial-09
+        stage: Metastatic
+        line: 2nd line
+        population: FGFR3 alteration
+        first_choice:
+          - Erdafitinib
+        alternatives:
+          - Platinum-based chemotherapy
+        evidence:
+          - THOR
+        fda_dates: []
+        key_point: Hyperphosphatemia and central serous retinopathy need monitoring.
+      - id: urothelial-10
+        stage: Metastatic
+        line: 2nd line
+        population: No FGFR3 alteration, after EV-pembrolizumab
+        first_choice:
+          - Platinum-based chemotherapy
+        alternatives:
+          - Trastuzumab deruxtecan (HER2 IHC 3+)
+          - Taxane
+        evidence:
+          - DESTINY-PanTumor02
+        fda_dates: []
+        key_point: Evidence after EV-pembrolizumab is limited.
+      - id: urothelial-11
+        stage: Upper tract
+        line: Perioperative
+        population: High-risk UTUC
+        first_choice:
+          - Radical nephroureterectomy + platinum chemotherapy
+        alternatives:
+          - Kidney-sparing endoscopic treatment for low risk
+        evidence:
+          - POUT
+        fda_dates: []
+        key_point: Consider neoadjuvant therapy before renal function falls. Test for Lynch syndrome.
+  - id: rcc
+    name: Renal cell carcinoma
+    also_known_as:
+      - kidney cancer
+      - clear cell
+      - belzutifan
+      - VHL
+    search_terms:
+      - renal cell carcinoma
+      - kidney cancer
+    overview: Clear cell RCC is driven by VHL loss and HIF-2 alpha, which explains the response to VEGFR, HIF-2
+      alpha and immune therapies.
+    workup:
+      - Biopsy for small or atypical masses
+      - IMDC risk
+      - histologic subtype
+      - germline testing if young, bilateral or familial
+      - thyroid and blood pressure baseline
+    guidelines:
+      - society: EAU
+        topic: Renal cell carcinoma
+        year: null
+      - society: ESMO
+        topic: Renal cell carcinoma
+        year: 2026
+      - society: NCCN
+        topic: Kidney Cancer
+        year: null
+      - society: ASCO
+        topic: Metastatic clear cell RCC
+        year: null
+    where_guidelines_differ: All societies endorse an immunotherapy doublet first line. They differ on the weight
+      given to dual immunotherapy versus TKI combinations in intermediate/poor risk.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: rcc-01
+        stage: Localized
+        line: Local treatment
+        population: T1
+        first_choice:
+          - Partial nephrectomy
+          - Active surveillance for small masses in older patients
+        alternatives:
+          - Ablation
+          - SBRT
+        evidence:
+          - EORTC 30904
+        fda_dates: []
+        key_point: Preserve nephrons whenever possible.
+      - id: rcc-02
+        stage: Resected
+        line: Adjuvant
+        population: Clear cell, intermediate-high or high risk
+        first_choice:
+          - Pembrolizumab, with or without belzutifan
+        alternatives:
+          - Surveillance
+        evidence:
+          - KEYNOTE-564
+          - LITESPARK-022
+        fda_dates:
+          - '2026-06-12'
+        key_point: Pembrolizumab improved survival. Belzutifan adds anemia and hypoxia, and is teratogenic.
+      - id: rcc-03
+        stage: Metastatic
+        line: 1st line
+        population: Favorable risk
+        first_choice:
+          - Pembrolizumab + axitinib or lenvatinib
+          - Nivolumab + cabozantinib
+        alternatives:
+          - Active surveillance
+          - Sunitinib or pazopanib
+        evidence:
+          - KEYNOTE-426
+          - CLEAR
+          - CheckMate 9ER
+        fda_dates: []
+        key_point: No clear survival gain over TKI alone in favorable risk.
+      - id: rcc-04
+        stage: Metastatic
+        line: 1st line
+        population: Intermediate or poor risk
+        first_choice:
+          - Nivolumab + ipilimumab
+          - PD-1 inhibitor + VEGFR TKI
+        alternatives:
+          - Cabozantinib alone
+        evidence:
+          - CheckMate 214
+          - CLEAR
+        fda_dates: []
+        key_point: Dual immunotherapy gives durable remissions; TKI combinations give higher early response.
+      - id: rcc-05
+        stage: Metastatic
+        line: After PD-1 therapy
+        population: Clear cell
+        first_choice:
+          - Belzutifan + lenvatinib
+          - Cabozantinib
+        alternatives:
+          - Belzutifan alone
+          - Tivozanib
+          - Everolimus + lenvatinib
+        evidence:
+          - LITESPARK-011
+          - LITESPARK-005
+          - METEOR
+        fda_dates:
+          - '2026-09-24'
+        key_point: Do not simply rechallenge with PD-(L)1 (CONTACT-03, TiNivo-2 were negative).
+      - id: rcc-06
+        stage: Metastatic
+        line: 1st line
+        population: Non-clear cell
+        first_choice:
+          - Cabozantinib (papillary)
+          - Lenvatinib + pembrolizumab
+        alternatives:
+          - Nivolumab + cabozantinib
+          - Platinum for collecting duct
+        evidence:
+          - PAPMET
+          - KEYNOTE-B61
+        fda_dates: []
+        key_point: 'FH-deficient tumors: erlotinib + bevacizumab.'
+      - id: rcc-07
+        stage: Hereditary
+        line: VHL disease
+        population: RCC, CNS hemangioblastoma or pNET not needing immediate surgery
+        first_choice:
+          - Belzutifan
+        alternatives:
+          - Nephron-sparing surgery at 3 cm
+        evidence:
+          - LITESPARK-004
+        fda_dates: []
+        key_point: Effective contraception is required.
+  - id: testicular
+    name: Testicular germ cell tumor
+    also_known_as:
+      - seminoma
+      - non-seminoma
+      - BEP
+    search_terms:
+      - testicular cancer
+      - germ cell tumor
+    overview: One of the most curable solid cancers, even when metastatic. The priority is cure with the least long-term
+      toxicity.
+    workup:
+      - AFP, beta-hCG, LDH before and after orchiectomy
+      - CT chest-abdomen-pelvis
+      - IGCCCG risk group
+      - sperm banking
+    guidelines:
+      - society: EAU
+        topic: Testicular cancer
+        year: null
+      - society: ESMO
+        topic: Testicular seminoma and non-seminoma (with EURACAN)
+        year: null
+      - society: NCCN
+        topic: Testicular Cancer
+        year: null
+      - society: AUA
+        topic: Early-stage testicular cancer
+        year: null
+    where_guidelines_differ: Differences concern stage I adjuvant therapy versus surveillance and primary retroperitoneal
+      surgery for low-volume stage II seminoma.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: testicular-01
+        stage: Stage I
+        line: After orchiectomy
+        population: Seminoma or non-seminoma, low risk
+        first_choice:
+          - Active surveillance
+        alternatives:
+          - One cycle carboplatin (seminoma) or one cycle BEP (non-seminoma with vascular invasion)
+        evidence:
+          - TRISST
+          - SWENOTECA
+        fda_dates: []
+        key_point: Survival approaches 100% with any strategy.
+      - id: testicular-02
+        stage: Metastatic
+        line: 1st line
+        population: Good risk
+        first_choice:
+          - BEP for 3 cycles
+        alternatives:
+          - EP for 4 cycles if bleomycin contraindicated
+        evidence:
+          - IGCCCG
+        fda_dates: []
+        key_point: Keep dose intensity. Do not delay cycles for uncomplicated neutropenia.
+      - id: testicular-03
+        stage: Metastatic
+        line: 1st line
+        population: Intermediate or poor risk
+        first_choice:
+          - BEP for 4 cycles
+        alternatives:
+          - VIP for 4 cycles
+        evidence:
+          - IGCCCG
+          - GETUG 13
+        fda_dates: []
+        key_point: Treat in a high-volume center.
+      - id: testicular-04
+        stage: Post-chemotherapy
+        line: Residual mass
+        population: Non-seminoma over 1 cm
+        first_choice:
+          - Resection of residual mass
+        alternatives:
+          - Observation if 1 cm or smaller and markers normal
+        evidence:
+          - Cohort data
+        fda_dates: []
+        key_point: For seminoma over 3 cm use FDG-PET at 6–8 weeks or later.
+      - id: testicular-05
+        stage: Relapsed
+        line: Salvage
+        population: After first-line cisplatin
+        first_choice:
+          - TIP or VIP
+        alternatives:
+          - High-dose chemotherapy with autologous stem cell rescue
+        evidence:
+          - TIGER (ongoing)
+        fda_dates: []
+        key_point: Still curable; refer early.

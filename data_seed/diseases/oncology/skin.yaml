@@ -1,0 +1,331 @@
+area: oncology
+area_label: Oncology
+group: Skin cancer
+diseases:
+  - id: melanoma
+    name: Melanoma
+    also_known_as:
+      - BRAF
+      - TIL therapy
+      - oncolytic virus
+      - uveal melanoma
+    search_terms:
+      - melanoma
+    overview: Immunotherapy has turned advanced melanoma from a rapidly fatal disease into one with long-term survival
+      for about half of patients. Neoadjuvant immunotherapy is now preferred for visible nodal disease.
+    workup:
+      - Breslow thickness and ulceration
+      - sentinel node biopsy
+      - BRAF V600 in stage III–IV
+      - LDH and brain MRI
+      - HLA-A*02:01 for uveal melanoma
+    guidelines:
+      - society: ESMO
+        topic: Cutaneous melanoma
+        year: 2024
+      - society: EADO
+        topic: Melanoma (EADO/EDF/EORTC)
+        year: 2024
+      - society: NCCN
+        topic: 'Melanoma: Cutaneous'
+        year: null
+      - society: ASCO
+        topic: Systemic therapy for melanoma
+        year: null
+    where_guidelines_differ: All now support neoadjuvant immunotherapy for resectable macroscopic stage III. Adjuvant
+      treatment of stage IIB–C is offered variably because no survival advantage is proven.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: melanoma-01
+        stage: Stage 0–II
+        line: Surgery
+        population: Primary melanoma
+        first_choice:
+          - Wide local excision
+          - sentinel node biopsy at 0.8–1.0 mm or more
+        alternatives:
+          - Observation of nodes in very thin tumors
+        evidence:
+          - MSLT-I
+          - MSLT-II
+        fda_dates: []
+        key_point: Completion node dissection is no longer routine.
+      - id: melanoma-02
+        stage: Stage IIB–IIC
+        line: Adjuvant
+        population: High-risk node-negative
+        first_choice:
+          - Pembrolizumab or nivolumab for 1 year
+        alternatives:
+          - Surveillance
+        evidence:
+          - KEYNOTE-716
+          - CheckMate 76K
+        fda_dates: []
+        key_point: Weigh permanent endocrine toxicity.
+      - id: melanoma-03
+        stage: Stage III resectable
+        line: Neoadjuvant
+        population: Clinically detectable nodes
+        first_choice:
+          - Ipilimumab + nivolumab for 2 cycles, then surgery with response-adapted adjuvant therapy
+        alternatives:
+          - Neoadjuvant pembrolizumab
+        evidence:
+          - NADINA
+          - SWOG S1801
+        fda_dates: []
+        key_point: Major responders may skip adjuvant therapy.
+      - id: melanoma-04
+        stage: Stage III resected
+        line: Adjuvant
+        population: Sentinel-node positive
+        first_choice:
+          - Nivolumab or pembrolizumab
+          - Dabrafenib + trametinib if BRAF V600
+        alternatives:
+          - Observation for IIIA
+        evidence:
+          - KEYNOTE-054
+          - COMBI-AD
+        fda_dates: []
+        key_point: Relapse-free, not clearly overall, survival benefit.
+      - id: melanoma-05
+        stage: Metastatic
+        line: 1st line
+        population: Any BRAF status
+        first_choice:
+          - Nivolumab + ipilimumab
+          - Nivolumab + relatlimab
+        alternatives:
+          - Anti-PD-1 alone in frail patients
+        evidence:
+          - CheckMate 067
+          - RELATIVITY-047
+          - DREAMseq
+        fda_dates: []
+        key_point: In BRAF-mutated disease start with immunotherapy unless disease is explosive.
+      - id: melanoma-06
+        stage: Metastatic
+        line: 2nd line
+        population: BRAF V600-mutated
+        first_choice:
+          - BRAF + MEK inhibitor (dabrafenib-trametinib, encorafenib-binimetinib)
+        alternatives:
+          - Triplet with PD-1 inhibitor
+        evidence:
+          - COMBI-d
+          - COLUMBUS
+        fda_dates: []
+        key_point: Rapid responses, mostly followed by resistance.
+      - id: melanoma-07
+        stage: Metastatic
+        line: After PD-1 therapy
+        population: Any
+        first_choice:
+          - Lifileucel (TIL therapy)
+          - Vusolimogene oderparepvec + nivolumab for injectable lesions
+        alternatives:
+          - Ipilimumab-based therapy
+          - Clinical trial
+        evidence:
+          - C-144-01
+          - IGNYTE
+        fda_dates:
+          - '2026-08-06'
+        key_point: TIL therapy needs lymphodepletion and IL-2, so cardiac and pulmonary fitness is required.
+      - id: melanoma-08
+        stage: Metastatic
+        line: Uveal
+        population: HLA-A*02:01-positive
+        first_choice:
+          - Tebentafusp
+        alternatives:
+          - Liver-directed therapy
+          - Ipilimumab + nivolumab
+        evidence:
+          - IMCgp100-202
+        fda_dates: []
+        key_point: gp100-directed bispecific with a survival advantage. CRS with first doses.
+  - id: cscc
+    name: Cutaneous squamous cell carcinoma
+    also_known_as:
+      - cSCC
+    search_terms:
+      - cutaneous squamous cell carcinoma
+    overview: A common sun-induced cancer. Most are cured by excision; a small high-risk group benefits from PD-1
+      inhibitors.
+    workup:
+      - Risk features (size, depth, perineural invasion, immunosuppression)
+      - nodal ultrasound or CT in high risk
+    guidelines:
+      - society: EADO
+        topic: Invasive cutaneous squamous cell carcinoma
+        year: null
+      - society: NCCN
+        topic: Squamous Cell Skin Cancer
+        year: null
+    where_guidelines_differ: The main change is adjuvant cemiplimab after surgery and radiotherapy in high-risk
+      disease.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: cscc-01
+        stage: Localized
+        line: Surgery
+        population: Low risk
+        first_choice:
+          - Excision with margin control or Mohs surgery
+        alternatives:
+          - Radiotherapy
+        evidence:
+          - Standard practice
+        fda_dates: []
+        key_point: Reduce immunosuppression in transplant recipients if possible.
+      - id: cscc-02
+        stage: Resected
+        line: Adjuvant
+        population: High risk after surgery and radiotherapy
+        first_choice:
+          - Cemiplimab
+        alternatives:
+          - Radiotherapy alone
+        evidence:
+          - C-POST
+        fda_dates:
+          - '2025-10-08'
+        key_point: A parallel pembrolizumab trial (KEYNOTE-630) was not positive.
+      - id: cscc-03
+        stage: Advanced
+        line: 1st line
+        population: Not curable by surgery or radiotherapy
+        first_choice:
+          - Cemiplimab
+          - Pembrolizumab
+          - Cosibelimab
+        alternatives:
+          - Cetuximab
+        evidence:
+          - EMPOWER-CSCC-1
+          - KEYNOTE-629
+        fda_dates: []
+        key_point: Use caution in organ transplant recipients.
+  - id: bcc
+    name: Basal cell carcinoma
+    also_known_as:
+      - hedgehog inhibitor
+    search_terms:
+      - basal cell carcinoma
+    overview: The most common human cancer. Rarely metastasizes but can be locally destructive.
+    workup:
+      - Biopsy subtype
+      - site and size risk
+      - consider Gorlin syndrome if multiple or young
+    guidelines:
+      - society: EADO
+        topic: Basal cell carcinoma
+        year: null
+      - society: NCCN
+        topic: Basal Cell Skin Cancer
+        year: null
+    where_guidelines_differ: Little disagreement.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: bcc-01
+        stage: Localized
+        line: Local treatment
+        population: Low risk or superficial
+        first_choice:
+          - Excision
+          - Topical imiquimod or 5-fluorouracil for superficial lesions
+        alternatives:
+          - Photodynamic therapy
+          - Curettage
+        evidence:
+          - Randomized topical trial
+        fda_dates: []
+        key_point: Mohs surgery for face and recurrent tumors.
+      - id: bcc-02
+        stage: Advanced
+        line: 1st line
+        population: Locally advanced or metastatic
+        first_choice:
+          - Vismodegib or sonidegib
+        alternatives:
+          - Radiotherapy
+        evidence:
+          - ERIVANCE
+          - BOLT
+        fda_dates: []
+        key_point: Cramps, taste loss and alopecia limit duration; strictly teratogenic.
+      - id: bcc-03
+        stage: Advanced
+        line: 2nd line
+        population: After hedgehog inhibitor
+        first_choice:
+          - Cemiplimab
+        alternatives:
+          - Clinical trial
+        evidence:
+          - EMPOWER-BCC-1
+        fda_dates: []
+        key_point: Lower response than in cSCC.
+  - id: merkel
+    name: Merkel cell carcinoma
+    also_known_as:
+      - MCC
+      - polyomavirus
+    search_terms:
+      - Merkel cell carcinoma
+    overview: A rare aggressive neuroendocrine skin cancer that responds well to immunotherapy.
+    workup:
+      - Sentinel node biopsy
+      - PET-CT
+      - Merkel polyomavirus antibodies for follow-up
+    guidelines:
+      - society: EADO
+        topic: Merkel cell carcinoma
+        year: null
+      - society: NCCN
+        topic: Merkel Cell Carcinoma
+        year: null
+    where_guidelines_differ: Neoadjuvant and adjuvant immunotherapy are evolving and not uniformly endorsed.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: merkel-01
+        stage: Localized
+        line: Surgery
+        population: Stage I–III
+        first_choice:
+          - Excision + sentinel node biopsy, then radiotherapy
+        alternatives:
+          - Radiotherapy alone
+        evidence:
+          - Cohort data
+        fda_dates: []
+        key_point: Start radiotherapy without delay.
+      - id: merkel-02
+        stage: Metastatic
+        line: 1st line
+        population: Untreated
+        first_choice:
+          - Avelumab, pembrolizumab or retifanlimab
+        alternatives:
+          - Platinum-etoposide if immunotherapy is unsuitable
+        evidence:
+          - JAVELIN Merkel 200
+          - KEYNOTE-017
+          - POD1UM-201
+        fda_dates: []
+        key_point: Responses are durable, unlike with chemotherapy.

@@ -1,0 +1,451 @@
+area: respiratory
+area_label: Respiratory
+group: Respiratory
+diseases:
+  - id: asthma
+    name: Asthma
+    also_known_as:
+      - ICS-formoterol
+      - biologics
+      - MART
+    search_terms:
+      - asthma
+    overview: An airway disease of inflammation, not only bronchospasm. Relying on a short-acting beta-agonist alone
+      raises the risk of death.
+    workup:
+      - Spirometry with reversibility
+      - FeNO
+      - blood eosinophils and IgE
+      - inhaler technique and adherence
+      - triggers, rhinosinusitis, reflux
+    guidelines:
+      - society: GINA
+        topic: Global strategy for asthma
+        year: 2026
+      - society: ATS
+        topic: As-needed inhaled corticosteroid therapy
+        year: 2026
+      - society: ERS/ATS
+        topic: Severe asthma
+        year: null
+      - society: NICE/BTS/SIGN
+        topic: Asthma (NG245)
+        year: 2024
+    where_guidelines_differ: GINA Track 1 prefers ICS-formoterol for both relief and maintenance. The 2026 ATS guideline
+      now also supports it over SABA-only strategies.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: asthma-01
+        stage: Steps 1–2
+        line: Mild
+        population: Adults and adolescents
+        first_choice:
+          - As-needed low-dose ICS-formoterol
+        alternatives:
+          - Daily low-dose ICS with SABA
+          - As-needed ICS-SABA
+        evidence:
+          - SYGMA
+          - Novel START
+          - BATURA
+        fda_dates: []
+        key_point: No SABA-only treatment.
+      - id: asthma-02
+        stage: Steps 3–4
+        line: Moderate
+        population: Uncontrolled on step 2
+        first_choice:
+          - ICS-formoterol maintenance and reliever therapy (MART)
+        alternatives:
+          - ICS-LABA + SABA
+          - Add LAMA
+        evidence:
+          - SMILE
+        fda_dates: []
+        key_point: Check inhaler technique before stepping up.
+      - id: asthma-03
+        stage: Step 5
+        line: Severe, type 2
+        population: Eosinophilic or raised FeNO
+        first_choice:
+          - 'Biologic: mepolizumab, benralizumab, dupilumab, tezepelumab or twice-yearly depemokimab'
+        alternatives:
+          - Omalizumab if allergic
+        evidence:
+          - SWIFT-1
+          - SWIFT-2
+          - NAVIGATOR tezepelumab
+          - LIBERTY ASTHMA
+        fda_dates:
+          - '2025-12-16'
+        key_point: Choose by comorbidity (polyps, eczema, EGPA). Aim for clinical remission.
+      - id: asthma-04
+        stage: Step 5
+        line: Severe, low type 2
+        population: No T2 markers
+        first_choice:
+          - Tezepelumab
+          - Azithromycin long term
+        alternatives:
+          - Smoking cessation
+          - Bronchial thermoplasty rarely
+        evidence:
+          - AMAZES
+        fda_dates: []
+        key_point: ECG and mycobacteria check before azithromycin.
+      - id: asthma-05
+        stage: Exacerbation
+        line: Acute
+        population: Moderate to severe
+        first_choice:
+          - Repeated SABA + ipratropium, systemic corticosteroid, oxygen to 93–95%
+        alternatives:
+          - IV magnesium
+        evidence:
+          - 3Mg
+        fda_dates: []
+        key_point: Arrange follow-up and controller at discharge.
+  - id: copd
+    name: Chronic obstructive pulmonary disease
+    also_known_as:
+      - COPD
+      - LAMA
+      - dupilumab
+      - ensifentrine
+    search_terms:
+      - chronic obstructive pulmonary disease
+      - COPD
+    overview: Preventable airflow obstruction from smoke, pollution or early-life factors. GOLD 2027 refined early
+      disease and made a long-acting muscarinic antagonist the first choice in group A.
+    workup:
+      - Post-bronchodilator spirometry
+      - CAT/mMRC
+      - exacerbation history
+      - blood eosinophils
+      - alpha-1 antitrypsin once
+      - low-dose CT screening if eligible
+    guidelines:
+      - society: GOLD
+        topic: Global strategy for COPD 2027 report
+        year: 2026
+      - society: ATS
+        topic: Pharmacologic management of COPD
+        year: null
+      - society: NICE
+        topic: COPD (NG115)
+        year: null
+    where_guidelines_differ: GOLD steps by symptoms and exacerbations; NICE separates patients by asthmatic features.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: copd-01
+        stage: Group A
+        line: Initial
+        population: Few symptoms, low exacerbation risk
+        first_choice:
+          - LAMA
+        alternatives:
+          - Another bronchodilator
+        evidence:
+          - GOLD 2027
+        fda_dates: []
+        key_point: Changed in the 2027 report.
+      - id: copd-02
+        stage: Group B
+        line: Initial
+        population: More symptoms
+        first_choice:
+          - LABA + LAMA
+        alternatives:
+          - Ensifentrine add-on
+        evidence:
+          - EMAX
+          - ENHANCE
+        fda_dates: []
+        key_point: Pulmonary rehabilitation.
+      - id: copd-03
+        stage: Group E
+        line: Initial
+        population: Exacerbations
+        first_choice:
+          - LABA + LAMA, plus ICS if eosinophils 300 or more
+        alternatives:
+          - Triple therapy in one inhaler
+        evidence:
+          - IMPACT
+          - ETHOS
+        fda_dates: []
+        key_point: ICS raises pneumonia risk.
+      - id: copd-04
+        stage: Follow-up
+        line: Persistent exacerbations
+        population: On triple therapy, eosinophils 300 or more
+        first_choice:
+          - Dupilumab (chronic bronchitis)
+          - Mepolizumab
+        alternatives:
+          - Azithromycin (former smokers)
+          - Roflumilast (FEV1 below 50%)
+        evidence:
+          - BOREAS
+          - NOTUS
+          - MATINEE
+        fda_dates: []
+        key_point: Recheck adherence and cardiac disease.
+      - id: copd-05
+        stage: Exacerbation
+        line: Acute
+        population: Increased dyspnea and sputum
+        first_choice:
+          - Short-acting bronchodilators + prednisone for 5 days, antibiotics if purulent
+        alternatives:
+          - Non-invasive ventilation for acidosis
+        evidence:
+          - REDUCE
+        fda_dates: []
+        key_point: Target saturation 88–92%.
+      - id: copd-06
+        stage: Advanced
+        line: Survival
+        population: Severe hypoxemia or hyperinflation
+        first_choice:
+          - Long-term oxygen
+          - Home NIV if hypercapnic
+        alternatives:
+          - Lung volume reduction
+          - Transplant
+        evidence:
+          - NOTT
+          - HOT-HMV
+        fda_dates: []
+        key_point: Smoking cessation has the largest effect at every stage.
+  - id: ipf-ild
+    name: Idiopathic pulmonary fibrosis and progressive pulmonary fibrosis
+    also_known_as:
+      - IPF
+      - ILD
+      - nerandomilast
+    search_terms:
+      - idiopathic pulmonary fibrosis
+      - interstitial lung disease
+      - pulmonary fibrosis
+    overview: Progressive scarring with survival similar to many cancers. A third antifibrotic with a new mechanism,
+      nerandomilast, became available in 2025.
+    workup:
+      - HRCT pattern (UIP)
+      - autoimmune serology
+      - exposure and drug history
+      - FVC and DLCO
+      - multidisciplinary discussion
+    guidelines:
+      - society: ATS/ERS/JRS/ALAT
+        topic: IPF and progressive pulmonary fibrosis
+        year: 2022
+      - society: BTS
+        topic: ILD statements
+        year: null
+    where_guidelines_differ: Guidelines predate nerandomilast. Antacid treatment and routine biopsy are no longer
+      recommended.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: ipf-ild-01
+        stage: IPF
+        line: 1st line
+        population: Any severity
+        first_choice:
+          - Nintedanib
+          - Pirfenidone
+          - Nerandomilast
+        alternatives:
+          - Combination or switch by tolerance
+        evidence:
+          - INPULSIS
+          - ASCEND
+          - FIBRONEER-IPF
+        fda_dates:
+          - '2025-10-07'
+        key_point: Diarrhea and liver tests; photosensitivity with pirfenidone. Pirfenidone lowers nerandomilast
+          exposure.
+      - id: ipf-ild-02
+        stage: Progressive pulmonary fibrosis
+        line: Antifibrotic
+        population: Non-IPF ILD progressing despite treatment
+        first_choice:
+          - Nintedanib
+          - Nerandomilast
+        alternatives:
+          - Immunosuppression for the underlying disease
+        evidence:
+          - INBUILD
+          - FIBRONEER-ILD
+        fda_dates: []
+        key_point: Define progression by symptoms, function and imaging.
+      - id: ipf-ild-03
+        stage: Advanced
+        line: Supportive
+        population: Hypoxemia or DLCO below 40%
+        first_choice:
+          - Oxygen, rehabilitation, palliative care, transplant referral
+        alternatives:
+          - Inhaled treprostinil for PH-ILD
+        evidence:
+          - INCREASE
+        fda_dates: []
+        key_point: Refer for transplant early.
+  - id: cf-bronchiectasis
+    name: Cystic fibrosis and bronchiectasis
+    also_known_as:
+      - CFTR modulators
+      - brensocatib
+    search_terms:
+      - cystic fibrosis
+      - bronchiectasis
+    overview: CFTR modulators transformed cystic fibrosis into a long-term condition. Bronchiectasis gained its
+      first approved drug in 2025.
+    workup:
+      - Sweat chloride and CFTR genotype
+      - chest CT
+      - sputum culture including mycobacteria
+      - immunoglobulins
+      - ABPA serology
+    guidelines:
+      - society: CFF/ECFS
+        topic: CFTR modulator and care standards
+        year: null
+      - society: ERS
+        topic: Bronchiectasis in adults
+        year: 2025
+      - society: BTS
+        topic: Bronchiectasis
+        year: null
+    where_guidelines_differ: ERS 2025 is the first major guideline to address DPP1 inhibition.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: cf-bronchiectasis-01
+        stage: Cystic fibrosis
+        line: 1st line
+        population: At least one responsive CFTR variant
+        first_choice:
+          - Vanzacaftor-tezacaftor-deutivacaftor
+          - Elexacaftor-tezacaftor-ivacaftor
+        alternatives:
+          - Ivacaftor for gating variants in infants
+        evidence:
+          - SKYLINE
+          - AURORA CF
+        fda_dates: []
+        key_point: Check liver tests, mood and cataracts in children.
+      - id: cf-bronchiectasis-02
+        stage: Cystic fibrosis
+        line: Airway care
+        population: All
+        first_choice:
+          - Airway clearance, hypertonic saline, dornase alfa, inhaled antibiotics for Pseudomonas
+        alternatives:
+          - Azithromycin
+        evidence:
+          - CFF guidance
+        fda_dates: []
+        key_point: Some therapies can be withdrawn on modulators (SIMPLIFY).
+      - id: cf-bronchiectasis-03
+        stage: Bronchiectasis
+        line: Maintenance
+        population: Two or more exacerbations a year
+        first_choice:
+          - Airway clearance
+          - Brensocatib
+        alternatives:
+          - Long-term macrolide
+          - Inhaled antibiotics for Pseudomonas
+        evidence:
+          - ASPEN
+          - EMBRACE
+        fda_dates:
+          - '2025-08-12'
+        key_point: Exclude NTM before macrolide monotherapy.
+      - id: cf-bronchiectasis-04
+        stage: Bronchiectasis
+        line: Exacerbation
+        population: Acute
+        first_choice:
+          - Culture-guided antibiotics for 14 days
+        alternatives:
+          - IV therapy if severe
+        evidence:
+          - ERS guidance
+        fda_dates: []
+        key_point: Treat first Pseudomonas isolation for eradication.
+  - id: osa
+    name: Obstructive sleep apnea
+    also_known_as:
+      - CPAP
+      - tirzepatide
+    search_terms:
+      - obstructive sleep apnea
+    overview: Repeated airway collapse during sleep. Weight loss drugs are now a treatment, not only advice.
+    workup:
+      - Home sleep test or polysomnography
+      - Epworth score
+      - BMI
+      - resistant hypertension and AF
+    guidelines:
+      - society: AASM
+        topic: Diagnosis and PAP treatment
+        year: null
+      - society: ESC/AHA
+        topic: Sleep apnea in cardiovascular disease statements
+        year: null
+    where_guidelines_differ: Whether to treat non-sleepy patients for cardiovascular protection is unresolved.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: osa-01
+        stage: Moderate to severe
+        line: 1st line
+        population: Symptomatic
+        first_choice:
+          - CPAP
+        alternatives:
+          - Mandibular advancement device
+        evidence:
+          - APPLES
+          - SAVE
+        fda_dates: []
+        key_point: Benefit depends on hours of use.
+      - id: osa-02
+        stage: Moderate to severe
+        line: With obesity
+        population: BMI 30 or more
+        first_choice:
+          - Tirzepatide with or without CPAP
+        alternatives:
+          - Bariatric surgery
+        evidence:
+          - SURMOUNT-OSA
+        fda_dates: []
+        key_point: First drug approved for OSA.
+      - id: osa-03
+        stage: CPAP failure
+        line: Alternative
+        population: Selected anatomy
+        first_choice:
+          - Hypoglossal nerve stimulation
+        alternatives:
+          - Upper airway surgery
+        evidence:
+          - STAR
+        fda_dates: []
+        key_point: Drug-induced sleep endoscopy for selection.

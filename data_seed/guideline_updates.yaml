@@ -1,0 +1,345 @@
+# Publication dates taken from guideline trackers on 2026-12-25. Confirm on the society website.
+- date: '2026-12-14'
+  society: ADA
+  title: Standards of Care in Diabetes 2027
+  diseases:
+    - t2d
+    - t1d
+    - obesity
+- date: '2026-12-08'
+  society: ACC/AHA
+  title: Primary prevention of cardiovascular disease
+  diseases:
+    - ckm
+    - lipids
+- date: '2026-11-25'
+  society: ESMO
+  title: 'Early breast cancer: diagnosis, treatment and follow-up'
+  diseases:
+    - breast-hr
+    - breast-her2
+    - breast-tnbc
+    - breast-local
+- date: '2026-11-16'
+  society: GOLD
+  title: 'COPD: 2027 report'
+  diseases:
+    - copd
+- date: 2026-11
+  society: ESMO
+  title: Oncogene-addicted metastatic NSCLC, living guideline v1.4
+  diseases:
+    - nsclc-met
+- date: '2026-10-27'
+  society: ASH
+  title: Immune thrombocytopenia focused update
+  diseases:
+    - itp
+- date: '2026-10-20'
+  society: ISH
+  title: Global hypertension practice guidelines
+  diseases:
+    - hypertension
+- date: '2026-10-15'
+  society: KDIGO
+  title: CKD drug therapy, public review draft (not final)
+  diseases:
+    - ckd
+- date: '2026-10-05'
+  society: ACC
+  title: Resistant hypertension expert consensus decision pathway
+  diseases:
+    - hypertension
+- date: '2026-10-02'
+  society: ADA/EASD
+  title: Management of type 2 diabetes consensus
+  diseases:
+    - t2d
+- date: '2026-09-30'
+  society: ASCO
+  title: Stage IV NSCLC without driver alterations, living guideline
+  diseases:
+    - nsclc-met
+- date: '2026-09-28'
+  society: AAP
+  title: Pediatric urinary tract infection
+  diseases:
+    - uti-gonorrhea
+- date: '2026-09-14'
+  society: ACR
+  title: Osteoarthritis of the knee, hip and hand (summary)
+  diseases:
+    - oa-cartilage
+- date: '2026-08-31'
+  society: AAN/AHS
+  title: Migraine prevention
+  diseases:
+    - migraine
+- date: '2026-08-28'
+  society: ESC
+  title: Heart failure
+  diseases:
+    - heart-failure
+- date: '2026-08-28'
+  society: ESC/ERA
+  title: Cardiovascular disease and chronic kidney disease
+  diseases:
+    - ckd
+    - ckm
+- date: '2026-08-28'
+  society: ESC
+  title: Cardiac rehabilitation
+  diseases:
+    - acs
+    - heart-failure
+- date: '2026-08-27'
+  society: ESC/ACC/AHA/WHF
+  title: Fifth Universal Definition of Myocardial Infarction
+  diseases:
+    - acs
+- date: '2026-08-27'
+  society: AHA/ASA
+  title: Adult stroke rehabilitation
+  diseases:
+    - stroke
+- date: 2026-08
+  society: ESMO
+  title: Metastatic breast cancer, living guideline v2.0
+  diseases:
+    - breast-hr
+    - breast-her2
+    - breast-tnbc
+- date: 2026-08
+  society: ESMO
+  title: Early and locally advanced NSCLC, living guideline v1.3
+  diseases:
+    - nsclc-early
+- date: 2026-08
+  society: NICE
+  title: Epilepsies in children, young people and adults (NG217 update)
+  diseases:
+    - epilepsy
+- date: '2026-07-30'
+  society: IDSA
+  title: Antimicrobial-resistant gram-negative infections
+  diseases:
+    - uti-gonorrhea
+- date: '2026-07-12'
+  society: BSG
+  title: Adult coeliac disease
+  diseases:
+    - celiac-ibs
+- date: 2026-07
+  society: NICE
+  title: Low back pain and sciatica (NG59 update)
+  diseases:
+    - back-pain
+- date: '2026-06-29'
+  society: AHA/ACC/ESC/WHF
+  title: Second Universal Definition of Heart Failure
+  diseases:
+    - heart-failure
+- date: '2026-06-24'
+  society: ACR/SPARTAN
+  title: Axial spondyloarthritis treatment (summary)
+  diseases:
+    - psa-axspa
+- date: '2026-06-09'
+  society: AHA/ACC/ADA/ASN
+  title: Cardiovascular-kidney-metabolic syndrome
+  diseases:
+    - ckm
+- date: 2026-06
+  society: ESMO
+  title: Metastatic colorectal cancer
+  diseases:
+    - crc-met
+- date: 2026-06
+  society: ESMO
+  title: Advanced prostate cancer
+  diseases:
+    - prostate-adv
+- date: 2026-05
+  society: GINA
+  title: Global strategy for asthma management 2026
+  diseases:
+    - asthma
+- date: 2026-05
+  society: ESMO
+  title: Metastatic breast cancer, clinical practice guideline
+  diseases:
+    - breast-hr
+    - breast-her2
+    - breast-tnbc
+- date: 2026-04
+  society: NICE
+  title: Menopause (NG23 update)
+  diseases:
+    - menopause
+- date: '2026-03-23'
+  society: Surviving Sepsis Campaign
+  title: Adult sepsis and septic shock 2026
+  diseases:
+    - sepsis
+- date: '2026-03-23'
+  society: Surviving Sepsis Campaign
+  title: Pediatric sepsis 2026
+  diseases:
+    - sepsis
+- date: '2026-03-13'
+  society: ACC/AHA
+  title: Management of dyslipidemia
+  diseases:
+    - lipids
+- date: '2026-03-12'
+  society: EULAR
+  title: Rheumatoid arthritis management update
+  diseases:
+    - ra
+- date: '2026-03-12'
+  society: EASD/ADA
+  title: Individualising diabetes technology
+  diseases:
+    - t1d
+- date: '2026-03-09'
+  society: AGA
+  title: Risk stratification and management of MASLD
+  diseases:
+    - masld
+- date: 2026-03
+  society: EAU
+  title: Prostate cancer limited update
+  diseases:
+    - prostate-local
+    - prostate-adv
+- date: '2026-02-19'
+  society: AHA/ACC
+  title: Acute pulmonary embolism in adults
+  diseases:
+    - vte
+- date: 2026-02
+  society: NICE
+  title: Type 2 diabetes (NG28 update)
+  diseases:
+    - t2d
+- date: 2026-02
+  society: NICE
+  title: Hypertension in adults (NG136 update)
+  diseases:
+    - hypertension
+- date: '2026-01-26'
+  society: AHA/ASA
+  title: Early management of acute ischemic stroke
+  diseases:
+    - stroke
+- date: 2026-01
+  society: KDIGO
+  title: Anemia in chronic kidney disease
+  diseases:
+    - ckd
+- date: '2025-12-18'
+  society: ACC/AHA
+  title: Adult congenital heart disease
+  diseases:
+    - valve
+- date: '2025-12-04'
+  society: Canadian Stroke Best Practices
+  title: Acute stroke management
+  diseases:
+    - stroke
+- date: '2025-12-01'
+  society: WHO
+  title: GLP-1 therapies for obesity
+  diseases:
+    - obesity
+- date: '2025-11-04'
+  society: AASLD/IDSA
+  title: Chronic hepatitis B treatment focused update
+  diseases:
+    - viral-hepatitis
+- date: '2025-11-03'
+  society: ACR
+  title: Systemic lupus erythematosus
+  diseases:
+    - sle
+- date: 2025-09
+  society: KDIGO
+  title: IgA nephropathy and IgA vasculitis
+  diseases:
+    - igan
+- date: '2025-08-29'
+  society: ESC/EACTS
+  title: Valvular heart disease
+  diseases:
+    - valve
+- date: '2025-08-29'
+  society: ESC/EAS
+  title: Dyslipidaemias focused update
+  diseases:
+    - lipids
+- date: '2025-08-20'
+  society: ATA
+  title: Differentiated thyroid cancer
+  diseases:
+    - dtc
+- date: '2025-08-14'
+  society: AHA/ACC
+  title: High blood pressure in adults
+  diseases:
+    - hypertension
+- date: '2025-07-18'
+  society: ATS
+  title: Community-acquired pneumonia focused update
+  diseases:
+    - cap-respiratory
+- date: '2025-07-17'
+  society: IDSA
+  title: Complicated urinary tract infection
+  diseases:
+    - uti-gonorrhea
+- date: '2025-07-14'
+  society: Endocrine Society
+  title: Primary aldosteronism
+  diseases:
+    - adrenal-pituitary
+- date: '2025-06-23'
+  society: BSG
+  title: Inflammatory bowel disease in adults
+  diseases:
+    - uc
+    - crohn
+- date: '2025-06-17'
+  society: AAD
+  title: Atopic dermatitis systemic therapy focused update
+  diseases:
+    - atopic-derm
+- date: '2025-06-03'
+  society: ACG
+  title: Ulcerative colitis
+  diseases:
+    - uc
+- date: '2025-06-03'
+  society: ACG
+  title: Crohn's disease
+  diseases:
+    - crohn
+- date: '2025-05-07'
+  society: ACR
+  title: Lupus nephritis
+  diseases:
+    - sle
+- date: '2025-02-27'
+  society: ACC/AHA
+  title: Acute coronary syndromes
+  diseases:
+    - acs
+- date: 2025-01
+  society: KDIGO
+  title: Autosomal dominant polycystic kidney disease
+  diseases:
+    - adpkd-transplant
+- date: '2025'
+  society: KDIGO
+  title: Nephrotic syndrome in children
+  diseases:
+    - nephrotic

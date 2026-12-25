@@ -1,0 +1,422 @@
+area: musculoskeletal
+area_label: Musculoskeletal
+group: Musculoskeletal
+diseases:
+  - id: oa-cartilage
+    name: Osteoarthritis and cartilage defects
+    also_known_as:
+      - MACI
+      - MSC
+      - knee
+    search_terms:
+      - osteoarthritis
+      - cartilage defect
+    overview: The most common joint disease. No drug or cell therapy has been proven to modify osteoarthritis, although
+      cultured chondrocytes repair focal cartilage defects.
+    workup:
+      - Clinical diagnosis
+      - X-ray if it changes management
+      - BMI
+      - MRI for focal defects and alignment
+    guidelines:
+      - society: ACR
+        topic: Osteoarthritis of the hand, hip and knee
+        year: 2026
+      - society: OARSI
+        topic: Non-surgical management
+        year: 2019
+      - society: NICE
+        topic: Osteoarthritis (NG226)
+        year: 2022
+      - society: AAOS
+        topic: Knee osteoarthritis
+        year: 2021
+    where_guidelines_differ: Intra-articular hyaluronic acid and platelet-rich plasma are accepted in some European
+      consensus papers but not supported by NICE. Cell injections for osteoarthritis are not recommended outside
+      trials by major Western guidelines.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: oa-cartilage-01
+        stage: Any
+        line: Foundation
+        population: All
+        first_choice:
+          - Exercise therapy, weight loss, education
+        alternatives:
+          - Walking aid
+        evidence:
+          - IDEA knee trial
+        fda_dates: []
+        key_point: Exercise works at every stage.
+      - id: oa-cartilage-02
+        stage: Knee OA
+        line: Drug therapy
+        population: Symptomatic
+        first_choice:
+          - Topical NSAID, then oral NSAID with gastroprotection
+        alternatives:
+          - Intra-articular corticosteroid
+          - Duloxetine
+        evidence:
+          - Network meta-analysis
+        fda_dates: []
+        key_point: Avoid opioids.
+      - id: oa-cartilage-03
+        stage: Knee OA with obesity
+        line: Metabolic
+        population: BMI 30 or more
+        first_choice:
+          - Semaglutide
+        alternatives:
+          - Metabolic surgery before arthroplasty
+        evidence:
+          - STEP 9
+        fda_dates: []
+        key_point: Pain falls along with weight.
+      - id: oa-cartilage-04
+        stage: Focal cartilage defect
+        line: Cell therapy
+        population: Symptomatic full-thickness, up to about age 55
+        first_choice:
+          - Autologous cultured chondrocytes on membrane (MACI)
+        alternatives:
+          - Microfracture for small lesions
+          - Osteochondral graft
+        evidence:
+          - SUMMIT MACI
+        fda_dates: []
+        key_point: Correct alignment and meniscus problems too.
+      - id: oa-cartilage-05
+        stage: Knee OA
+        line: Cell therapy, regional or investigational
+        population: Selected patients
+        first_choice:
+          - Clinical trial participation
+        alternatives:
+          - Cartistem (Korea)
+          - Autologous synovial MSC product for meniscal injury (Japan, 2026)
+        evidence:
+          - MILES
+          - Phase 3 Cartistem
+        fda_dates: []
+        key_point: Many clinics sell unproven cell products; check regulatory status.
+      - id: oa-cartilage-06
+        stage: End-stage
+        line: Surgical
+        population: Failed conservative care
+        first_choice:
+          - Joint replacement
+        alternatives:
+          - Osteotomy or partial replacement in younger patients
+        evidence:
+          - TOPKAT
+        fda_dates: []
+        key_point: Do not delay for BMI alone.
+  - id: osteoporosis
+    name: Osteoporosis
+    also_known_as:
+      - anabolic first
+      - romosozumab
+    search_terms:
+      - osteoporosis
+    overview: Treat fracture risk, not only bone density. For very high risk, building bone first and then preserving
+      it gives better results.
+    workup:
+      - DXA with vertebral fracture assessment
+      - FRAX
+      - vitamin D, calcium, PTH, TSH, protein electrophoresis
+      - falls risk
+      - dental review
+    guidelines:
+      - society: ACP
+        topic: Pharmacologic treatment of osteoporosis (living)
+        year: 2026
+      - society: AACE
+        topic: Postmenopausal osteoporosis
+        year: 2020
+      - society: Endocrine Society
+        topic: Postmenopausal osteoporosis
+        year: 2020
+      - society: ACR
+        topic: Glucocorticoid-induced osteoporosis
+        year: 2022
+      - society: NOGG
+        topic: UK guideline
+        year: 2024
+    where_guidelines_differ: ACP keeps bisphosphonates first for nearly all; endocrine societies advise anabolic
+      first in very high risk.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: osteoporosis-01
+        stage: High risk
+        line: 1st line
+        population: T-score -2.5 or lower, or fragility fracture
+        first_choice:
+          - Alendronate, risedronate or zoledronate
+        alternatives:
+          - Denosumab if renal impairment
+        evidence:
+          - FIT
+          - HORIZON
+        fda_dates: []
+        key_point: Reassess after 3–5 years.
+      - id: osteoporosis-02
+        stage: Very high risk
+        line: 1st line
+        population: Recent or multiple fractures
+        first_choice:
+          - Romosozumab, teriparatide or abaloparatide, then antiresorptive
+        alternatives:
+          - Zoledronate
+        evidence:
+          - ARCH
+          - VERO
+          - ACTIVE
+        fda_dates: []
+        key_point: Avoid romosozumab after recent MI or stroke.
+      - id: osteoporosis-03
+        stage: On denosumab
+        line: Transition
+        population: Stopping
+        first_choice:
+          - Follow with bisphosphonate
+        alternatives:
+          - Continue denosumab
+        evidence:
+          - FREEDOM extension
+        fda_dates: []
+        key_point: Rebound vertebral fractures if missed.
+      - id: osteoporosis-04
+        stage: Glucocorticoid-treated
+        line: Prevention
+        population: 2.5 mg/day or more for 3 months or longer
+        first_choice:
+          - Oral or IV bisphosphonate by risk
+        alternatives:
+          - Anabolic agent if very high risk
+        evidence:
+          - ACR 2022
+        fda_dates: []
+        key_point: Calcium and vitamin D.
+  - id: gout
+    name: Gout
+    also_known_as:
+      - urate-lowering
+      - febuxostat
+      - colchicine
+    search_terms:
+      - gout
+    overview: Curable crystal disease that is usually undertreated. Aim for a serum urate below 6 mg/dL and keep
+      it there.
+    workup:
+      - Crystal confirmation or ultrasound/dual-energy CT
+      - urate
+      - renal function
+      - HLA-B*58:01 before allopurinol in Southeast Asian and African American patients
+    guidelines:
+      - society: ACR
+        topic: Management of gout
+        year: 2020
+      - society: EULAR
+        topic: Gout
+        year: 2016
+      - society: NICE
+        topic: Gout (NG219)
+        year: 2022
+    where_guidelines_differ: ACP once favored treat-to-symptoms; ACR, EULAR and NICE support treat-to-target.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: gout-01
+        stage: Flare
+        line: Acute
+        population: Any
+        first_choice:
+          - Colchicine, NSAID or glucocorticoid
+        alternatives:
+          - Anakinra or canakinumab
+        evidence:
+          - AGREE
+        fda_dates: []
+        key_point: Start within 24 hours; continue urate-lowering drug.
+      - id: gout-02
+        stage: Prevention
+        line: 1st line
+        population: Two or more flares a year, tophi, or CKD
+        first_choice:
+          - Allopurinol, low start and titrate
+        alternatives:
+          - Febuxostat
+        evidence:
+          - CARES
+          - FAST
+          - STOP Gout
+        fda_dates: []
+        key_point: Flare prophylaxis for 3–6 months.
+      - id: gout-03
+        stage: Refractory
+        line: Escalation
+        population: Target not reached
+        first_choice:
+          - Add uricosuric
+          - Pegloticase with methotrexate
+        alternatives:
+          - Surgery for tophi
+        evidence:
+          - MIRROR RCT
+        fda_dates: []
+        key_point: Check G6PD before pegloticase.
+  - id: bone-growth
+    name: Achondroplasia, FOP and other skeletal dysplasias
+    also_known_as:
+      - CNP analogs
+      - activin A
+      - ossification
+    search_terms:
+      - achondroplasia
+      - fibrodysplasia ossificans progressiva
+      - X-linked hypophosphatemia
+    overview: Rare genetic bone diseases with newly available targeted therapy; three were approved in 2026.
+    workup:
+      - FGFR3 or ACVR1 genotype
+      - open growth plates
+      - foramen magnum MRI in infants
+      - low-dose CT in FOP
+      - avoid biopsy and intramuscular injections in FOP
+    guidelines:
+      - society: International consensus
+        topic: Achondroplasia diagnosis and care
+        year: 2022
+      - society: ICC on FOP
+        topic: Medical management
+        year: 2024
+      - society: ERN BOND
+        topic: Skeletal dysplasia guidance
+        year: null
+    where_guidelines_differ: Consensus documents were written before these approvals.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: bone-growth-01
+        stage: Achondroplasia
+        line: Growth
+        population: Open epiphyses
+        first_choice:
+          - Vosoritide (daily)
+          - Navepegritide (weekly)
+        alternatives:
+          - Infigratinib in trials
+          - Limb lengthening
+        evidence:
+          - Vosoritide phase 3
+          - ApproaCH
+        fda_dates:
+          - '2026-02-27'
+        key_point: Goal is function and proportionality, not height alone.
+      - id: bone-growth-02
+        stage: FOP
+        line: Prevention of ossification
+        population: ACVR1 mutation
+        first_choice:
+          - Garetosmab
+          - Zilurgisertib
+        alternatives:
+          - Palovarotene
+          - Steroid burst for flares
+        evidence:
+          - OPTIMA
+          - PROGRESS FOP
+        fda_dates:
+          - '2026-08-19'
+          - '2026-09-25'
+        key_point: Avoid trauma and unnecessary surgery.
+      - id: bone-growth-03
+        stage: X-linked hypophosphatemia
+        line: Treatment
+        population: FGF23 excess
+        first_choice:
+          - Burosumab
+        alternatives:
+          - Phosphate + calcitriol
+        evidence:
+          - Burosumab phase 3
+        fda_dates: []
+        key_point: Monitor phosphate and PTH.
+  - id: back-pain
+    name: Low back pain and acute pain
+    also_known_as:
+      - suzetrigine
+      - NSAID
+    search_terms:
+      - low back pain
+      - acute pain
+    overview: Most episodes improve within weeks. Staying active beats bed rest, and imaging rarely helps without
+      red flags.
+    workup:
+      - Red flags (cancer, infection, cauda equina, fracture)
+      - STarT Back
+      - no routine imaging
+    guidelines:
+      - society: NICE
+        topic: Low back pain and sciatica (NG59)
+        year: 2026
+      - society: ACP
+        topic: Noninvasive treatments for low back pain
+        year: 2017
+      - society: WHO
+        topic: Chronic primary low back pain
+        year: 2023
+    where_guidelines_differ: Strong agreement on exercise and against opioids and routine injections.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: back-pain-01
+        stage: Acute back pain
+        line: 1st line
+        population: No red flags
+        first_choice:
+          - Education, activity, heat, NSAID
+        alternatives:
+          - Manual therapy
+        evidence:
+          - OPAL
+        fda_dates: []
+        key_point: Opioids gave no benefit.
+      - id: back-pain-02
+        stage: Chronic back pain
+        line: 1st line
+        population: Over 12 weeks
+        first_choice:
+          - Exercise program, psychological therapy
+        alternatives:
+          - Duloxetine
+        evidence:
+          - RESTORE
+        fda_dates: []
+        key_point: Multidisciplinary care.
+      - id: back-pain-03
+        stage: Acute moderate to severe pain
+        line: Non-opioid
+        population: Postoperative or injury
+        first_choice:
+          - NSAID + acetaminophen
+          - Suzetrigine
+        alternatives:
+          - Short opioid course
+        evidence:
+          - NAVIGATE 1 suzetrigine
+        fda_dates:
+          - '2025-01-30'
+        key_point: Suzetrigine blocks NaV1.8 in peripheral nerves.

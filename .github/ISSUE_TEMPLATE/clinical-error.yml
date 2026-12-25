@@ -1,0 +1,19 @@
+name: Report a clinical error
+description: Something in a pathway is wrong, outdated or unsafe
+labels: [clinical]
+body:
+  - type: input
+    id: where
+    attributes: {label: Disease and situation, placeholder: "HER2-positive breast cancer, metastatic, 1st line"}
+    validations: {required: true}
+  - type: textarea
+    id: wrong
+    attributes: {label: What is wrong and what should it say?}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: Source, placeholder: "PMID, guideline name and version, or label link"}
+    validations: {required: true}
+  - type: input
+    id: interest
+    attributes: {label: Your role and any conflict of interest}

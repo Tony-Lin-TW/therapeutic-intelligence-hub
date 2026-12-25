@@ -1,0 +1,783 @@
+area: oncology
+area_label: Oncology
+group: Breast cancer
+diseases:
+  - id: breast-hr
+    name: HR-positive, HER2-negative breast cancer
+    also_known_as:
+      - ER+
+      - luminal A
+      - luminal B
+      - HER2-low
+      - HER2-ultralow
+      - ESR1
+      - PIK3CA
+    search_terms:
+      - breast cancer
+      - hormone receptor-positive
+    overview: The most common subtype. Endocrine therapy is the backbone; the questions are who also needs chemotherapy
+      or a CDK4/6 inhibitor in early disease, and which resistance mechanism (ESR1, PIK3CA/AKT1/PTEN) to target
+      in metastatic disease.
+    workup:
+      - ER, PR, HER2 (including low and ultralow in metastatic disease), Ki-67 and grade
+      - genomic assay (21-gene or 70-gene) in eligible early disease
+      - germline BRCA1/2 and PALB2
+      - ctDNA or tissue for ESR1, PIK3CA, AKT1, PTEN in metastatic disease
+      - menopausal status
+    guidelines:
+      - society: ESMO
+        topic: Early breast cancer
+        year: 2026
+      - society: ESMO
+        topic: Metastatic breast cancer (living guideline v2.0)
+        year: 2026
+      - society: ASCO
+        topic: Endocrine and targeted therapy for HR+/HER2- disease
+        year: null
+      - society: NCCN
+        topic: Breast Cancer
+        year: null
+      - society: St. Gallen
+        topic: Early breast cancer consensus
+        year: null
+      - society: ABC
+        topic: Advanced breast cancer consensus (ABC8)
+        year: 2026
+    where_guidelines_differ: FDA now has several oral SERDs and a PROTAC for ESR1-mutated disease, while availability
+      in Europe and Asia lags. Guidelines also differ on acting on an ESR1 mutation before radiological progression
+      (the SERENA-6 strategy), because the overall survival effect was immature.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: breast-hr-01
+        stage: Early
+        line: Adjuvant
+        population: Low clinical or genomic risk
+        first_choice:
+          - Aromatase inhibitor (postmenopausal)
+          - Tamoxifen or ovarian suppression + endocrine therapy (premenopausal)
+        alternatives:
+          - Tamoxifen if AI not tolerated
+        evidence:
+          - TAILORx
+          - MINDACT
+          - SOFT
+          - TEXT
+        fda_dates: []
+        key_point: Chemotherapy can be omitted safely in most patients with a low genomic score.
+      - id: breast-hr-02
+        stage: Early
+        line: Adjuvant
+        population: High genomic risk, or premenopausal with 1–3 positive nodes
+        first_choice:
+          - Chemotherapy, then endocrine therapy
+        alternatives:
+          - Ovarian suppression + AI in selected premenopausal patients
+        evidence:
+          - RxPONDER
+          - TAILORx
+        fda_dates: []
+        key_point: Part of the chemotherapy effect in premenopausal women is ovarian suppression.
+      - id: breast-hr-03
+        stage: Early
+        line: Adjuvant escalation
+        population: Node-positive high risk
+        first_choice:
+          - Abemaciclib for 2 years + endocrine therapy
+        alternatives:
+          - Ribociclib for 3 years + aromatase inhibitor (stage II–III, broader eligibility)
+        evidence:
+          - monarchE
+          - NATALEE
+        fda_dates: []
+        key_point: monarchE has reported an overall survival benefit. Diarrhea and VTE with abemaciclib; neutropenia,
+          liver tests and QTc with ribociclib.
+      - id: breast-hr-04
+        stage: Early
+        line: Adjuvant
+        population: Stage I–III at intermediate to high risk of recurrence
+        first_choice:
+          - Giredestrant as the endocrine backbone
+        alternatives:
+          - Aromatase inhibitor or tamoxifen
+        evidence:
+          - lidERA
+        fda_dates:
+          - '2026-11-23'
+        key_point: First oral SERD approved in the adjuvant setting. How it combines with adjuvant CDK4/6 inhibitors
+          is still being defined.
+      - id: breast-hr-05
+        stage: Early
+        line: Adjuvant
+        population: Germline BRCA1/2 mutation, high risk
+        first_choice:
+          - Olaparib for 1 year + endocrine therapy
+        alternatives:
+          - CDK4/6 inhibitor strategy if olaparib unsuitable
+        evidence:
+          - OlympiA
+        fda_dates: []
+        key_point: Do not give olaparib and a CDK4/6 inhibitor together; sequence if both are indicated.
+      - id: breast-hr-06
+        stage: Early
+        line: Bone protection
+        population: Postmenopausal or on ovarian suppression
+        first_choice:
+          - Adjuvant bisphosphonate in patients at meaningful recurrence risk
+        alternatives:
+          - Denosumab for bone density
+        evidence:
+          - EBCTCG meta-analysis
+        fda_dates: []
+        key_point: Check vitamin D, calcium and dental status.
+      - id: breast-hr-07
+        stage: Metastatic
+        line: 1st line
+        population: De novo or relapse more than 12 months after adjuvant endocrine therapy
+        first_choice:
+          - Aromatase inhibitor + CDK4/6 inhibitor (ribociclib often favored for survival data)
+        alternatives:
+          - Abemaciclib or palbociclib as partner
+          - Endocrine therapy alone if frail
+        evidence:
+          - MONALEESA-2
+          - MONALEESA-7
+          - MONARCH 3
+          - PALOMA-2
+        fda_dates: []
+        key_point: CDK4/6 therapy is also favored over chemotherapy in most patients with visceral disease (RIGHT
+          Choice).
+      - id: breast-hr-08
+        stage: Metastatic
+        line: 1st line, molecular switch
+        population: ESR1 mutation emerging in ctDNA on AI + CDK4/6 inhibitor, before progression
+        first_choice:
+          - Switch AI to camizestrant and continue the CDK4/6 inhibitor
+        alternatives:
+          - Continue current therapy until progression
+        evidence:
+          - SERENA-6
+        fda_dates:
+          - '2026-09-04'
+        key_point: Accelerated approval. Requires serial ctDNA testing, so discuss the limits of current evidence.
+      - id: breast-hr-09
+        stage: Metastatic
+        line: 1st line
+        population: Relapse on or within 12 months of adjuvant endocrine therapy, PIK3CA-mutated
+        first_choice:
+          - Inavolisib + palbociclib + fulvestrant
+        alternatives:
+          - Fulvestrant + CDK4/6 inhibitor
+        evidence:
+          - INAVO120
+        fda_dates: []
+        key_point: Overall survival benefit reported. Hyperglycemia, stomatitis and diarrhea need proactive management.
+      - id: breast-hr-10
+        stage: Metastatic
+        line: 1st line
+        population: Relapse on or within 12 months of adjuvant endocrine therapy, no PIK3CA mutation
+        first_choice:
+          - Fulvestrant + CDK4/6 inhibitor
+        alternatives:
+          - Chemotherapy or ADC for visceral crisis
+        evidence:
+          - PALOMA-3
+          - MONALEESA-3
+          - MONARCH 2
+        fda_dates: []
+        key_point: Prior adjuvant CDK4/6 exposure and interval influence the choice.
+      - id: breast-hr-11
+        stage: Metastatic
+        line: 2nd line
+        population: ESR1 mutation
+        first_choice:
+          - Elacestrant, imlunestrant or vepdegestrant alone
+          - Imlunestrant + abemaciclib
+          - Giredestrant + everolimus
+        alternatives:
+          - Fulvestrant-based combinations
+        evidence:
+          - EMERALD
+          - EMBER-3
+          - VERITAC-2
+          - evERA
+        fda_dates:
+          - '2025-09-25'
+          - '2026-05-01'
+          - '2026-09-18'
+          - '2026-11-16'
+        key_point: Longer prior benefit from CDK4/6 therapy predicts endocrine sensitivity. No head-to-head data
+          between these agents.
+      - id: breast-hr-12
+        stage: Metastatic
+        line: 2nd line
+        population: PIK3CA, AKT1 or PTEN alteration
+        first_choice:
+          - Capivasertib + fulvestrant
+        alternatives:
+          - Alpelisib + fulvestrant (PIK3CA only)
+        evidence:
+          - CAPItello-291
+          - SOLAR-1
+        fda_dates: []
+        key_point: Screen glucose and HbA1c. Rash and diarrhea are common.
+      - id: breast-hr-13
+        stage: Metastatic
+        line: 2nd line
+        population: No PIK3CA mutation detected
+        first_choice:
+          - Gedatolisib + fulvestrant, with or without palbociclib
+        alternatives:
+          - Everolimus + endocrine therapy
+          - Fulvestrant + switched CDK4/6 inhibitor
+        evidence:
+          - VIKTORIA-1
+          - postMONARCH
+          - BOLERO-2
+        fda_dates:
+          - '2026-07-14'
+        key_point: Gedatolisib is an intravenous pan-PI3K/mTOR inhibitor. Stomatitis prophylaxis is advised.
+      - id: breast-hr-14
+        stage: Metastatic
+        line: 2nd line or later
+        population: Germline BRCA1/2 (and PALB2)
+        first_choice:
+          - Olaparib or talazoparib
+        alternatives:
+          - Platinum chemotherapy
+        evidence:
+          - OlympiAD
+          - EMBRACA
+        fda_dates: []
+        key_point: Monitor for anemia. PARP inhibitor use in PALB2 is guideline-supported but may be off label.
+      - id: breast-hr-15
+        stage: Metastatic
+        line: Endocrine-refractory
+        population: HER2-low or HER2-ultralow
+        first_choice:
+          - Trastuzumab deruxtecan
+        alternatives:
+          - Capecitabine or taxane
+          - Sacituzumab govitecan
+          - Datopotamab deruxtecan
+        evidence:
+          - DESTINY-Breast06
+          - DESTINY-Breast04
+        fda_dates: []
+        key_point: ILD monitoring is essential. HER2-ultralow means faint staining in up to 10% of cells.
+      - id: breast-hr-16
+        stage: Metastatic
+        line: After chemotherapy
+        population: HER2 IHC 0, or T-DXd already used
+        first_choice:
+          - Sacituzumab govitecan
+          - Datopotamab deruxtecan
+        alternatives:
+          - Eribulin, vinorelbine or other single-agent chemotherapy
+        evidence:
+          - TROPiCS-02
+          - TROPION-Breast01
+        fda_dates:
+          - '2025-01-17'
+        key_point: Data on using one TOPO1 ADC after another are limited, and cross-resistance is likely.
+  - id: breast-her2
+    name: HER2-positive breast cancer
+    also_known_as:
+      - ERBB2
+      - HER2 IHC 3+
+      - ISH amplified
+      - brain metastases
+    search_terms:
+      - HER2-positive breast cancer
+      - breast cancer
+    overview: Defined by HER2 IHC 3+ or gene amplification. Antibody-drug conjugates, led by trastuzumab deruxtecan,
+      have moved into the first-line metastatic, neoadjuvant and post-neoadjuvant settings.
+    workup:
+      - HER2 IHC and ISH (ASCO/CAP)
+      - ER and PR
+      - baseline and serial LVEF
+      - baseline chest CT before T-DXd
+      - brain MRI at low threshold in metastatic disease
+      - repeat HER2 on residual disease or relapse
+    guidelines:
+      - society: ESMO
+        topic: Early breast cancer
+        year: 2026
+      - society: ESMO
+        topic: Metastatic breast cancer (living guideline v2.0)
+        year: 2026
+      - society: ASCO
+        topic: Systemic therapy for HER2-positive breast cancer
+        year: null
+      - society: NCCN
+        topic: Breast Cancer
+        year: null
+      - society: ABC
+        topic: Advanced breast cancer consensus (ABC8)
+        year: 2026
+    where_guidelines_differ: 'In first-line metastatic disease T-DXd + pertuzumab is FDA approved, and the 2026
+      ESMO guideline lists it alongside taxane-pertuzumab-trastuzumab (THP), noting that EMA approval was pending
+      at publication. Several strategies now compete: ADC first, or THP followed by intensified maintenance.'
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: breast-her2-01
+        stage: Early
+        line: Small, node-negative
+        population: Stage I
+        first_choice:
+          - Surgery, then paclitaxel + trastuzumab
+        alternatives:
+          - Neoadjuvant therapy for tumors near 2 cm
+          - Trastuzumab emtansine in selected patients
+        evidence:
+          - APT
+          - ATEMPT
+        fda_dates: []
+        key_point: De-escalated treatment gives excellent long-term outcomes.
+      - id: breast-her2-02
+        stage: Early
+        line: Neoadjuvant
+        population: Stage II–III
+        first_choice:
+          - Trastuzumab deruxtecan followed by THP
+          - Docetaxel, carboplatin, trastuzumab, pertuzumab (TCHP)
+        alternatives:
+          - Anthracycline-taxane sequence with dual HER2 blockade
+        evidence:
+          - DESTINY-Breast11
+          - TRAIN-2
+          - TRYPHAENA
+        fda_dates:
+          - '2026-05-15'
+        key_point: T-DXd-THP raised pCR over dose-dense AC-THP and avoids an anthracycline.
+      - id: breast-her2-03
+        stage: Early
+        line: Post-neoadjuvant
+        population: pCR
+        first_choice:
+          - Complete 1 year of trastuzumab, with pertuzumab if initially node-positive
+        alternatives:
+          - Trastuzumab alone if low risk
+        evidence:
+          - APHINITY
+          - HERA
+        fda_dates: []
+        key_point: Add endocrine therapy if HR-positive.
+      - id: breast-her2-04
+        stage: Early
+        line: Post-neoadjuvant
+        population: Residual invasive disease
+        first_choice:
+          - Trastuzumab deruxtecan (high-risk residual disease)
+        alternatives:
+          - Trastuzumab emtansine
+        evidence:
+          - DESTINY-Breast05
+          - KATHERINE
+        fda_dates:
+          - '2026-05-15'
+        key_point: T-DXd reduced invasive events versus T-DM1 in high-risk residual disease. Plan the timing of
+          radiotherapy and watch for ILD.
+      - id: breast-her2-05
+        stage: Metastatic
+        line: 1st line
+        population: Untreated, any HR status
+        first_choice:
+          - Trastuzumab deruxtecan + pertuzumab
+          - Taxane + trastuzumab + pertuzumab (THP)
+        alternatives:
+          - Trastuzumab-pertuzumab with endocrine therapy or vinorelbine if unfit for a taxane
+        evidence:
+          - DESTINY-Breast09
+          - CLEOPATRA
+        fda_dates:
+          - '2025-12-15'
+        key_point: Weigh longer PFS against continuous ADC exposure, ILD and nausea. THP has mature survival data.
+      - id: breast-her2-06
+        stage: Metastatic
+        line: Maintenance
+        population: HR-positive, no progression after induction
+        first_choice:
+          - Trastuzumab + pertuzumab + endocrine therapy + palbociclib
+        alternatives:
+          - Trastuzumab + pertuzumab + endocrine therapy
+        evidence:
+          - PATINA
+        fda_dates:
+          - '2026-06-24'
+        key_point: Evidence applies after taxane-based induction, not after first-line T-DXd.
+      - id: breast-her2-07
+        stage: Metastatic
+        line: Maintenance
+        population: Any HR status, no progression after induction
+        first_choice:
+          - Trastuzumab + pertuzumab + tucatinib
+        alternatives:
+          - Trastuzumab + pertuzumab
+        evidence:
+          - HER2CLIMB-05
+        fda_dates:
+          - '2026-10-07'
+        key_point: Consider when CNS protection is a priority. Monitor liver tests and diarrhea.
+      - id: breast-her2-08
+        stage: Metastatic
+        line: 2nd line
+        population: T-DXd not used before
+        first_choice:
+          - Trastuzumab deruxtecan
+        alternatives:
+          - Tucatinib + trastuzumab + capecitabine
+          - Trastuzumab emtansine if T-DXd is unavailable
+        evidence:
+          - DESTINY-Breast03
+          - HER2CLIMB
+        fda_dates: []
+        key_point: Overall survival benefit over T-DM1.
+      - id: breast-her2-09
+        stage: Metastatic
+        line: After first-line T-DXd
+        population: Progression on or after T-DXd
+        first_choice:
+          - Tucatinib + trastuzumab + capecitabine
+        alternatives:
+          - Trastuzumab emtansine
+          - Trastuzumab + chemotherapy
+          - Clinical trial
+        evidence:
+          - HER2CLIMB
+        fda_dates: []
+        key_point: Evidence after first-line T-DXd is limited. Recheck HER2 status, since loss of expression occurs.
+      - id: breast-her2-10
+        stage: Metastatic
+        line: Brain metastases
+        population: Active or stable CNS disease
+        first_choice:
+          - 'Local therapy (SRS or surgery) plus CNS-active systemic therapy: tucatinib-based or trastuzumab deruxtecan'
+        alternatives:
+          - Continue current systemic therapy if progression is only in the brain and is locally treated
+        evidence:
+          - HER2CLIMB
+          - DESTINY-Breast12
+        fda_dates: []
+        key_point: Small asymptomatic lesions may be managed with systemic therapy first after multidisciplinary
+          review.
+      - id: breast-her2-11
+        stage: Metastatic
+        line: Later line
+        population: After T-DXd and tucatinib
+        first_choice:
+          - Trastuzumab + a new chemotherapy partner
+        alternatives:
+          - Margetuximab + chemotherapy
+          - Neratinib + capecitabine
+          - Lapatinib combinations
+          - Pyrotinib in some regions
+        evidence:
+          - SOPHIA
+          - NALA
+        fda_dates: []
+        key_point: Maintain HER2 blockade while benefit and tolerance continue.
+  - id: breast-tnbc
+    name: Triple-negative breast cancer
+    also_known_as:
+      - TNBC
+      - TROP2
+      - PD-L1
+      - BRCA
+    search_terms:
+      - triple-negative breast cancer
+      - breast cancer
+    overview: 'TNBC lacks ER, PR and HER2 amplification. It relapses early, so treatment is front-loaded: neoadjuvant
+      chemo-immunotherapy in stage II–III, and since 2026 TROP2-directed ADCs in first-line metastatic disease.'
+    workup:
+      - ER, PR, HER2 (record HER2-low)
+      - PD-L1 22C3 CPS in metastatic disease
+      - germline BRCA1/2 and PALB2 for all
+      - thyroid, cortisol and glucose baseline before immunotherapy
+      - brain MRI at low threshold
+    guidelines:
+      - society: ESMO
+        topic: Early breast cancer
+        year: 2026
+      - society: ESMO
+        topic: Metastatic breast cancer (living guideline v2.0)
+        year: 2026
+      - society: ASCO
+        topic: Triple-negative breast cancer systemic therapy
+        year: null
+      - society: NCCN
+        topic: Breast Cancer
+        year: null
+    where_guidelines_differ: Guidelines now place TROP2 ADCs first line. For patients who cannot have immunotherapy,
+      both datopotamab deruxtecan and sacituzumab govitecan are options; the 2026 ESMO text leans to Dato-DXd when
+      relapse occurs within 6 months of curative therapy, reflecting who was enrolled in the trials.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: breast-tnbc-01
+        stage: Early
+        line: Small, node-negative
+        population: T1a–b N0
+        first_choice:
+          - Surgery first
+          - adjuvant chemotherapy considered from T1b
+        alternatives:
+          - Observation for T1a
+        evidence:
+          - Cohort data
+        fda_dates: []
+        key_point: Absolute benefit of chemotherapy is small below 5 mm.
+      - id: breast-tnbc-02
+        stage: Early
+        line: Neoadjuvant
+        population: Stage II–III
+        first_choice:
+          - Pembrolizumab + carboplatin-paclitaxel then anthracycline-cyclophosphamide, surgery, then pembrolizumab
+        alternatives:
+          - Chemotherapy without immunotherapy if contraindicated
+        evidence:
+          - KEYNOTE-522
+        fda_dates: []
+        key_point: Overall survival benefit, independent of PD-L1. Endocrine immune toxicity can be permanent.
+      - id: breast-tnbc-03
+        stage: Early
+        line: Residual disease
+        population: No pCR
+        first_choice:
+          - Complete pembrolizumab, with capecitabine considered
+        alternatives:
+          - Olaparib if germline BRCA1/2
+        evidence:
+          - CREATE-X
+          - OlympiA
+          - KEYNOTE-522
+        fda_dates: []
+        key_point: Combining adjuvant pembrolizumab with capecitabine or olaparib is common practice but not from
+          randomized data.
+      - id: breast-tnbc-04
+        stage: Metastatic
+        line: 1st line
+        population: PD-L1 CPS 10 or higher
+        first_choice:
+          - Sacituzumab govitecan + pembrolizumab
+          - Chemotherapy + pembrolizumab
+        alternatives:
+          - Atezolizumab + nab-paclitaxel where available
+        evidence:
+          - ASCENT-04
+          - KEYNOTE-355
+        fda_dates:
+          - '2026-06-24'
+        key_point: Trials required a disease-free interval of at least 6 months.
+      - id: breast-tnbc-05
+        stage: Metastatic
+        line: 1st line
+        population: Not a candidate for PD-(L)1 therapy
+        first_choice:
+          - Datopotamab deruxtecan
+          - Sacituzumab govitecan
+        alternatives:
+          - Taxane or platinum chemotherapy
+        evidence:
+          - TROPION-Breast02
+          - ASCENT-03
+        fda_dates:
+          - '2026-05-22'
+          - '2026-06-24'
+        key_point: 'Different toxicity profiles: stomatitis, ocular surface events and ILD with Dato-DXd; neutropenia
+          and diarrhea with sacituzumab govitecan (higher risk in UGT1A1*28 homozygotes).'
+      - id: breast-tnbc-06
+        stage: Metastatic
+        line: 1st line or later
+        population: Germline BRCA1/2
+        first_choice:
+          - Olaparib or talazoparib
+          - Platinum
+        alternatives:
+          - TROP2 ADC
+        evidence:
+          - OlympiAD
+          - EMBRACA
+          - TNT
+        fda_dates: []
+        key_point: Order of PARP inhibitor and ADC has not been tested prospectively.
+      - id: breast-tnbc-07
+        stage: Metastatic
+        line: 2nd line
+        population: No prior TROP2 ADC
+        first_choice:
+          - Sacituzumab govitecan
+        alternatives:
+          - Eribulin, capecitabine or vinorelbine
+        evidence:
+          - ASCENT
+        fda_dates: []
+        key_point: Consider primary G-CSF prophylaxis in patients at risk of neutropenia.
+      - id: breast-tnbc-08
+        stage: Metastatic
+        line: 2nd line or later
+        population: HER2-low
+        first_choice:
+          - Trastuzumab deruxtecan
+        alternatives:
+          - Single-agent chemotherapy
+        evidence:
+          - DESTINY-Breast04
+        fda_dates: []
+        key_point: The TNBC subgroup was small. Activity after a TROP2 TOPO1 ADC is uncertain.
+      - id: breast-tnbc-09
+        stage: Metastatic
+        line: Later line
+        population: MSI-H, TMB-high or NTRK fusion
+        first_choice:
+          - Matched tumor-agnostic therapy
+        alternatives:
+          - Clinical trial
+        evidence:
+          - See tumor-agnostic page
+        fda_dates: []
+        key_point: Re-biopsy can reveal receptor change.
+  - id: breast-local
+    name: Breast cancer, local treatment and special situations
+    also_known_as:
+      - DCIS
+      - axilla
+      - radiotherapy
+      - pregnancy
+      - male breast cancer
+      - surveillance
+    search_terms:
+      - early breast cancer
+      - ductal carcinoma in situ
+      - breast radiotherapy
+    overview: Surgery and radiotherapy have become steadily less extensive without loss of cancer control. This
+      page covers decisions that cut across subtypes.
+    workup:
+      - Mammography and ultrasound, MRI in selected cases
+      - axillary ultrasound with needle biopsy of suspicious nodes
+      - clip placement before neoadjuvant therapy
+      - genetic counseling
+      - fertility discussion before treatment
+    guidelines:
+      - society: ESMO
+        topic: Early breast cancer
+        year: 2026
+      - society: ASCO
+        topic: Axillary management in early breast cancer
+        year: 2025
+      - society: NCCN
+        topic: Breast Cancer
+        year: null
+      - society: ESTRO
+        topic: Breast radiotherapy
+        year: null
+    where_guidelines_differ: Omission of sentinel node biopsy is spreading, but age and tumor-size cut-offs vary
+      between guidelines. Routine tumor markers and scans in asymptomatic survivors are not advised by any major
+      society.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: breast-local-01
+        stage: DCIS
+        line: Local treatment
+        population: Screen-detected or palpable DCIS
+        first_choice:
+          - Breast-conserving surgery with radiotherapy
+          - Mastectomy for extensive disease
+        alternatives:
+          - Endocrine therapy for ER-positive DCIS
+          - Omit radiotherapy in selected low-risk cases
+        evidence:
+          - NSABP B-17
+          - NSABP B-35
+        fda_dates: []
+        key_point: Radiotherapy halves local recurrence without changing survival.
+      - id: breast-local-02
+        stage: Early
+        line: Axilla
+        population: cN0, up to 2 positive sentinel nodes, breast conservation
+        first_choice:
+          - No axillary dissection
+        alternatives:
+          - Axillary radiotherapy
+        evidence:
+          - ACOSOG Z0011
+          - AMAROS
+          - SENOMAC
+        fda_dates: []
+        key_point: Lower lymphedema risk than dissection.
+      - id: breast-local-03
+        stage: Early
+        line: Axilla
+        population: Small HR+/HER2- tumor, normal axillary ultrasound, postmenopausal
+        first_choice:
+          - Consider omitting sentinel node biopsy
+        alternatives:
+          - Sentinel node biopsy if result would change systemic therapy
+        evidence:
+          - SOUND
+          - INSEMA
+        fda_dates: []
+        key_point: Check first whether nodal status is needed for a CDK4/6 decision.
+      - id: breast-local-04
+        stage: Early
+        line: Radiotherapy
+        population: After breast-conserving surgery
+        first_choice:
+          - Hypofractionated whole-breast radiotherapy, including 5-fraction schedules
+        alternatives:
+          - Partial-breast radiotherapy
+          - Omission in older low-risk patients on endocrine therapy
+        evidence:
+          - FAST-Forward
+          - START
+          - PRIME II
+        fda_dates: []
+        key_point: Boost for young patients or high-risk features.
+      - id: breast-local-05
+        stage: Early
+        line: Surveillance
+        population: Asymptomatic after treatment
+        first_choice:
+          - Clinical review and annual mammography
+        alternatives:
+          - MRI for high-risk genetics or dense breasts
+        evidence:
+          - Long-term follow-up trials
+        fda_dates: []
+        key_point: Routine ctDNA or whole-body imaging is not standard outside trials.
+      - id: breast-local-06
+        stage: Special
+        line: Pregnancy
+        population: Diagnosis during pregnancy
+        first_choice:
+          - Surgery at any stage
+          - Anthracycline-taxane chemotherapy after the first trimester
+        alternatives:
+          - Defer radiotherapy, endocrine and HER2 therapy until after delivery
+        evidence:
+          - Registry data
+        fda_dates: []
+        key_point: Trastuzumab causes oligohydramnios. Coordinate with obstetrics.
+      - id: breast-local-07
+        stage: Special
+        line: Male breast cancer
+        population: Usually ER-positive
+        first_choice:
+          - Treat as female disease by subtype
+          - Tamoxifen as adjuvant endocrine therapy
+        alternatives:
+          - AI only with a GnRH agonist
+        evidence:
+          - EORTC 10085
+        fda_dates: []
+        key_point: Offer germline testing to all men with breast cancer.

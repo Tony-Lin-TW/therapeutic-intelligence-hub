@@ -1,0 +1,5 @@
+streamlit>=1.69,<2
+pandas>=2.2
+altair>=5.5
+requests>=2.32
+PyYAML>=6.0

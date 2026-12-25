@@ -1,0 +1,1022 @@
+area: neuroscience
+area_label: Neuroscience and mental health
+group: Neuroscience and mental health
+diseases:
+  - id: ms-nmosd
+    name: Multiple sclerosis and NMOSD
+    also_known_as:
+      - anti-CD20
+      - S1P
+      - aquaporin-4
+    search_terms:
+      - multiple sclerosis
+      - neuromyelitis optica
+    overview: Two different demyelinating diseases. Early high-efficacy therapy improves long-term outcome in MS,
+      while some MS drugs worsen NMOSD.
+    workup:
+      - Brain and spine MRI
+      - CSF oligoclonal bands or kappa index
+      - AQP4 and MOG antibodies
+      - JC virus, hepatitis B, TB, varicella status
+      - pregnancy plans
+    guidelines:
+      - society: ECTRIMS/EAN
+        topic: Pharmacological treatment of MS
+        year: 2018
+      - society: AAN
+        topic: Disease-modifying therapies for MS
+        year: 2018
+      - society: McDonald criteria
+        topic: MS diagnosis revision
+        year: 2024
+    where_guidelines_differ: Formal guidelines still describe escalation as valid, but practice has moved to early
+      high-efficacy therapy.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: ms-nmosd-01
+        stage: Relapsing MS
+        line: 1st line
+        population: Active disease or poor prognostic features
+        first_choice:
+          - Ocrelizumab, ofatumumab, ublituximab or natalizumab
+        alternatives:
+          - S1P modulator
+          - Cladribine
+          - Dimethyl fumarate or teriflunomide for mild disease
+        evidence:
+          - OPERA
+          - ASCLEPIOS
+          - ULTIMATE
+        fda_dates: []
+        key_point: Vaccinate before anti-CD20. JC virus testing with natalizumab.
+      - id: ms-nmosd-02
+        stage: Primary progressive MS
+        line: Treatment
+        population: Early, active
+        first_choice:
+          - Ocrelizumab
+        alternatives:
+          - Symptomatic and rehabilitative therapy
+        evidence:
+          - ORATORIO
+        fda_dates: []
+        key_point: Benefit is modest.
+      - id: ms-nmosd-03
+        stage: Aggressive MS
+        line: Escalation
+        population: Breakthrough on high-efficacy therapy
+        first_choice:
+          - Autologous stem cell transplantation in expert centers
+        alternatives:
+          - Alemtuzumab
+        evidence:
+          - MIST
+        fda_dates: []
+        key_point: Best in young patients with inflammatory activity.
+      - id: ms-nmosd-04
+        stage: NMOSD
+        line: Relapse prevention
+        population: AQP4-positive
+        first_choice:
+          - Ravulizumab or eculizumab
+          - Inebilizumab
+          - Satralizumab
+        alternatives:
+          - Rituximab
+        evidence:
+          - PREVENT
+          - CHAMPION-NMOSD
+          - N-MOmentum
+        fda_dates: []
+        key_point: Meningococcal vaccination before complement inhibition.
+      - id: ms-nmosd-05
+        stage: Relapse
+        line: Acute
+        population: MS or NMOSD
+        first_choice:
+          - High-dose methylprednisolone
+        alternatives:
+          - Plasma exchange early in NMOSD
+        evidence:
+          - Standard practice
+        fda_dates: []
+        key_point: Rule out infection.
+  - id: mg
+    name: Myasthenia gravis
+    also_known_as:
+      - FcRn
+      - complement inhibitor
+      - thymectomy
+    search_terms:
+      - myasthenia gravis
+    overview: Autoantibodies block the neuromuscular junction. Fast-acting targeted drugs now allow lower steroid
+      use.
+    workup:
+      - AChR, MuSK and LRP4 antibodies
+      - chest CT for thymoma
+      - vital capacity
+      - medication review (aminoglycosides, fluoroquinolones, magnesium, checkpoint inhibitors)
+    guidelines:
+      - society: MGFA
+        topic: International consensus guidance
+        year: 2020
+      - society: EAN
+        topic: Myasthenia treatment
+        year: null
+      - society: AAN
+        topic: Thymectomy for myasthenia gravis
+        year: 2020
+    where_guidelines_differ: Consensus documents predate most targeted agents, including two complement-pathway
+      drugs approved in November 2026.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: mg-01
+        stage: Symptomatic
+        line: 1st line
+        population: All
+        first_choice:
+          - Pyridostigmine
+        alternatives:
+          - Dose timing before meals
+        evidence:
+          - Standard practice
+        fda_dates: []
+        key_point: Less effective in MuSK disease.
+      - id: mg-02
+        stage: Generalized
+        line: Immunotherapy
+        population: Persistent symptoms
+        first_choice:
+          - Prednisone with steroid-sparing agent (azathioprine, mycophenolate)
+        alternatives:
+          - Rituximab, especially in MuSK disease
+        evidence:
+          - RINOMAX
+        fda_dates: []
+        key_point: Start steroids low to avoid early worsening.
+      - id: mg-03
+        stage: Generalized
+        line: Targeted
+        population: AChR-positive, inadequate control
+        first_choice:
+          - 'FcRn blocker: efgartigimod, rozanolixizumab, nipocalimab'
+          - 'Complement inhibitor: ravulizumab, zilucoplan, gefurulimab, cemdisiran'
+        alternatives:
+          - Inebilizumab
+        evidence:
+          - ADAPT
+          - Vivacity-MG3
+          - CHAMPION MG
+          - RAISE
+          - PREVAIL
+          - NIMBLE
+        fda_dates:
+          - '2025-04-29'
+          - '2026-11-13'
+          - '2026-11-18'
+        key_point: FcRn blockade lowers IgG. Meningococcal vaccination for complement inhibitors.
+      - id: mg-04
+        stage: Thymectomy
+        line: Surgical
+        population: AChR-positive, age 18–65, or any thymoma
+        first_choice:
+          - Thymectomy
+        alternatives:
+          - Medical therapy alone
+        evidence:
+          - MGTX
+        fda_dates: []
+        key_point: Benefits accrue over years.
+      - id: mg-05
+        stage: Crisis
+        line: Emergency
+        population: Respiratory or bulbar failure
+        first_choice:
+          - IVIG or plasma exchange with ventilatory support
+        alternatives:
+          - FcRn blocker as rescue (emerging)
+        evidence:
+          - Standard practice
+        fda_dates: []
+        key_point: Watch vital capacity, not only saturation.
+  - id: alzheimer
+    name: Alzheimer disease
+    also_known_as:
+      - lecanemab
+      - donanemab
+      - ARIA
+      - tau PET
+    search_terms:
+      - Alzheimer disease
+      - Alzheimer's disease
+      - dementia
+    overview: Biomarkers now define the disease, and anti-amyloid antibodies modestly slow decline in early symptomatic
+      stages.
+    workup:
+      - Cognitive testing
+      - blood p-tau217, CSF or amyloid PET
+      - APOE genotype and MRI before antibody therapy
+      - reversible causes
+      - hearing and depression
+    guidelines:
+      - society: Alzheimer's Association
+        topic: Blood biomarker guideline
+        year: 2025
+      - society: Alzheimer's Association
+        topic: Diagnostic and staging criteria
+        year: 2024
+      - society: NICE
+        topic: Dementia (NG97)
+        year: null
+    where_guidelines_differ: US practice covers anti-amyloid antibodies; NICE did not recommend them on cost-effectiveness,
+      and EMA excludes APOE4 homozygotes.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: alzheimer-01
+        stage: Early symptomatic
+        line: Disease-modifying
+        population: Mild cognitive impairment or mild dementia, amyloid-positive
+        first_choice:
+          - Lecanemab
+          - Donanemab
+        alternatives:
+          - Risk factor management alone
+        evidence:
+          - CLARITY AD
+          - TRAILBLAZER-ALZ 2
+        fda_dates: []
+        key_point: MRI monitoring for ARIA. Avoid with anticoagulation unless carefully justified.
+      - id: alzheimer-02
+        stage: Mild to severe
+        line: Symptomatic
+        population: Dementia
+        first_choice:
+          - Donepezil, rivastigmine or galantamine
+          - Memantine in moderate-severe
+        alternatives:
+          - Combination therapy
+        evidence:
+          - DOMINO-AD
+        fda_dates: []
+        key_point: Check heart rate.
+      - id: alzheimer-03
+        stage: Agitation
+        line: Behavioral
+        population: Non-drug measures insufficient
+        first_choice:
+          - Brexpiprazole
+          - Dextromethorphan-bupropion
+        alternatives:
+          - Citalopram with ECG
+        evidence:
+          - ACCORD
+          - ADVANCE-1
+        fda_dates:
+          - '2026-04-30'
+        key_point: Antipsychotics carry a mortality warning. Treat pain and delirium first.
+      - id: alzheimer-04
+        stage: Diagnosis
+        line: Imaging
+        population: Uncertain stage
+        first_choice:
+          - Tau PET (flortaucipir, florquinitau)
+        alternatives:
+          - Amyloid PET
+        evidence: []
+        fda_dates:
+          - '2026-08-13'
+        key_point: Supports staging, not screening.
+  - id: parkinson
+    name: Parkinson disease
+    also_known_as:
+      - levodopa
+      - tavapadon
+      - iPSC therapy
+      - DBS
+    search_terms:
+      - Parkinson disease
+      - Parkinson's disease
+    overview: Loss of dopamine neurons causes the motor signs, but non-motor symptoms often matter as much. Japan
+      granted the first conditional approval for iPSC-derived dopaminergic cells in March 2026.
+    workup:
+      - Clinical diagnosis (MDS criteria)
+      - DaT scan if unclear
+      - genetic testing (GBA1, LRRK2)
+      - orthostatic pressure
+      - cognition and mood
+    guidelines:
+      - society: MDS
+        topic: Evidence-based medicine reviews
+        year: null
+      - society: NICE
+        topic: Parkinson's disease (NG71)
+        year: null
+      - society: AAN
+        topic: Dopaminergic therapy for motor symptoms in early PD
+        year: 2021
+    where_guidelines_differ: AAN favors levodopa as initial therapy; dopamine agonists are chosen less because of
+      impulse control disorders.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: parkinson-01
+        stage: Early
+        line: 1st line
+        population: Motor symptoms affecting life
+        first_choice:
+          - Levodopa-carbidopa
+        alternatives:
+          - MAO-B inhibitor
+          - Tavapadon
+          - Dopamine agonist
+        evidence:
+          - LEAP
+          - PD MED
+          - TEMPO-1
+        fda_dates:
+          - '2026-09-25'
+        key_point: Tavapadon is a once-daily D1/D5 partial agonist.
+      - id: parkinson-02
+        stage: Advanced
+        line: Motor fluctuations
+        population: Wearing off or dyskinesia
+        first_choice:
+          - Adjust levodopa
+          - add COMT, MAO-B or adenosine A2A inhibitor
+        alternatives:
+          - Amantadine for dyskinesia
+          - Extended-release levodopa
+        evidence:
+          - Standard practice
+        fda_dates: []
+        key_point: Diary-guided adjustment.
+      - id: parkinson-03
+        stage: Advanced
+        line: Device-aided
+        population: Refractory fluctuations
+        first_choice:
+          - Deep brain stimulation
+          - Subcutaneous foslevodopa infusion
+        alternatives:
+          - Intestinal gel
+          - Focused ultrasound
+        evidence:
+          - EARLYSTIM
+        fda_dates: []
+        key_point: Refer before cognitive decline.
+      - id: parkinson-04
+        stage: Cell therapy
+        line: Investigational/regional
+        population: Selected patients
+        first_choice:
+          - Raguneprocel (Amchepry), conditional approval in Japan
+        alternatives:
+          - Clinical trials (bemdaneprocel)
+        evidence:
+          - Kyoto University trial
+          - exPDite-2
+        fda_dates: []
+        key_point: Requires neurosurgery and temporary immunosuppression.
+      - id: parkinson-05
+        stage: Non-motor
+        line: Supportive
+        population: Psychosis, dementia, hypotension
+        first_choice:
+          - Pimavanserin, quetiapine or clozapine
+          - Rivastigmine
+          - Droxidopa
+        alternatives:
+          - Exercise and speech therapy
+        evidence:
+          - Standard practice
+        fda_dates: []
+        key_point: Avoid metoclopramide and haloperidol.
+  - id: migraine
+    name: Migraine
+    also_known_as:
+      - CGRP
+      - gepants
+      - triptans
+    search_terms:
+      - migraine
+    overview: A leading cause of disability in young adults. CGRP-targeting drugs are the first preventive drugs
+      designed for migraine.
+    workup:
+      - Red flags (SNNOOP10)
+      - headache diary
+      - medication overuse
+      - cardiovascular risk before triptans
+      - pregnancy plans
+    guidelines:
+      - society: AAN/AHS
+        topic: Migraine prevention
+        year: 2026
+      - society: AHS
+        topic: CGRP-targeting therapies as first-line prevention
+        year: 2024
+      - society: EHF
+        topic: Monoclonal antibodies targeting CGRP
+        year: 2022
+      - society: NICE
+        topic: Headaches (CG150)
+        year: 2025
+    where_guidelines_differ: US societies support CGRP drugs as a first-line preventive option; NICE and many payers
+      require failure of three older drugs.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: migraine-01
+        stage: Acute
+        line: 1st line
+        population: Mild to moderate
+        first_choice:
+          - NSAID or acetaminophen, with antiemetic
+        alternatives:
+          - Combination analgesic
+        evidence:
+          - AHS consensus
+        fda_dates: []
+        key_point: Treat early in the attack.
+      - id: migraine-02
+        stage: Acute
+        line: 2nd line
+        population: Moderate to severe
+        first_choice:
+          - Triptan
+        alternatives:
+          - Rimegepant, ubrogepant or zavegepant
+          - Lasmiditan
+        evidence:
+          - Meta-analysis
+        fda_dates: []
+        key_point: Gepants suit patients with vascular disease.
+      - id: migraine-03
+        stage: Prevention
+        line: 1st line
+        population: 4 or more headache days a month
+        first_choice:
+          - CGRP antibody or atogepant
+          - Propranolol, topiramate or candesartan
+        alternatives:
+          - Amitriptyline
+          - OnabotulinumtoxinA for chronic migraine
+        evidence:
+          - HER-MES
+          - PROGRESS
+          - PREEMPT
+        fda_dates: []
+        key_point: Topiramate and valproate should be avoided in pregnancy.
+  - id: epilepsy
+    name: Epilepsy
+    also_known_as:
+      - status epilepticus
+      - cenobamate
+      - valproate
+    search_terms:
+      - epilepsy
+      - status epilepticus
+      - seizures
+    overview: About two thirds of patients become seizure-free with the first or second drug. Failure of two drugs
+      should trigger surgical evaluation.
+    workup:
+      - EEG
+      - epilepsy-protocol MRI
+      - genetic testing in childhood onset
+      - SUDEP counseling
+      - driving and contraception advice
+    guidelines:
+      - society: ILAE
+        topic: Classification and treatment guidelines
+        year: null
+      - society: NICE
+        topic: Epilepsies (NG217)
+        year: 2026
+      - society: AAN
+        topic: Status epilepticus; antiseizure drugs in pregnancy
+        year: 2024
+    where_guidelines_differ: Regulators in Europe restrict valproate in men as well as women; US guidance focuses
+      on women.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: epilepsy-01
+        stage: Focal
+        line: 1st line
+        population: New diagnosis
+        first_choice:
+          - Lamotrigine
+          - Levetiracetam
+        alternatives:
+          - Lacosamide
+          - Oxcarbazepine
+        evidence:
+          - SANAD II
+        fda_dates: []
+        key_point: Slow lamotrigine titration reduces rash.
+      - id: epilepsy-02
+        stage: Generalized
+        line: 1st line
+        population: Idiopathic generalized
+        first_choice:
+          - Valproate (not if pregnancy possible)
+          - Levetiracetam or lamotrigine
+        alternatives:
+          - Ethosuximide for absence
+        evidence:
+          - SANAD II
+        fda_dates: []
+        key_point: Avoid carbamazepine in generalized epilepsies.
+      - id: epilepsy-03
+        stage: Drug-resistant
+        line: Escalation
+        population: Two drugs failed
+        first_choice:
+          - Epilepsy surgery evaluation
+        alternatives:
+          - Cenobamate
+          - Vagus nerve or responsive stimulation
+          - Ketogenic diet
+        evidence:
+          - C017
+          - ERSET
+        fda_dates: []
+        key_point: Refer early.
+      - id: epilepsy-04
+        stage: Status epilepticus
+        line: Emergency
+        population: Over 5 minutes
+        first_choice:
+          - Adequate-dose benzodiazepine, then levetiracetam, fosphenytoin or valproate
+        alternatives:
+          - Anesthetic infusion with EEG
+        evidence:
+          - RAMPART
+          - ESETT
+        fda_dates: []
+        key_point: Underdosing benzodiazepines is the commonest error.
+      - id: epilepsy-05
+        stage: Developmental encephalopathy
+        line: Targeted
+        population: Dravet, Lennox-Gastaut
+        first_choice:
+          - Fenfluramine
+          - Cannabidiol
+          - Stiripentol
+        alternatives:
+          - mTOR inhibitor in tuberous sclerosis
+        evidence:
+          - Phase 3 trials
+        fda_dates: []
+        key_point: Avoid sodium channel blockers in Dravet.
+  - id: stroke
+    name: Ischemic stroke
+    also_known_as:
+      - thrombolysis
+      - thrombectomy
+      - asundexian
+    search_terms:
+      - ischemic stroke
+      - stroke
+    overview: Time-critical disease. The 2026 US guideline accepts tenecteplase or alteplase within 4.5 hours and
+      widens thrombectomy eligibility; a factor XIa inhibitor has joined secondary prevention.
+    workup:
+      - Non-contrast CT and CT angiography at once
+      - glucose
+      - NIHSS
+      - perfusion imaging for late window
+      - prolonged rhythm monitoring
+    guidelines:
+      - society: AHA/ASA
+        topic: Early management of acute ischemic stroke
+        year: 2026
+      - society: ESO
+        topic: Thrombolysis; thrombectomy; secondary prevention
+        year: null
+      - society: AHA/ASA
+        topic: Adult stroke rehabilitation
+        year: 2026
+      - society: Canadian Stroke Best Practices
+        topic: Acute stroke management
+        year: 2025
+    where_guidelines_differ: Thrombectomy for large-core stroke is now supported on both sides of the Atlantic;
+      medium-vessel thrombectomy is not after neutral trials.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: stroke-01
+        stage: Hyperacute
+        line: Reperfusion
+        population: Within 4.5 hours, disabling deficit
+        first_choice:
+          - Intravenous tenecteplase or alteplase
+        alternatives:
+          - Imaging-selected extended window
+        evidence:
+          - AcT
+          - ORIGINAL
+        fda_dates: []
+        key_point: Do not wait for laboratory results except glucose, unless anticoagulated.
+      - id: stroke-02
+        stage: Hyperacute
+        line: Thrombectomy
+        population: Large vessel occlusion up to 24 hours
+        first_choice:
+          - Mechanical thrombectomy with thrombolysis if eligible
+        alternatives:
+          - Medical therapy
+        evidence:
+          - DAWN
+          - DEFUSE 3
+          - SELECT2
+          - ATTENTION
+        fda_dates: []
+        key_point: Includes selected large-core and basilar strokes.
+      - id: stroke-03
+        stage: Secondary prevention
+        line: Antithrombotic
+        population: Minor stroke or high-risk TIA, non-cardioembolic
+        first_choice:
+          - Aspirin + clopidogrel for 21 days, then single agent
+        alternatives:
+          - Aspirin + ticagrelor
+          - Add asundexian
+        evidence:
+          - POINT
+          - CHANCE
+          - THALES
+          - OCEANIC-STROKE
+        fda_dates:
+          - '2026-11-09'
+        key_point: Asundexian reduced ischemic stroke without raising major bleeding in its trial.
+      - id: stroke-04
+        stage: Secondary prevention
+        line: Cardioembolic
+        population: Atrial fibrillation
+        first_choice:
+          - Direct oral anticoagulant, started early by infarct size
+        alternatives:
+          - Left atrial appendage occlusion if contraindicated
+        evidence:
+          - ELAN
+          - OPTIMAS
+        fda_dates: []
+        key_point: Do not combine routinely with antiplatelets.
+      - id: stroke-05
+        stage: Secondary prevention
+        line: Risk factors
+        population: All
+        first_choice:
+          - LDL-C below 70 mg/dL
+          - blood pressure below 130/80
+        alternatives:
+          - Carotid revascularization for symptomatic stenosis 50–99%
+        evidence:
+          - TST
+          - SPS3
+        fda_dates: []
+        key_point: GLP-1 therapy in type 2 diabetes.
+  - id: als
+    name: Amyotrophic lateral sclerosis
+    also_known_as:
+      - ALS
+      - motor neuron disease
+      - SOD1
+      - tofersen
+    search_terms:
+      - amyotrophic lateral sclerosis
+    overview: Progressive loss of motor neurons. Multidisciplinary care prolongs life; tofersen shows that gene-directed
+      therapy can work in SOD1 disease.
+    workup:
+      - EMG
+      - exclude mimics
+      - genetic testing for all (C9orf72, SOD1, FUS)
+      - respiratory function every 3 months
+      - neurofilament light
+    guidelines:
+      - society: EAN
+        topic: Management of ALS (with ERN EURO-NMD)
+        year: 2024
+      - society: AAN
+        topic: ALS care quality and practice parameters
+        year: null
+    where_guidelines_differ: Edaravone is approved in the US and Japan but not in the EU.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: als-01
+        stage: All
+        line: Disease-modifying
+        population: Any
+        first_choice:
+          - Riluzole
+        alternatives:
+          - Edaravone where approved
+        evidence:
+          - Riluzole trials
+        fda_dates: []
+        key_point: Check liver tests.
+      - id: als-02
+        stage: Genetic
+        line: Targeted
+        population: SOD1 mutation
+        first_choice:
+          - Tofersen (intrathecal)
+        alternatives:
+          - Clinical trials for FUS and C9orf72
+        evidence:
+          - VALOR tofersen
+          - ATLAS
+        fda_dates: []
+        key_point: Approved on neurofilament reduction in the US.
+      - id: als-03
+        stage: Supportive
+        line: Ongoing
+        population: Respiratory or bulbar weakness
+        first_choice:
+          - Non-invasive ventilation
+          - Gastrostomy
+          - Communication support
+        alternatives:
+          - Cough assist
+        evidence:
+          - NIV trial
+        fda_dates: []
+        key_point: Survival gain from NIV exceeds that of current drugs.
+  - id: depression-bipolar
+    name: Major depression and bipolar disorder
+    also_known_as:
+      - SSRI
+      - esketamine
+      - lithium
+    search_terms:
+      - major depressive disorder
+      - depression
+      - bipolar disorder
+    overview: Common and treatable. Always ask about past mania before starting an antidepressant.
+    workup:
+      - PHQ-9
+      - suicide risk assessment
+      - mania screen (MDQ)
+      - thyroid and substance use
+      - medication review
+    guidelines:
+      - society: CANMAT
+        topic: Depression
+        year: 2023
+      - society: NICE
+        topic: Depression in adults (NG222)
+        year: 2022
+      - society: CANMAT/ISBD
+        topic: Bipolar disorder
+        year: 2018
+      - society: APA
+        topic: Practice guidelines
+        year: null
+    where_guidelines_differ: NICE puts psychological therapy first in less severe depression; US practice starts
+      medication more readily.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: depression-bipolar-01
+        stage: Depression
+        line: 1st line
+        population: Mild to moderate
+        first_choice:
+          - Cognitive behavioral or interpersonal therapy
+          - SSRI, SNRI, bupropion or mirtazapine
+        alternatives:
+          - Exercise
+          - Digital CBT
+        evidence:
+          - STAR*D
+          - network meta-analysis
+        fda_dates: []
+        key_point: Review at 2–4 weeks; monitor young people closely.
+      - id: depression-bipolar-02
+        stage: Depression
+        line: Treatment-resistant
+        population: Two adequate trials failed
+        first_choice:
+          - Augment with an atypical antipsychotic or lithium
+          - Esketamine
+        alternatives:
+          - Transcranial magnetic stimulation
+          - Electroconvulsive therapy
+        evidence:
+          - ESCAPE-TRD
+          - OPTIMUM
+        fda_dates: []
+        key_point: ECT is the most effective acute treatment in severe cases.
+      - id: depression-bipolar-03
+        stage: Bipolar
+        line: Mania
+        population: Acute
+        first_choice:
+          - Antipsychotic, lithium or valproate
+        alternatives:
+          - Combination
+        evidence:
+          - CANMAT/ISBD
+        fda_dates: []
+        key_point: Stop antidepressants.
+      - id: depression-bipolar-04
+        stage: Bipolar
+        line: Depression
+        population: Acute
+        first_choice:
+          - Quetiapine
+          - Lurasidone
+          - Cariprazine
+          - Lamotrigine
+        alternatives:
+          - Olanzapine-fluoxetine
+          - Lumateperone
+        evidence:
+          - BOLDER
+          - PREVAIL lurasidone
+        fda_dates: []
+        key_point: Avoid antidepressant monotherapy.
+      - id: depression-bipolar-05
+        stage: Bipolar
+        line: Maintenance
+        population: Recurrent
+        first_choice:
+          - Lithium
+        alternatives:
+          - Quetiapine
+          - Valproate (not if pregnancy possible)
+        evidence:
+          - BALANCE
+        fda_dates: []
+        key_point: Check kidney, thyroid and calcium.
+  - id: schizophrenia
+    name: Schizophrenia
+    also_known_as:
+      - xanomeline-trospium
+      - clozapine
+      - LAI
+    search_terms:
+      - schizophrenia
+    overview: The first drug that does not block dopamine receptors directly, xanomeline-trospium, was approved
+      in 2024. Clozapine remains the most effective for resistant illness.
+    workup:
+      - Drug screen
+      - metabolic baseline
+      - prolactin
+      - first-episode MRI if atypical
+      - movement scales
+    guidelines:
+      - society: APA
+        topic: Treatment of patients with schizophrenia
+        year: 2020
+      - society: NICE
+        topic: Psychosis and schizophrenia (CG178)
+        year: null
+      - society: INTEGRATE
+        topic: International algorithm
+        year: 2025
+    where_guidelines_differ: The 2025 INTEGRATE algorithm shortens trials to about 4 weeks before switching.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: schizophrenia-01
+        stage: First episode
+        line: 1st line
+        population: Any
+        first_choice:
+          - Second-generation antipsychotic with early psychosis service
+        alternatives:
+          - Partial agonist (aripiprazole, brexpiprazole, cariprazine) if metabolic risk
+        evidence:
+          - EUFEST
+          - RAISE-ETP
+        fda_dates: []
+        key_point: Use the lowest effective dose.
+      - id: schizophrenia-02
+        stage: Acute or maintenance
+        line: Alternatives
+        population: Intolerance or preference
+        first_choice:
+          - Xanomeline-trospium
+          - Milsaperidone
+          - Olanzapine-samidorphan
+        alternatives:
+          - Long-acting injectable
+        evidence:
+          - EMERGENT-2
+        fda_dates:
+          - '2026-02-20'
+        key_point: 'Xanomeline-trospium: nausea, heart rate, urinary retention.'
+      - id: schizophrenia-03
+        stage: Resistant
+        line: 3rd line
+        population: Two trials failed
+        first_choice:
+          - Clozapine
+        alternatives:
+          - Augment with ECT or a second agent
+        evidence:
+          - CATIE
+          - CUtLASS
+        fda_dates: []
+        key_point: Monitor neutrophils, myocarditis and constipation.
+  - id: narcolepsy-insomnia
+    name: Narcolepsy, insomnia and ADHD
+    also_known_as:
+      - orexin agonist
+      - oveporexton
+    search_terms:
+      - narcolepsy
+      - insomnia
+      - attention-deficit hyperactivity disorder
+    overview: Narcolepsy type 1 results from loss of orexin neurons. The first orexin receptor 2 agonist, approved
+      in August 2026, treats the cause.
+    workup:
+      - Overnight polysomnography with MSLT
+      - CSF orexin
+      - sleep diary
+      - ADHD rating scales and cardiac history
+    guidelines:
+      - society: AASM
+        topic: Central disorders of hypersomnolence
+        year: 2021
+      - society: European Sleep Research Society
+        topic: Insomnia; narcolepsy
+        year: 2023
+      - society: NICE
+        topic: ADHD (NG87)
+        year: null
+    where_guidelines_differ: Narcolepsy guidelines predate orexin agonists.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: narcolepsy-insomnia-01
+        stage: Narcolepsy type 1
+        line: Treatment
+        population: Sleepiness and cataplexy
+        first_choice:
+          - Oveporexton
+          - Sodium oxybate
+        alternatives:
+          - Pitolisant
+          - Solriamfetol
+          - Modafinil
+        evidence:
+          - FirstLight
+          - RadiantLight
+        fda_dates:
+          - '2026-08-05'
+        key_point: Urinary urgency and insomnia are typical effects of orexin agonists.
+      - id: narcolepsy-insomnia-02
+        stage: Insomnia
+        line: 1st line
+        population: Chronic
+        first_choice:
+          - Cognitive behavioral therapy for insomnia
+        alternatives:
+          - Dual orexin receptor antagonist short term
+        evidence:
+          - ESRS guidance
+        fda_dates: []
+        key_point: Avoid long-term benzodiazepines.
+      - id: narcolepsy-insomnia-03
+        stage: ADHD
+        line: 1st line
+        population: Children over 5 and adults
+        first_choice:
+          - Methylphenidate or lisdexamfetamine
+        alternatives:
+          - Atomoxetine
+          - Viloxazine
+          - Centanafadine
+          - Guanfacine
+        evidence:
+          - Network meta-analysis
+        fda_dates:
+          - '2026-07-24'
+        key_point: Monitor pulse, blood pressure and growth.

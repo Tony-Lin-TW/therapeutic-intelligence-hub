@@ -1,0 +1,230 @@
+# reuse: link_only = never copy or paraphrase recommendations into this project; summary_ok = short summaries in our own words
+- id: NCCN
+  name: National Comprehensive Cancer Network
+  region: US
+  url: https://www.nccn.org/guidelines
+  reuse: link_only
+  note: Free login. License forbids derivative works and any use with AI without written permission. NCCN sells
+    its own AI and MCP access.
+- id: ESMO
+  name: European Society for Medical Oncology
+  region: Europe
+  url: https://www.esmo.org/guidelines
+  reuse: summary_ok
+  note: Open access articles; check the license on each paper before reuse.
+- id: ASCO
+  name: American Society of Clinical Oncology
+  region: US
+  url: https://www.asco.org/practice-patients/guidelines
+  reuse: summary_ok
+  note: Published in J Clin Oncol; quote sparingly.
+- id: ESC
+  name: European Society of Cardiology
+  region: Europe
+  url: https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines
+  reuse: link_only
+  note: License agreement required for use in software tools or AI models.
+- id: AHA/ACC
+  name: American Heart Association / American College of Cardiology
+  region: US
+  url: https://www.acc.org/guidelines
+  reuse: summary_ok
+  note: Free to read; copyrighted text.
+- id: NICE
+  name: National Institute for Health and Care Excellence
+  region: UK
+  url: https://www.nice.org.uk/guidance
+  reuse: summary_ok
+  note: Reuse allowed in the UK under the NICE open content license; international and AI use needs a check.
+- id: WHO
+  name: World Health Organization
+  region: Global
+  url: https://www.who.int/publications/who-guidelines
+  reuse: summary_ok
+  note: Usually CC BY-NC-SA 3.0 IGO.
+- id: KDIGO
+  name: 'Kidney Disease: Improving Global Outcomes'
+  region: Global
+  url: https://kdigo.org/guidelines/
+  reuse: summary_ok
+  note: Free PDF; copyrighted figures.
+- id: ADA
+  name: American Diabetes Association
+  region: US
+  url: https://diabetesjournals.org/care
+  reuse: summary_ok
+  note: Standards of Care are free to read, published every December.
+- id: EASD
+  name: European Association for the Study of Diabetes
+  region: Europe
+  url: https://www.easd.org/
+  reuse: summary_ok
+  note: ''
+- id: GINA
+  name: Global Initiative for Asthma
+  region: Global
+  url: https://ginasthma.org/
+  reuse: summary_ok
+  note: Copyrighted; permission needed for figures.
+- id: GOLD
+  name: Global Initiative for Chronic Obstructive Lung Disease
+  region: Global
+  url: https://goldcopd.org/
+  reuse: summary_ok
+  note: Copyrighted; permission needed for figures.
+- id: EULAR
+  name: European Alliance of Associations for Rheumatology
+  region: Europe
+  url: https://www.eular.org/recommendations-management
+  reuse: summary_ok
+  note: ''
+- id: ACR
+  name: American College of Rheumatology
+  region: US
+  url: https://rheumatology.org/clinical-practice-guidelines
+  reuse: summary_ok
+  note: ''
+- id: EASL
+  name: European Association for the Study of the Liver
+  region: Europe
+  url: https://easl.eu/publications/clinical-practice-guidelines/
+  reuse: summary_ok
+  note: ''
+- id: AASLD
+  name: American Association for the Study of Liver Diseases
+  region: US
+  url: https://www.aasld.org/practice-guidelines
+  reuse: summary_ok
+  note: ''
+- id: ACG
+  name: American College of Gastroenterology
+  region: US
+  url: https://gi.org/clinical-guidelines/
+  reuse: summary_ok
+  note: ''
+- id: AGA
+  name: American Gastroenterological Association
+  region: US
+  url: https://gastro.org/clinical-guidance/
+  reuse: summary_ok
+  note: ''
+- id: IDSA
+  name: Infectious Diseases Society of America
+  region: US
+  url: https://www.idsociety.org/practice-guideline/
+  reuse: summary_ok
+  note: ''
+- id: AAN
+  name: American Academy of Neurology
+  region: US
+  url: https://www.aan.com/practice/guidelines
+  reuse: summary_ok
+  note: ''
+- id: AAD
+  name: American Academy of Dermatology
+  region: US
+  url: https://www.aad.org/member/clinical-quality/guidelines
+  reuse: summary_ok
+  note: ''
+- id: AAO
+  name: American Academy of Ophthalmology
+  region: US
+  url: https://www.aao.org/education/guidelines-browse
+  reuse: summary_ok
+  note: ''
+- id: ASH
+  name: American Society of Hematology
+  region: US
+  url: https://www.hematology.org/education/clinicians/guidelines-and-quality-care
+  reuse: summary_ok
+  note: ''
+- id: EHA
+  name: European Hematology Association
+  region: Europe
+  url: https://ehaweb.org/
+  reuse: summary_ok
+  note: ''
+- id: ELN
+  name: European LeukemiaNet
+  region: Europe
+  url: https://www.leukemia-net.org/
+  reuse: summary_ok
+  note: ''
+- id: IMWG
+  name: International Myeloma Working Group
+  region: Global
+  url: https://www.myeloma.org/imwg
+  reuse: summary_ok
+  note: ''
+- id: EAU
+  name: European Association of Urology
+  region: Europe
+  url: https://uroweb.org/guidelines
+  reuse: summary_ok
+  note: Free to read; permission needed for reuse.
+- id: AUA
+  name: American Urological Association
+  region: US
+  url: https://www.auanet.org/guidelines-and-quality/guidelines
+  reuse: summary_ok
+  note: ''
+- id: ESGO
+  name: European Society of Gynaecological Oncology
+  region: Europe
+  url: https://guidelines.esgo.org/
+  reuse: summary_ok
+  note: ''
+- id: EANO
+  name: European Association of Neuro-Oncology
+  region: Europe
+  url: https://www.eano.eu/
+  reuse: summary_ok
+  note: ''
+- id: ATA
+  name: American Thyroid Association
+  region: US
+  url: https://www.thyroid.org/professionals/ata-professional-guidelines/
+  reuse: summary_ok
+  note: ''
+- id: ATS
+  name: American Thoracic Society
+  region: US
+  url: https://www.thoracic.org/statements/
+  reuse: summary_ok
+  note: ''
+- id: ERS
+  name: European Respiratory Society
+  region: Europe
+  url: https://www.ersnet.org/
+  reuse: summary_ok
+  note: ''
+- id: Endocrine Society
+  name: Endocrine Society
+  region: US
+  url: https://www.endocrine.org/clinical-practice-guidelines
+  reuse: summary_ok
+  note: ''
+- id: Surviving Sepsis Campaign
+  name: Surviving Sepsis Campaign (SCCM/ESICM)
+  region: Global
+  url: https://www.sccm.org/survivingsepsiscampaign
+  reuse: summary_ok
+  note: ''
+- id: JGCA
+  name: Japanese Gastric Cancer Association
+  region: Japan
+  url: https://www.jgca.jp/
+  reuse: summary_ok
+  note: ''
+- id: EBMT
+  name: European Society for Blood and Marrow Transplantation
+  region: Europe
+  url: https://www.ebmt.org/
+  reuse: summary_ok
+  note: ''
+- id: Taiwan NHI
+  name: Taiwan National Health Insurance Administration
+  region: Taiwan
+  url: https://www.nhi.gov.tw/
+  reuse: summary_ok
+  note: Check local reimbursement and prior-authorization rules.

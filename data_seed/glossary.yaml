@@ -1,0 +1,142 @@
+- term: 1L / 2L / 3L
+  meaning: First, second or third line of treatment
+- term: ADC
+  meaning: 'Antibody-drug conjugate: an antibody that carries a toxic payload into the target cell'
+- term: ADT
+  meaning: Androgen deprivation therapy
+- term: AAV
+  meaning: Adeno-associated virus, the most used in vivo gene therapy vector
+- term: Accelerated approval
+  meaning: FDA approval based on a surrogate endpoint; benefit must be confirmed later
+- term: Adjuvant
+  meaning: Treatment given after surgery to lower the risk of recurrence
+- term: ANC
+  meaning: Absolute neutrophil count
+- term: ARIA
+  meaning: Amyloid-related imaging abnormalities (brain edema or bleeding) with anti-amyloid antibodies
+- term: ARNI
+  meaning: Angiotensin receptor-neprilysin inhibitor
+- term: ARPI
+  meaning: Androgen receptor pathway inhibitor
+- term: ASO
+  meaning: Antisense oligonucleotide
+- term: BCG
+  meaning: Bacillus Calmette-Guérin, given into the bladder
+- term: Biosimilar
+  meaning: A biologic highly similar to an approved reference product
+- term: Bispecific antibody
+  meaning: An antibody that binds two different targets
+- term: CAR-T
+  meaning: Chimeric antigen receptor T cells
+- term: CELMoD
+  meaning: Cereblon E3 ligase modulator, a next-generation IMiD
+- term: CNS
+  meaning: Central nervous system
+- term: Consolidation
+  meaning: Treatment after an initial response to deepen or prolong it
+- term: CPS / TPS
+  meaning: 'PD-L1 scores: combined positive score (tumor and immune cells) / tumor proportion score (tumor cells)'
+- term: CR / PR
+  meaning: Complete or partial response
+- term: CRS
+  meaning: Cytokine release syndrome
+- term: ctDNA
+  meaning: Circulating tumor DNA in blood
+- term: DFS / EFS
+  meaning: Disease-free or event-free survival
+- term: dMMR / MSI-H
+  meaning: Mismatch repair deficient / microsatellite instability high; predicts response to immunotherapy
+- term: DMARD
+  meaning: Disease-modifying antirheumatic drug
+- term: DOAC
+  meaning: Direct oral anticoagulant
+- term: DPYD
+  meaning: Gene encoding the enzyme that clears fluoropyrimidines; variants cause severe toxicity
+- term: ECOG
+  meaning: Performance status scale from 0 (fully active) to 5
+- term: eGFR
+  meaning: Estimated glomerular filtration rate (kidney); written EGFR it is a growth factor receptor
+- term: ESCAT
+  meaning: ESMO scale ranking how actionable a molecular target is
+- term: FcRn
+  meaning: Neonatal Fc receptor; blocking it lowers IgG antibodies
+- term: GVHD
+  meaning: Graft-versus-host disease
+- term: HER2-low / ultralow
+  meaning: Weak HER2 staining (IHC 1+ or 2+ without amplification) / faint staining below 1+
+- term: HR (statistics)
+  meaning: Hazard ratio; below 1 favors the tested treatment
+- term: HR (breast cancer)
+  meaning: Hormone receptor (ER and/or PR)
+- term: HRD / HRR
+  meaning: Homologous recombination deficiency / repair genes; predicts PARP inhibitor benefit
+- term: HSCT
+  meaning: Hematopoietic stem cell transplantation
+- term: ICANS
+  meaning: Immune effector cell-associated neurotoxicity syndrome
+- term: ICS / LABA / LAMA
+  meaning: Inhaled corticosteroid / long-acting beta-agonist / long-acting muscarinic antagonist
+- term: IHC / ISH
+  meaning: Immunohistochemistry (protein) / in situ hybridization (gene copies)
+- term: ILD
+  meaning: Interstitial lung disease or pneumonitis
+- term: irAE
+  meaning: Immune-related adverse event
+- term: iPSC
+  meaning: Induced pluripotent stem cell
+- term: Living guideline
+  meaning: A guideline updated continuously instead of every few years
+- term: LVEF
+  meaning: Left ventricular ejection fraction
+- term: Maintenance
+  meaning: Longer, usually milder treatment to keep a remission
+- term: mPFS / mOS
+  meaning: Median progression-free / overall survival
+- term: MRD
+  meaning: Measurable (or molecular) residual disease
+- term: MSC
+  meaning: Mesenchymal stromal cell
+- term: Neoadjuvant
+  meaning: Treatment given before surgery
+- term: NGS
+  meaning: Next-generation sequencing
+- term: ORR
+  meaning: Objective response rate
+- term: OS
+  meaning: Overall survival
+- term: pCR
+  meaning: 'Pathological complete response: no invasive cancer left at surgery'
+- term: PDX
+  meaning: Patient-derived xenograft
+- term: PFS
+  meaning: Progression-free survival
+- term: PROTAC
+  meaning: Proteolysis-targeting chimera, a drug that tags a protein for destruction
+- term: Radioligand therapy
+  meaning: A targeting molecule carrying a radioactive isotope
+- term: RAAS / RASi
+  meaning: Renin-angiotensin-aldosterone system / its inhibitors
+- term: RNAi / siRNA
+  meaning: RNA interference / small interfering RNA
+- term: RWE
+  meaning: Real-world evidence
+- term: SERD / SERM
+  meaning: Selective estrogen receptor degrader / modulator
+- term: TCR-T
+  meaning: T cells engineered with a new T-cell receptor
+- term: TIL
+  meaning: Tumor-infiltrating lymphocyte
+- term: TKI
+  meaning: Tyrosine kinase inhibitor
+- term: TMB
+  meaning: Tumor mutational burden
+- term: Traditional approval
+  meaning: Full approval based on demonstrated clinical benefit
+- term: Treat to target
+  meaning: Adjusting treatment until a predefined goal is met
+- term: Type 2 inflammation
+  meaning: Immune pathway driven by IL-4, IL-5 and IL-13
+- term: UACR
+  meaning: Urine albumin-to-creatinine ratio
+- term: VTE
+  meaning: Venous thromboembolism

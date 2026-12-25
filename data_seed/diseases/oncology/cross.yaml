@@ -1,0 +1,453 @@
+area: oncology
+area_label: Oncology
+group: Cross-tumor, unknown primary and pediatric
+diseases:
+  - id: cup
+    name: Cancer of unknown primary
+    also_known_as:
+      - CUP
+    search_terms:
+      - unknown primary
+    overview: Metastatic cancer without an identifiable origin after proper workup. The task is to find the minority
+      with a treatable pattern and to profile the rest.
+    workup:
+      - IHC panel
+      - CT, PET-CT and sex-specific imaging
+      - NGS (tissue or ctDNA), MMR/MSI, TMB
+      - tumor markers in selected cases
+    guidelines:
+      - society: ESMO
+        topic: Cancer of unknown primary
+        year: 2023
+      - society: NCCN
+        topic: Occult Primary
+        year: null
+    where_guidelines_differ: Tissue-of-origin gene expression tests are endorsed cautiously. Molecularly guided
+      therapy gained support after CUPISCO.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: cup-01
+        stage: Favorable subset
+        line: 1st line
+        population: Pattern suggests a primary (for example axillary nodes in women, colon-like profile, neck squamous)
+        first_choice:
+          - Treat as the corresponding primary
+        alternatives:
+          - Local therapy for single-site disease
+        evidence:
+          - ESMO classification
+        fda_dates: []
+        key_point: Good outcomes in this subset.
+      - id: cup-02
+        stage: Unfavorable subset
+        line: 1st line
+        population: No matching pattern
+        first_choice:
+          - Platinum + taxane or gemcitabine, followed by molecularly guided therapy when a target exists
+        alternatives:
+          - Immunotherapy for MSI-H or TMB-high
+        evidence:
+          - CUPISCO
+          - NivoCUP
+        fda_dates: []
+        key_point: Request NGS at diagnosis.
+      - id: cup-03
+        stage: Poor performance
+        line: Supportive
+        population: ECOG 3–4
+        first_choice:
+          - Early palliative care
+        alternatives:
+          - Single-agent therapy in selected patients
+        evidence:
+          - ESMO guidance
+        fda_dates: []
+        key_point: Avoid prolonged investigation that will not change care.
+  - id: tumor-agnostic
+    name: Tumor-agnostic therapy
+    also_known_as:
+      - NTRK
+      - RET
+      - BRAF
+      - MSI-H
+      - TMB-H
+      - HER2 IHC 3+
+    search_terms:
+      - tumor-agnostic
+      - tissue-agnostic
+      - NTRK fusion
+    overview: Drugs approved by biomarker instead of organ. They matter most in rare cancers and when standard options
+      are exhausted.
+    workup:
+      - DNA and RNA NGS
+      - MMR IHC or MSI
+      - TMB
+      - HER2 IHC
+      - confirm NTRK IHC with sequencing
+    guidelines:
+      - society: ESMO
+        topic: 'Precision medicine working group: NGS and tumour-agnostic ESCAT'
+        year: 2024
+      - society: ASCO
+        topic: Somatic genomic testing
+        year: null
+      - society: NCCN
+        topic: Tumor-type chapters
+        year: null
+    where_guidelines_differ: Approval thresholds differ by region. FDA revised the TMB-high label for pembrolizumab
+      to 13 mutations per megabase in October 2026, so older references to 10 are outdated for the US.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: tumor-agnostic-01
+        stage: Advanced
+        line: Any tumor
+        population: NTRK fusion
+        first_choice:
+          - Larotrectinib
+          - Entrectinib
+          - Repotrectinib
+        alternatives:
+          - Standard treatment for the tumor type
+        evidence:
+          - NAVIGATE
+          - STARTRK-2
+          - TRIDENT-1
+        fda_dates: []
+        key_point: Repotrectinib covers solvent-front resistance.
+      - id: tumor-agnostic-02
+        stage: Advanced
+        line: Any tumor
+        population: RET fusion
+        first_choice:
+          - Selpercatinib
+        alternatives:
+          - Pralsetinib where available
+        evidence:
+          - LIBRETTO-001
+        fda_dates:
+          - '2026-07-14'
+        key_point: Now a traditional approval.
+      - id: tumor-agnostic-03
+        stage: Advanced
+        line: Any tumor
+        population: BRAF V600E (not colorectal)
+        first_choice:
+          - Dabrafenib + trametinib
+        alternatives:
+          - Vemurafenib-based therapy
+        evidence:
+          - ROAR
+          - NCI-MATCH
+        fda_dates: []
+        key_point: Colorectal cancer needs EGFR co-inhibition.
+      - id: tumor-agnostic-04
+        stage: Advanced
+        line: Any tumor
+        population: MSI-H/dMMR
+        first_choice:
+          - Pembrolizumab
+          - Dostarlimab
+        alternatives:
+          - Nivolumab + ipilimumab
+        evidence:
+          - KEYNOTE-158
+          - GARNET
+        fda_dates: []
+        key_point: Responses are durable. Test for Lynch syndrome.
+      - id: tumor-agnostic-05
+        stage: Advanced
+        line: Any tumor
+        population: TMB-high (13 or more mut/Mb, US label)
+        first_choice:
+          - Pembrolizumab
+        alternatives:
+          - Standard therapy
+        evidence:
+          - KEYNOTE-158
+        fda_dates:
+          - '2026-10-22'
+        key_point: Predictive value varies with tumor type.
+      - id: tumor-agnostic-06
+        stage: Advanced
+        line: Any tumor
+        population: HER2 IHC 3+
+        first_choice:
+          - Trastuzumab deruxtecan
+        alternatives:
+          - Tumor-specific HER2 therapy
+        evidence:
+          - DESTINY-PanTumor02
+        fda_dates: []
+        key_point: ILD monitoring in every tumor type.
+      - id: tumor-agnostic-07
+        stage: Advanced
+        line: Selected tumors
+        population: NRG1 fusion (NSCLC, pancreas, cholangiocarcinoma)
+        first_choice:
+          - Zenocutuzumab
+        alternatives:
+          - Standard therapy
+        evidence:
+          - eNRGy
+        fda_dates:
+          - '2026-05-08'
+        key_point: HER2 x HER3 bispecific antibody.
+  - id: peds-all
+    name: Childhood acute lymphoblastic leukemia
+    also_known_as:
+      - pediatric ALL
+    search_terms:
+      - childhood acute lymphoblastic leukemia
+      - pediatric acute lymphoblastic leukemia
+    overview: Around nine in ten children are cured. Research focuses on adding immunotherapy and reducing late
+      effects.
+    workup:
+      - Cytogenetics and Ph-like testing
+      - end-of-induction MRD
+      - CNS status
+      - TPMT/NUDT15
+    guidelines:
+      - society: COG
+        topic: Protocol-based standards
+        year: null
+      - society: NCCN
+        topic: Pediatric Acute Lymphoblastic Leukemia
+        year: null
+      - society: ESMO
+        topic: Paediatric leukaemia resources (with SIOPE)
+        year: null
+    where_guidelines_differ: Protocols (COG, AIEOP-BFM, others) differ in detail but share risk-adapted principles.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: peds-all-01
+        stage: Newly diagnosed
+        line: 1st line
+        population: B-ALL, average or higher risk
+        first_choice:
+          - Risk-adapted multi-agent chemotherapy + blinatumomab cycles
+        alternatives:
+          - Chemotherapy alone in very favorable risk
+        evidence:
+          - AALL1731
+        fda_dates: []
+        key_point: Blinatumomab improved disease-free survival in average-risk children.
+      - id: peds-all-02
+        stage: Newly diagnosed
+        line: 1st line
+        population: Ph-positive
+        first_choice:
+          - Chemotherapy + imatinib or dasatinib
+        alternatives:
+          - Transplant for persistent MRD
+        evidence:
+          - EsPhALL
+        fda_dates: []
+        key_point: Most no longer need transplant.
+      - id: peds-all-03
+        stage: Relapsed or refractory
+        line: 2nd line
+        population: B-ALL
+        first_choice:
+          - Tisagenlecleucel
+          - Blinatumomab
+        alternatives:
+          - Inotuzumab
+          - Allogeneic transplant
+        evidence:
+          - ELIANA
+          - AALL1331
+        fda_dates: []
+        key_point: CAR-T persistence predicts cure without transplant.
+  - id: neuroblastoma
+    name: Neuroblastoma
+    also_known_as:
+      - GD2
+      - MYCN
+      - dinutuximab
+    search_terms:
+      - neuroblastoma
+    overview: The most common extracranial solid tumor of childhood. Infants may need no treatment, while high-risk
+      disease needs every modality.
+    workup:
+      - MYCN amplification, ALK mutation, segmental chromosome changes
+      - MIBG scan
+      - urinary catecholamines
+      - INRG stage
+    guidelines:
+      - society: COG
+        topic: Risk-based treatment
+        year: null
+      - society: SIOPEN
+        topic: High-risk neuroblastoma protocols
+        year: null
+      - society: NCCN
+        topic: Neuroblastoma
+        year: null
+    where_guidelines_differ: North America uses tandem transplant; Europe uses a different conditioning regimen.
+      Eflornithine maintenance is US-approved.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: neuroblastoma-01
+        stage: Low risk
+        line: Initial
+        population: Infants, localized
+        first_choice:
+          - Observation or surgery
+        alternatives:
+          - Short chemotherapy if symptomatic
+        evidence:
+          - ANBL00P2
+        fda_dates: []
+        key_point: Spontaneous regression is common.
+      - id: neuroblastoma-02
+        stage: High risk
+        line: 1st line
+        population: MYCN-amplified or metastatic over 18 months
+        first_choice:
+          - Induction chemotherapy, surgery, high-dose chemotherapy with stem cell rescue, radiotherapy, then dinutuximab
+            + isotretinoin
+        alternatives:
+          - Add ALK inhibitor (lorlatinib) if ALK-mutated
+        evidence:
+          - ANBL0532
+          - ANBL0032
+        fda_dates: []
+        key_point: Pain and capillary leak with anti-GD2.
+      - id: neuroblastoma-03
+        stage: High risk
+        line: Maintenance
+        population: Response to anti-GD2 therapy
+        first_choice:
+          - Eflornithine (DFMO)
+        alternatives:
+          - Observation
+        evidence:
+          - Study 3b
+        fda_dates: []
+        key_point: Hearing loss is the key toxicity.
+      - id: neuroblastoma-04
+        stage: Relapsed
+        line: 2nd line
+        population: Refractory or relapsed
+        first_choice:
+          - Dinutuximab + irinotecan-temozolomide
+          - Naxitamab for bone/marrow disease
+        alternatives:
+          - MIBG therapy
+          - GD2 CAR-T trial
+        evidence:
+          - ANBL1221
+        fda_dates: []
+        key_point: Repeat molecular profiling.
+  - id: peds-solid
+    name: Wilms tumor, medulloblastoma, rhabdomyosarcoma and low-grade glioma
+    also_known_as:
+      - childhood solid tumors
+      - NF1
+    search_terms:
+      - Wilms tumor
+      - medulloblastoma
+      - rhabdomyosarcoma
+      - pediatric low-grade glioma
+    overview: Rare tumors treated on cooperative protocols. Referral to a pediatric cancer center is part of the
+      treatment.
+    workup:
+      - Central pathology and molecular subgroup
+      - fertility and genetic counseling
+      - baseline hearing, heart and endocrine function
+    guidelines:
+      - society: COG
+        topic: Tumor-specific protocols
+        year: null
+      - society: SIOPE
+        topic: European standard clinical practice
+        year: null
+      - society: NCCN
+        topic: Wilms Tumor; Pediatric CNS Cancers
+        year: null
+    where_guidelines_differ: For Wilms tumor, COG operates first and SIOP gives chemotherapy first; survival is
+      similar.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: peds-solid-01
+        stage: Wilms tumor
+        line: 1st line
+        population: Unilateral
+        first_choice:
+          - Nephrectomy + vincristine-dactinomycin with or without doxorubicin and radiotherapy
+        alternatives:
+          - Preoperative chemotherapy (SIOP)
+        evidence:
+          - NWTS-5
+          - SIOP 2001
+        fda_dates: []
+        key_point: Survival exceeds 90% in favorable histology.
+      - id: peds-solid-02
+        stage: Medulloblastoma
+        line: 1st line
+        population: Age 3 or older
+        first_choice:
+          - Resection, craniospinal radiotherapy, platinum-based chemotherapy
+        alternatives:
+          - Radiation-sparing chemotherapy in infants
+        evidence:
+          - ACNS0331
+        fda_dates: []
+        key_point: Reduce intensity for WNT subgroup only in trials.
+      - id: peds-solid-03
+        stage: Rhabdomyosarcoma
+        line: 1st line
+        population: Risk-adapted
+        first_choice:
+          - Vincristine, dactinomycin, cyclophosphamide or ifosfamide + local therapy
+        alternatives:
+          - Vinorelbine-cyclophosphamide maintenance in high risk
+        evidence:
+          - EpSSG RMS 2005
+        fda_dates: []
+        key_point: FOXO1 fusion defines higher risk.
+      - id: peds-solid-04
+        stage: Low-grade glioma
+        line: Systemic
+        population: BRAF fusion or V600E, not resectable
+        first_choice:
+          - Dabrafenib + trametinib (V600E)
+          - Tovorafenib (relapsed, BRAF-altered)
+        alternatives:
+          - Carboplatin-vincristine
+        evidence:
+          - FIREFLY-1
+        fda_dates: []
+        key_point: Growth velocity falls with tovorafenib.
+      - id: peds-solid-05
+        stage: NF1 plexiform neurofibroma
+        line: Systemic
+        population: Symptomatic, inoperable
+        first_choice:
+          - Selumetinib (children and adults)
+          - Mirdametinib
+        alternatives:
+          - Surgery
+        evidence:
+          - SPRINT
+          - KOMET selumetinib
+          - ReNeu
+        fda_dates:
+          - '2025-11-19'
+          - '2025-02-11'
+        key_point: MEK inhibitors shrink tumors and reduce pain. Monitor heart and eyes.

@@ -1,0 +1,473 @@
+area: immunology
+area_label: Immunology and rheumatology
+group: Immunology and rheumatology
+diseases:
+  - id: ra
+    name: Rheumatoid arthritis
+    also_known_as:
+      - DMARD
+      - JAK inhibitor
+      - TNF inhibitor
+    search_terms:
+      - rheumatoid arthritis
+    overview: Treat early and to target. Remission or low disease activity within 6 months protects joints and heart.
+    workup:
+      - RF and anti-CCP
+      - ESR/CRP
+      - joint ultrasound or X-ray
+      - hepatitis B/C, TB and varicella status
+      - cardiovascular and VTE risk before JAK inhibitors
+    guidelines:
+      - society: EULAR
+        topic: Rheumatoid arthritis management
+        year: 2026
+      - society: ACR
+        topic: Treatment of rheumatoid arthritis
+        year: 2021
+    where_guidelines_differ: EULAR allows short-term glucocorticoid bridging with methotrexate; ACR conditionally
+      advises against it. Both restrict JAK inhibitors in people with cardiovascular or cancer risk.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: ra-01
+        stage: Early
+        line: 1st line
+        population: New diagnosis
+        first_choice:
+          - Methotrexate, with a short glucocorticoid bridge (EULAR)
+        alternatives:
+          - Leflunomide or sulfasalazine
+        evidence:
+          - BeSt
+          - CAMERA-II
+        fda_dates: []
+        key_point: Folic acid; contraception; rapid dose escalation.
+      - id: ra-02
+        stage: Inadequate response
+        line: 2nd line
+        population: Poor prognostic factors
+        first_choice:
+          - Add biologic DMARD (TNF inhibitor, IL-6 inhibitor, abatacept, rituximab)
+        alternatives:
+          - JAK inhibitor after risk assessment
+          - Combine conventional DMARDs
+        evidence:
+          - ORAL Surveillance
+          - NORD-STAR
+        fda_dates: []
+        key_point: Prefer biosimilars where cost matters.
+      - id: ra-03
+        stage: Refractory
+        line: Later line
+        population: Failure of a biologic
+        first_choice:
+          - Switch mechanism
+        alternatives:
+          - Rituximab if seropositive
+          - CD19 or BCMA cell therapy in trials
+        evidence:
+          - EXXELERATE
+        fda_dates: []
+        key_point: Exclude non-inflammatory pain first.
+      - id: ra-04
+        stage: Remission
+        line: Taper
+        population: Sustained for 6 months or more
+        first_choice:
+          - Taper glucocorticoid first, then biologic
+        alternatives:
+          - Extend interval
+        evidence:
+          - ARCTIC REWIND
+        fda_dates: []
+        key_point: Flare is common after full stop.
+  - id: sle
+    name: Systemic lupus erythematosus and lupus nephritis
+    also_known_as:
+      - SLE
+      - LN
+      - belimumab
+      - anifrolumab
+      - obinutuzumab
+    search_terms:
+      - systemic lupus erythematosus
+      - lupus nephritis
+    overview: A relapsing autoimmune disease in which cumulative steroid exposure causes much of the damage. Biologics
+      are used earlier, and CAR-T is under study for refractory disease.
+    workup:
+      - ANA, anti-dsDNA, complement, antiphospholipid antibodies
+      - urine protein-creatinine ratio at every visit
+      - kidney biopsy at 0.5 g/g or more
+      - eye screening on hydroxychloroquine
+    guidelines:
+      - society: ACR
+        topic: Systemic lupus erythematosus
+        year: 2025
+      - society: ACR
+        topic: Lupus nephritis
+        year: 2025
+      - society: EULAR
+        topic: SLE management
+        year: 2023
+      - society: KDIGO
+        topic: Lupus nephritis
+        year: 2024
+    where_guidelines_differ: ACR 2025 recommends triple therapy up front for active nephritis, while KDIGO lists
+      triple therapy among several equal options.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: sle-01
+        stage: All patients
+        line: Foundation
+        population: Any activity
+        first_choice:
+          - Hydroxychloroquine (5 mg/kg/day or lower)
+          - sun protection
+          - vaccination
+        alternatives:
+          - Low-dose aspirin if antiphospholipid high risk
+        evidence:
+          - ACR/EULAR consensus
+        fda_dates: []
+        key_point: Never stop hydroxychloroquine in pregnancy.
+      - id: sle-02
+        stage: Non-renal
+        line: Escalation
+        population: Moderate or unable to taper steroids
+        first_choice:
+          - Belimumab
+          - Anifrolumab
+          - Methotrexate, azathioprine or mycophenolate
+        alternatives:
+          - Rituximab
+        evidence:
+          - BLISS-52
+          - TULIP-2
+        fda_dates: []
+        key_point: Glucocorticoid to 5 mg/day or lower.
+      - id: sle-03
+        stage: Lupus nephritis
+        line: Induction
+        population: Class III–IV with or without V
+        first_choice:
+          - Steroid pulse then low-dose steroid + mycophenolate + belimumab or calcineurin inhibitor (voclosporin,
+            tacrolimus)
+        alternatives:
+          - Obinutuzumab + mycophenolate
+          - Euro-Lupus cyclophosphamide
+        evidence:
+          - BLISS-LN
+          - AURORA
+          - REGENCY
+        fda_dates: []
+        key_point: Continue for at least 3–5 years.
+      - id: sle-04
+        stage: Life-threatening
+        line: Rescue
+        population: CNS, alveolar hemorrhage, catastrophic APS
+        first_choice:
+          - Steroid pulse + cyclophosphamide or rituximab
+        alternatives:
+          - Plasma exchange
+          - IVIG
+        evidence:
+          - Case series
+        fda_dates: []
+        key_point: Look for infection in parallel.
+      - id: sle-05
+        stage: Refractory
+        line: Investigational
+        population: Multidrug failure
+        first_choice:
+          - CD19 CAR-T in clinical trials
+        alternatives:
+          - T-cell engagers in trials
+        evidence:
+          - CASTLE
+          - Erlangen series
+        fda_dates: []
+        key_point: Drug-free remissions reported in small series; not an approved use.
+  - id: psa-axspa
+    name: Psoriatic arthritis and axial spondyloarthritis
+    also_known_as:
+      - IL-17
+      - TNF
+      - HLA-B27
+    search_terms:
+      - psoriatic arthritis
+      - axial spondyloarthritis
+    overview: Related diseases of joints, entheses and spine. Extra-articular features (skin, gut, eye) steer the
+      choice of drug.
+    workup:
+      - HLA-B27
+      - MRI of sacroiliac joints
+      - skin and nail exam
+      - uveitis and IBD history
+      - CRP
+    guidelines:
+      - society: ACR/SPARTAN
+        topic: Axial spondyloarthritis
+        year: 2026
+      - society: ASAS-EULAR
+        topic: Axial spondyloarthritis
+        year: 2022
+      - society: EULAR
+        topic: Psoriatic arthritis
+        year: 2023
+      - society: GRAPPA
+        topic: Psoriatic arthritis
+        year: 2021
+    where_guidelines_differ: EULAR sequences by joint pattern; GRAPPA by domain. IL-23 inhibitors work for skin
+      and peripheral joints but not for axial disease.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: psa-axspa-01
+        stage: Axial spondyloarthritis
+        line: 1st line
+        population: Active
+        first_choice:
+          - NSAID at full dose + exercise
+        alternatives:
+          - Switch NSAID once
+        evidence:
+          - ASAS-EULAR
+        fda_dates: []
+        key_point: Avoid long-term systemic steroids.
+      - id: psa-axspa-02
+        stage: Axial spondyloarthritis
+        line: 2nd line
+        population: NSAID failure
+        first_choice:
+          - TNF inhibitor or IL-17 inhibitor (including bimekizumab)
+        alternatives:
+          - JAK inhibitor
+        evidence:
+          - MEASURE
+          - BE MOBILE
+          - SELECT-AXIS
+        fda_dates: []
+        key_point: Monoclonal TNF antibody if uveitis or IBD.
+      - id: psa-axspa-03
+        stage: Psoriatic arthritis
+        line: 1st line
+        population: Peripheral polyarthritis
+        first_choice:
+          - Methotrexate
+        alternatives:
+          - NSAID or injection for oligoarthritis
+          - Early biologic if severe
+        evidence:
+          - SEAM-PsA
+        fda_dates: []
+        key_point: Check liver risk.
+      - id: psa-axspa-04
+        stage: Psoriatic arthritis
+        line: 2nd line
+        population: Inadequate response
+        first_choice:
+          - TNF, IL-17 or IL-23 inhibitor chosen by domain
+        alternatives:
+          - JAK inhibitor
+          - TYK2 inhibitor
+          - Apremilast for mild disease
+        evidence:
+          - SPIRIT-H2H
+          - POETYK PsA
+        fda_dates: []
+        key_point: Avoid IL-17 inhibitors in active IBD.
+  - id: vasculitis
+    name: Giant cell arteritis, polymyalgia rheumatica and ANCA vasculitis
+    also_known_as:
+      - GCA
+      - PMR
+      - GPA
+      - MPA
+    search_terms:
+      - giant cell arteritis
+      - polymyalgia rheumatica
+      - ANCA-associated vasculitis
+    overview: Vasculitides where delay costs vision or kidneys. The theme across all is lower steroid exposure.
+    workup:
+      - ESR/CRP
+      - temporal and axillary ultrasound
+      - PET-CT
+      - MPO/PR3 ANCA
+      - urinalysis and creatinine
+      - biopsy
+    guidelines:
+      - society: EULAR
+        topic: Large-vessel vasculitis; AAV
+        year: 2022
+      - society: ACR/VF
+        topic: GCA; ANCA-associated vasculitis
+        year: 2021
+      - society: KDIGO
+        topic: ANCA vasculitis
+        year: 2024
+      - society: BSR
+        topic: Polymyalgia rheumatica
+        year: null
+    where_guidelines_differ: ACR recommends tocilizumab up front with steroids for most GCA patients; EULAR reserves
+      it for relapse or steroid-toxicity risk.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: vasculitis-01
+        stage: GCA
+        line: 1st line
+        population: Suspected
+        first_choice:
+          - High-dose glucocorticoid immediately, IV pulse if visual symptoms
+        alternatives:
+          - Add tocilizumab or upadacitinib
+        evidence:
+          - GiACTA
+          - SELECT-GCA
+        fda_dates: []
+        key_point: Do not wait for biopsy.
+      - id: vasculitis-02
+        stage: PMR
+        line: 1st line
+        population: Typical
+        first_choice:
+          - Low-dose prednisone with taper
+        alternatives:
+          - Sarilumab if relapse
+          - Methotrexate
+        evidence:
+          - SAPHYR
+        fda_dates: []
+        key_point: Reconsider diagnosis if no rapid response.
+      - id: vasculitis-03
+        stage: ANCA vasculitis
+        line: Induction
+        population: Organ-threatening
+        first_choice:
+          - Rituximab (or cyclophosphamide) + reduced-dose glucocorticoid
+        alternatives:
+          - Avacopan to spare steroids (check current regulatory status)
+          - Plasma exchange in severe renal disease
+        evidence:
+          - RAVE
+          - PEXIVAS
+          - ADVOCATE
+        fda_dates: []
+        key_point: Pneumocystis prophylaxis.
+      - id: vasculitis-04
+        stage: ANCA vasculitis
+        line: Maintenance
+        population: Remission
+        first_choice:
+          - Rituximab at fixed intervals
+        alternatives:
+          - Azathioprine
+        evidence:
+          - MAINRITSAN
+        fda_dates: []
+        key_point: Monitor immunoglobulins.
+  - id: sjogren-myositis
+    name: Sjögren disease, inflammatory myopathy and systemic sclerosis
+    also_known_as:
+      - dermatomyositis
+      - SSc-ILD
+      - ianalumab
+      - brepocitinib
+    search_terms:
+      - Sjogren disease
+      - Sjogren's syndrome
+      - dermatomyositis
+      - systemic sclerosis
+    overview: Three connective tissue diseases that long lacked approved drugs. Two gained their first modern targeted
+      treatments in 2026.
+    workup:
+      - SSA/SSB, salivary gland biopsy
+      - myositis-specific antibodies, CK, muscle MRI, cancer screening
+      - Scl-70, centromere and RNA polymerase III
+      - HRCT and echocardiography
+    guidelines:
+      - society: EULAR
+        topic: Sjögren syndrome; systemic sclerosis
+        year: null
+      - society: ACR
+        topic: ILD in rheumatic disease (with CHEST)
+        year: 2023
+      - society: IMACS
+        topic: Myositis core guidance
+        year: null
+    where_guidelines_differ: Guidelines predate the 2026 approvals, so expect revisions.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: sjogren-myositis-01
+        stage: Sjögren
+        line: Symptomatic
+        population: Dryness
+        first_choice:
+          - Artificial tears, topical cyclosporine, pilocarpine or cevimeline
+        alternatives:
+          - Punctal plugs
+          - dental fluoride
+        evidence:
+          - EULAR guidance
+        fda_dates: []
+        key_point: Monitor for lymphoma.
+      - id: sjogren-myositis-02
+        stage: Sjögren
+        line: Systemic
+        population: Moderate to severe systemic activity
+        first_choice:
+          - Ianalumab
+        alternatives:
+          - Hydroxychloroquine
+          - Rituximab for organ involvement
+        evidence:
+          - NEPTUNUS-1
+          - NEPTUNUS-2
+        fda_dates:
+          - '2026-12-14'
+        key_point: First targeted drug for Sjögren disease; depletes B cells and blocks BAFF receptor.
+      - id: sjogren-myositis-03
+        stage: Dermatomyositis
+        line: Treatment
+        population: Active
+        first_choice:
+          - Glucocorticoid + methotrexate or mycophenolate
+        alternatives:
+          - IVIG
+          - Brepocitinib
+          - Rituximab
+        evidence:
+          - ProDERM
+          - VALOR
+        fda_dates:
+          - '2026-08-27'
+        key_point: Screen for cancer in adults, especially with TIF1-gamma.
+      - id: sjogren-myositis-04
+        stage: Systemic sclerosis
+        line: ILD
+        population: Progressive or early diffuse
+        first_choice:
+          - Mycophenolate
+        alternatives:
+          - Nintedanib
+          - Tocilizumab
+          - Rituximab
+          - Autologous stem cell transplant in selected patients
+        evidence:
+          - SLS II
+          - SENSCIS
+          - SCOT
+        fda_dates: []
+        key_point: Avoid high-dose steroids because of renal crisis.

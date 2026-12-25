@@ -1,0 +1,520 @@
+immune_cells:
+  label: Engineered and expanded immune cells
+  how_it_works: T cells, NK cells and antigen-presenting cells that are engineered or expanded to fight cancer or
+    restore tolerance.
+  watch_for: CRS, ICANS, infections, prolonged cytopenias and rare secondary T-cell malignancy with CAR-T.
+  where_it_is_going: CAR-T for autoimmune disease, allogeneic and in vivo CAR-T, armored CARs for solid tumors.
+  trial_query: CAR-T OR CAR-NK OR TIL OR TCR-T
+  pubmed_query: '"receptors, chimeric antigen"[MeSH Terms] AND clinical trial[Publication Type]'
+  products:
+    - brand: Kymriah
+      generic: tisagenlecleucel
+      cell_type: CD19 CAR-T, autologous
+      regulators: FDA, EMA, PMDA, TFDA
+      use: B-ALL up to age 25; DLBCL; follicular lymphoma
+      diseases:
+        - all
+        - dlbcl
+        - fl-mzl
+    - brand: Yescarta
+      generic: axicabtagene ciloleucel
+      cell_type: CD19 CAR-T, autologous
+      regulators: FDA, EMA, PMDA
+      use: Large B-cell lymphoma from second line; follicular lymphoma
+      diseases:
+        - dlbcl
+        - fl-mzl
+    - brand: Tecartus
+      generic: brexucabtagene autoleucel
+      cell_type: CD19 CAR-T, autologous
+      regulators: FDA, EMA
+      use: Mantle cell lymphoma; adult B-ALL
+      diseases:
+        - mcl
+        - all
+    - brand: Breyanzi
+      generic: lisocabtagene maraleucel
+      cell_type: CD19 CAR-T, autologous, defined CD4:CD8
+      regulators: FDA, EMA, PMDA
+      use: Large B-cell, follicular, mantle cell and marginal zone lymphoma; CLL
+      diseases:
+        - dlbcl
+        - fl-mzl
+        - mcl
+        - cll
+    - brand: Aucatzyl
+      generic: obecabtagene autoleucel
+      cell_type: CD19 CAR-T, autologous, fast off-rate
+      regulators: FDA, EMA, MHRA
+      use: Adult relapsed/refractory B-ALL
+      diseases:
+        - all
+    - brand: Abecma
+      generic: idecabtagene vicleucel
+      cell_type: BCMA CAR-T, autologous
+      regulators: FDA, EMA, PMDA
+      use: Multiple myeloma
+      diseases:
+        - myeloma
+    - brand: Carvykti
+      generic: ciltacabtagene autoleucel
+      cell_type: BCMA CAR-T, autologous, dual epitope
+      regulators: FDA, EMA, PMDA
+      use: Multiple myeloma from first relapse
+      diseases:
+        - myeloma
+    - brand: Zenddmya
+      generic: anitocabtagene autoleucel
+      cell_type: BCMA CAR-T, autologous, D-domain
+      regulators: FDA
+      use: Multiple myeloma after 3 or more lines
+      diseases:
+        - myeloma
+    - brand: Amtagvi
+      generic: lifileucel
+      cell_type: Tumor-infiltrating lymphocytes, autologous
+      regulators: FDA
+      use: Advanced melanoma after PD-1 therapy
+      diseases:
+        - melanoma
+    - brand: Tecelra
+      generic: afamitresgene autoleucel
+      cell_type: MAGE-A4 TCR-T, autologous
+      regulators: FDA
+      use: Synovial sarcoma
+      diseases:
+        - sts
+    - brand: Provenge
+      generic: sipuleucel-T
+      cell_type: Antigen-presenting cells, autologous
+      regulators: FDA
+      use: Minimally symptomatic castration-resistant prostate cancer
+      diseases:
+        - prostate-adv
+    - brand: Tregzi
+      generic: regulatory T-cell graft product
+      cell_type: Allogeneic Treg with HSPC and T cells
+      regulators: FDA
+      use: Matched-donor transplant in hematologic malignancy
+      diseases:
+        - hct-gvhd
+    - brand: Carteyva
+      generic: relmacabtagene autoleucel
+      cell_type: CD19 CAR-T, autologous
+      regulators: NMPA
+      use: Large B-cell and follicular lymphoma
+      diseases:
+        - dlbcl
+        - fl-mzl
+    - brand: Fucaso
+      generic: equecabtagene autoleucel
+      cell_type: BCMA CAR-T, autologous, human scFv
+      regulators: NMPA
+      use: Multiple myeloma
+      diseases:
+        - myeloma
+msc:
+  label: Mesenchymal stromal cells
+  how_it_works: Stromal cells from marrow, fat, cord or synovium that act mainly by secreted signals rather than
+    by engraftment.
+  watch_for: Usually well tolerated. Donor and batch variability, potency testing and unproven commercial clinics
+    are the main issues.
+  where_it_is_going: Potency assays, extracellular vesicles, iPSC-derived MSC.
+  trial_query: mesenchymal stem cell OR mesenchymal stromal cell
+  pubmed_query: '"mesenchymal stem cells"[MeSH Terms] AND clinical trial[Publication Type]'
+  products:
+    - brand: Ryoncil
+      generic: remestemcel-L
+      cell_type: Bone marrow MSC, allogeneic
+      regulators: FDA
+      use: Steroid-refractory acute GVHD in children
+      diseases:
+        - hct-gvhd
+    - brand: Temcell HS
+      generic: human bone marrow MSC
+      cell_type: Bone marrow MSC, allogeneic
+      regulators: PMDA
+      use: Acute GVHD
+      diseases:
+        - hct-gvhd
+    - brand: Stemirac
+      generic: autologous bone marrow MSC
+      cell_type: Bone marrow MSC, autologous
+      regulators: PMDA (conditional)
+      use: Spinal cord injury
+      diseases: []
+    - brand: Alofisel
+      generic: darvadstrocel
+      cell_type: Adipose MSC, allogeneic
+      regulators: PMDA (check availability); EMA authorization withdrawn (2024)
+      use: Complex perianal fistula in Crohn disease
+      diseases:
+        - crohn
+    - brand: Savyscus
+      generic: autologous synovial MSC
+      cell_type: Synovial MSC, autologous
+      regulators: PMDA (May 2026)
+      use: Knee joint use; see PMDA review for the exact indication
+      diseases:
+        - oa-cartilage
+    - brand: Cartistem
+      generic: umbilical cord blood MSC + hyaluronate
+      cell_type: Cord blood MSC, allogeneic
+      regulators: MFDS (Korea)
+      use: Knee cartilage defects in osteoarthritis
+      diseases:
+        - oa-cartilage
+    - brand: Cupistem
+      generic: autologous adipose MSC
+      cell_type: Adipose MSC, autologous
+      regulators: MFDS (Korea)
+      use: Crohn fistula
+      diseases:
+        - crohn
+    - brand: Neuronata-R
+      generic: lenzumestrocel
+      cell_type: Bone marrow MSC, autologous
+      regulators: MFDS (Korea, conditional)
+      use: Amyotrophic lateral sclerosis
+      diseases:
+        - als
+    - brand: Amimestrocel
+      generic: umbilical cord MSC (hUC-MSC PLEB001)
+      cell_type: Umbilical cord MSC, allogeneic
+      regulators: NMPA (January 2025, conditional)
+      use: Steroid-refractory acute GVHD
+      diseases:
+        - hct-gvhd
+adult_stem_cells:
+  label: Hematopoietic and tissue stem cells
+  how_it_works: Hematopoietic and tissue-resident stem cells that rebuild blood or epithelium.
+  watch_for: Conditioning toxicity, graft failure and GVHD with allogeneic grafts.
+  where_it_is_going: Ex vivo expansion, non-genotoxic conditioning.
+  trial_query: hematopoietic stem cell transplantation OR limbal stem cell
+  pubmed_query: '"hematopoietic stem cell transplantation"[MeSH Terms] AND clinical trial, phase iii[Publication
+    Type]'
+  products:
+    - brand: Omisirge
+      generic: omidubicel
+      cell_type: Expanded cord blood progenitors, allogeneic
+      regulators: FDA
+      use: Hematologic malignancy; severe aplastic anemia
+      diseases:
+        - hct-gvhd
+        - aa-pnh
+    - brand: HPC, Cord Blood products
+      generic: Hemacord, Allocord, Ducord, Clevecord, Regenecyte and others
+      cell_type: Unexpanded cord blood, allogeneic
+      regulators: FDA
+      use: Hematopoietic reconstitution
+      diseases:
+        - hct-gvhd
+    - brand: Holoclar
+      generic: autologous limbal stem cells
+      cell_type: Limbal epithelial cells, autologous
+      regulators: EMA
+      use: Limbal stem cell deficiency after burns
+      diseases:
+        - retinal-gene
+    - brand: Nepic / Ocural / Sakracy
+      generic: autologous corneal or oral mucosal epithelial sheets
+      cell_type: Epithelial cell sheets, autologous
+      regulators: PMDA
+      use: Limbal stem cell deficiency
+      diseases:
+        - retinal-gene
+ipsc:
+  label: iPSC-derived products
+  how_it_works: Adult cells reprogrammed to a pluripotent state, then turned into neurons, heart muscle or immune
+    cells.
+  watch_for: Residual pluripotent cells and tumor risk, arrhythmia with heart cells, immune rejection.
+  where_it_is_going: First approvals in Japan in March 2026; confirmatory data are still being collected.
+  trial_query: induced pluripotent stem cell OR iPSC-derived
+  pubmed_query: '"induced pluripotent stem cells"[MeSH Terms] AND (clinical trial[Publication Type] OR transplantation[Title])'
+  products:
+    - brand: Amchepry
+      generic: raguneprocel
+      cell_type: iPSC-derived dopaminergic progenitors, allogeneic
+      regulators: PMDA (6 March 2026, conditional and time-limited)
+      use: Parkinson disease
+      diseases:
+        - parkinson
+    - brand: ReHeart
+      generic: iPSC-derived cardiomyocyte sheet
+      cell_type: iPSC-derived cardiomyocytes, allogeneic
+      regulators: PMDA (6 March 2026, conditional and time-limited)
+      use: Severe heart failure from ischemic cardiomyopathy
+      diseases:
+        - heart-failure
+esc:
+  label: Embryonic stem cell-derived products (investigational)
+  how_it_works: Cells derived from embryonic stem cell lines, differentiated before use.
+  watch_for: Same concerns as iPSC products, plus ethical and legal limits in some countries.
+  where_it_is_going: Late-stage trials in Parkinson disease and type 1 diabetes.
+  trial_query: embryonic stem cell derived
+  pubmed_query: '"human embryonic stem cells"[MeSH Terms] AND (clinical trial[Publication Type] OR transplantation[Title])'
+  products:
+    - brand: Bemdaneprocel
+      generic: hESC-derived dopaminergic neurons
+      cell_type: ESC-derived, allogeneic
+      regulators: Investigational (phase 3)
+      use: Parkinson disease
+      diseases:
+        - parkinson
+    - brand: Zimislecel (VX-880)
+      generic: stem cell-derived islets
+      cell_type: Pluripotent stem cell-derived, allogeneic
+      regulators: Investigational (phase 1/2/3)
+      use: Type 1 diabetes with severe hypoglycemia
+      diseases:
+        - t1d
+perinatal_fetal:
+  label: Perinatal and fetal tissue
+  how_it_works: Products from placenta, amnion, cord tissue, neonatal skin or thymus.
+  watch_for: 'Variable regulation: some are tissues, some are biologic drugs.'
+  where_it_is_going: Standardized allogeneic products for skin and wound repair.
+  trial_query: placental cell therapy OR amniotic OR thymus tissue
+  pubmed_query: '"amnion"[MeSH Terms] AND transplantation[Title]'
+  products:
+    - brand: Rethymic
+      generic: cultured allogeneic thymus tissue
+      cell_type: Postnatal thymus tissue, allogeneic
+      regulators: FDA
+      use: Congenital athymia
+      diseases:
+        - inborn-immunity
+    - brand: Gintuit
+      generic: keratinocytes and fibroblasts in bovine collagen
+      cell_type: Neonatal foreskin-derived cells, allogeneic
+      regulators: FDA
+      use: Mucogingival conditions
+      diseases: []
+    - brand: Stratagraft
+      generic: keratinocytes and fibroblasts in murine collagen
+      cell_type: Allogeneic skin construct
+      regulators: FDA
+      use: Deep partial-thickness burns
+      diseases: []
+differentiated_encapsulated:
+  label: Differentiated and encapsulated cells
+  how_it_works: Mature cells such as islets or chondrocytes, sometimes held in a device that shields them from immunity.
+  watch_for: Procedure risk, immunosuppression for islets, limited durability.
+  where_it_is_going: Stem cell-derived islets, hypoimmune edited cells.
+  trial_query: islet transplantation OR autologous chondrocytes OR encapsulated cell
+  pubmed_query: '"islets of Langerhans transplantation"[MeSH Terms] OR "chondrocyte implantation"[Title]'
+  products:
+    - brand: Lantidra
+      generic: donislecel
+      cell_type: Pancreatic islets, allogeneic
+      regulators: FDA
+      use: Type 1 diabetes with severe hypoglycemia
+      diseases:
+        - t1d
+    - brand: MACI
+      generic: autologous cultured chondrocytes on collagen membrane
+      cell_type: Chondrocytes, autologous
+      regulators: FDA, EMA
+      use: Knee cartilage defects
+      diseases:
+        - oa-cartilage
+    - brand: Encelto
+      generic: revakinagene taroretcel
+      cell_type: Encapsulated CNTF-secreting cells, allogeneic
+      regulators: FDA
+      use: Macular telangiectasia type 2
+      diseases:
+        - retinal-gene
+    - brand: Laviv
+      generic: azficel-T
+      cell_type: Fibroblasts, autologous
+      regulators: FDA
+      use: Nasolabial folds
+      diseases: []
+    - brand: JACC / JACE
+      generic: autologous cartilage and epidermis
+      cell_type: Chondrocytes and keratinocytes, autologous
+      regulators: PMDA
+      use: Cartilage defects; burns and epidermolysis bullosa
+      diseases:
+        - oa-cartilage
+        - blistering-eb
+    - brand: Symvess
+      generic: acellular tissue engineered vessel
+      cell_type: Decellularized human tissue
+      regulators: FDA
+      use: Vascular trauma of the limbs
+      diseases: []
+gene_modified:
+  label: Gene-modified stem cells and gene therapies
+  how_it_works: Stem cells corrected outside the body and vectors given directly to the patient.
+  watch_for: Insertional oncogenesis (lentiviral), liver injury (AAV), conditioning toxicity.
+  where_it_is_going: In vivo editing and delivery to brain, muscle and stem cells.
+  trial_query: gene therapy
+  pubmed_query: '"genetic therapy"[MeSH Terms] AND clinical trial[Publication Type]'
+  products:
+    - brand: Casgevy
+      generic: exagamglogene autotemcel
+      cell_type: CRISPR-edited CD34+ cells, autologous
+      regulators: FDA, EMA, MHRA
+      use: Sickle cell disease; transfusion-dependent thalassemia
+      diseases:
+        - scd-thal
+    - brand: Lyfgenia
+      generic: lovotibeglogene autotemcel
+      cell_type: Lentiviral CD34+ cells, autologous
+      regulators: FDA
+      use: Sickle cell disease
+      diseases:
+        - scd-thal
+    - brand: Zynteglo
+      generic: betibeglogene autotemcel
+      cell_type: Lentiviral CD34+ cells, autologous
+      regulators: FDA
+      use: Transfusion-dependent beta-thalassemia
+      diseases:
+        - scd-thal
+    - brand: Skysona
+      generic: elivaldogene autotemcel
+      cell_type: Lentiviral CD34+ cells, autologous
+      regulators: FDA (restricted)
+      use: Cerebral adrenoleukodystrophy
+      diseases:
+        - leukodystrophy-neuro
+    - brand: Lenmeldy / Libmeldy
+      generic: atidarsagene autotemcel
+      cell_type: Lentiviral CD34+ cells, autologous
+      regulators: FDA, EMA
+      use: Metachromatic leukodystrophy
+      diseases:
+        - leukodystrophy-neuro
+    - brand: Waskyra
+      generic: etuvetidigene autotemcel
+      cell_type: Lentiviral CD34+ cells, autologous
+      regulators: FDA, EMA
+      use: Wiskott-Aldrich syndrome
+      diseases:
+        - inborn-immunity
+    - brand: Kresladi
+      generic: marnetegragene autotemcel
+      cell_type: Lentiviral CD34+ cells, autologous
+      regulators: FDA
+      use: Leukocyte adhesion deficiency type I
+      diseases:
+        - inborn-immunity
+    - brand: Zevaskyn
+      generic: prademagene zamikeracel
+      cell_type: Gene-corrected keratinocyte sheets, autologous
+      regulators: FDA
+      use: Recessive dystrophic epidermolysis bullosa wounds
+      diseases:
+        - blistering-eb
+    - brand: Zolgensma / Itvisma
+      generic: onasemnogene abeparvovec
+      cell_type: AAV9, IV or intrathecal
+      regulators: FDA, EMA (IV)
+      use: Spinal muscular atrophy
+      diseases:
+        - sma
+    - brand: Luxturna
+      generic: voretigene neparvovec
+      cell_type: AAV2, subretinal
+      regulators: FDA, EMA
+      use: RPE65 retinal dystrophy
+      diseases:
+        - retinal-gene
+    - brand: Hemgenix
+      generic: etranacogene dezaparvovec
+      cell_type: AAV5, IV
+      regulators: FDA, EMA
+      use: Hemophilia B
+      diseases:
+        - hemophilia
+    - brand: Beqvez
+      generic: fidanacogene elaparvovec
+      cell_type: AAV, IV
+      regulators: FDA
+      use: Hemophilia B (check availability)
+      diseases:
+        - hemophilia
+    - brand: Roctavian
+      generic: valoctocogene roxaparvovec
+      cell_type: AAV5, IV
+      regulators: FDA, EMA
+      use: Hemophilia A
+      diseases:
+        - hemophilia
+    - brand: Elevidys
+      generic: delandistrogene moxeparvovec
+      cell_type: AAVrh74, IV
+      regulators: FDA (restricted)
+      use: Duchenne muscular dystrophy, ambulatory
+      diseases:
+        - dmd
+    - brand: Kebilidi / Upstaza
+      generic: eladocagene exuparvovec
+      cell_type: AAV2, intraputaminal
+      regulators: FDA, EMA
+      use: AADC deficiency
+      diseases:
+        - leukodystrophy-neuro
+    - brand: Otarmeni
+      generic: lunsotogene parvec
+      cell_type: Dual AAV, intracochlear
+      regulators: FDA
+      use: OTOF-related hearing loss
+      diseases:
+        - inborn-immunity
+    - brand: Fayuvi
+      generic: rebisufligene etisparvovec
+      cell_type: AAV9, IV
+      regulators: FDA
+      use: Sanfilippo syndrome type A (MPS IIIA)
+      diseases:
+        - lysosomal
+    - brand: Genglycos
+      generic: pariglasgene brecaparvovec
+      cell_type: AAV8, IV
+      regulators: FDA
+      use: Glycogen storage disease type Ia
+      diseases:
+        - metabolic-inborn
+    - brand: Adstiladrin
+      generic: nadofaragene firadenovec
+      cell_type: Adenovirus, intravesical
+      regulators: FDA
+      use: BCG-unresponsive bladder cancer
+      diseases:
+        - urothelial
+    - brand: Vyjuvek
+      generic: beremagene geperpavec
+      cell_type: HSV-1, topical
+      regulators: FDA, EMA
+      use: Dystrophic epidermolysis bullosa
+      diseases:
+        - blistering-eb
+    - brand: Imlygic
+      generic: talimogene laherparepvec
+      cell_type: Oncolytic HSV-1, intralesional
+      regulators: FDA, EMA
+      use: Unresectable melanoma lesions
+      diseases:
+        - melanoma
+    - brand: Tudriqev
+      generic: vusolimogene oderparepvec
+      cell_type: Oncolytic HSV-1, intratumoral
+      regulators: FDA
+      use: Melanoma after PD-1 therapy, with nivolumab
+      diseases:
+        - melanoma
+    - brand: Papzimeos
+      generic: zopapogene imadenovec
+      cell_type: Gorilla adenovirus, subcutaneous
+      regulators: FDA
+      use: Recurrent respiratory papillomatosis
+      diseases: []
+    - brand: Voceryq
+      generic: doruxapapogene ralaplasmid and lalikinogene sifuplasmid
+      cell_type: DNA plasmid immunotherapy
+      regulators: FDA
+      use: Recurrent respiratory papillomatosis; see label
+      diseases: []

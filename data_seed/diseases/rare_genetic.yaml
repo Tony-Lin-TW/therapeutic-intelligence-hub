@@ -1,0 +1,762 @@
+area: rare_genetic
+area_label: Rare and genetic disease
+group: Rare and genetic disease
+diseases:
+  - id: sma
+    name: Spinal muscular atrophy
+    also_known_as:
+      - SMN2
+      - nusinersen
+      - risdiplam
+      - apitegromab
+    search_terms:
+      - spinal muscular atrophy
+    overview: 'The flagship of genetic medicine: three SMN-restoring strategies plus, since September 2026, a muscle-directed
+      add-on. Time to treatment is the strongest predictor of outcome.'
+    workup:
+      - SMN1 deletion and SMN2 copies
+      - AAV9 antibodies
+      - liver, platelets, troponin
+      - newborn screening
+    guidelines:
+      - society: International Standards of Care
+        topic: SMA diagnosis and management
+        year: 2018
+      - society: Cure SMA
+        topic: Newborn screening treatment algorithm
+        year: 2024
+    where_guidelines_differ: No consensus on the best first SMN therapy; evidence for combining them is limited.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: sma-01
+        stage: Presymptomatic
+        line: Immediate
+        population: 2–4 SMN2 copies
+        first_choice:
+          - Onasemnogene abeparvovec
+          - Risdiplam
+          - Nusinersen
+        alternatives:
+          - Close follow-up for 4 or more copies
+        evidence:
+          - SPR1NT
+          - NURTURE
+          - RAINBOWFISH
+        fda_dates: []
+        key_point: Treat within days to weeks of birth.
+      - id: sma-02
+        stage: Symptomatic infant
+        line: 1st line
+        population: Type 1
+        first_choice:
+          - Onasemnogene abeparvovec (IV)
+          - Risdiplam
+          - Nusinersen
+        alternatives:
+          - Switch by tolerance
+        evidence:
+          - STR1VE
+          - ENDEAR
+          - FIREFISH
+        fda_dates: []
+        key_point: Steroids and liver monitoring with gene therapy.
+      - id: sma-03
+        stage: Older child or adult
+        line: SMN therapy
+        population: Types 2–3
+        first_choice:
+          - Risdiplam
+          - Nusinersen
+          - Intrathecal onasemnogene (Itvisma, age 2 and over)
+        alternatives:
+          - Rehabilitation
+        evidence:
+          - SUNFISH
+          - CHERISH
+          - STEER
+        fda_dates: []
+        key_point: Intrathecal route avoids weight-based vector dose.
+      - id: sma-04
+        stage: On SMN2-targeted therapy
+        line: Add-on
+        population: Remaining weakness
+        first_choice:
+          - Apitegromab
+        alternatives:
+          - Continue SMN therapy alone
+        evidence:
+          - SAPPHIRE
+        fda_dates:
+          - '2026-09-11'
+        key_point: Selective myostatin activation inhibitor.
+  - id: dmd
+    name: Duchenne and limb-girdle muscular dystrophy
+    also_known_as:
+      - dystrophin
+      - exon skipping
+      - micro-dystrophin
+      - ribitol
+    search_terms:
+      - Duchenne muscular dystrophy
+      - limb-girdle muscular dystrophy
+    overview: X-linked loss of dystrophin. Steroids and cardiac care remain the foundation; gene therapy use has
+      been narrowed after fatal liver failure.
+    workup:
+      - DMD genotype
+      - CK
+      - cardiac MRI from about age 6–7
+      - lung function
+      - AAVrh74 antibodies and liver tests
+      - FKRP genotype in LGMD
+    guidelines:
+      - society: DMD Care Considerations Working Group
+        topic: Diagnosis and management
+        year: 2018
+      - society: PPMD/World Duchenne
+        topic: Family guides and updates
+        year: null
+    where_guidelines_differ: 'FDA and EMA differ sharply: EMA did not support delandistrogene moxeparvovec.'
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: dmd-01
+        stage: All genotypes
+        line: Foundation
+        population: From about age 4–5
+        first_choice:
+          - Deflazacort, prednisone or vamorolone
+        alternatives:
+          - Givinostat add-on
+        evidence:
+          - FOR-DMD
+          - VISION-DMD
+          - EPIDYS
+        fda_dates: []
+        key_point: Bone, growth and behavior monitoring.
+      - id: dmd-02
+        stage: Amenable genotype
+        line: Exon skipping
+        population: Exon 51, 53 or 45
+        first_choice:
+          - Eteplirsen, golodirsen, viltolarsen or casimersen
+        alternatives:
+          - Next-generation conjugates in trials
+        evidence:
+          - Biomarker-based approvals
+        fda_dates: []
+        key_point: Clinical benefit is still unconfirmed.
+      - id: dmd-03
+        stage: Ambulatory
+        line: Gene therapy
+        population: Age 4 and over, ambulatory
+        first_choice:
+          - Delandistrogene moxeparvovec with specialist risk review
+        alternatives:
+          - No gene therapy
+        evidence:
+          - EMBARK DMD
+        fda_dates: []
+        key_point: Boxed warning for acute liver injury and liver failure; check current label.
+      - id: dmd-04
+        stage: Cardiomyopathy
+        line: Prevention
+        population: From age 10 or earlier
+        first_choice:
+          - ACE inhibitor or ARB with MRA
+        alternatives:
+          - Beta-blocker
+        evidence:
+          - AIDMD
+        fda_dates: []
+        key_point: Annual cardiac review.
+      - id: dmd-05
+        stage: LGMD2I/R9
+        line: Treatment
+        population: FKRP mutation
+        first_choice:
+          - Ribitol
+        alternatives:
+          - Supportive care
+        evidence:
+          - FORTIFY
+        fda_dates:
+          - '2026-11-23'
+        key_point: First approved drug for a limb-girdle dystrophy.
+  - id: hae
+    name: Hereditary angioedema
+    also_known_as:
+      - kallikrein
+      - bradykinin
+      - donidalorsen
+      - sebetralstat
+    search_terms:
+      - hereditary angioedema
+    overview: Bradykinin-driven swelling that does not respond to antihistamines or epinephrine. Oral on-demand
+      treatment and infrequent prophylaxis now exist.
+    workup:
+      - C4, C1-inhibitor level and function
+      - family testing
+      - genetic test if normal C1-inhibitor
+    guidelines:
+      - society: WAO/EAACI
+        topic: Hereditary angioedema
+        year: 2025
+      - society: US HAEA
+        topic: Management of HAE
+        year: 2020
+      - society: DANCE
+        topic: Consensus definitions
+        year: null
+    where_guidelines_differ: Goal has shifted to complete control. All agree every patient should carry on-demand
+      treatment.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: hae-01
+        stage: Attack
+        line: On demand
+        population: Any
+        first_choice:
+          - Sebetralstat (oral)
+          - Icatibant
+          - C1-inhibitor concentrate
+        alternatives:
+          - Ecallantide
+          - Fresh frozen plasma if nothing else
+        evidence:
+          - KONFIDENT
+          - FAST-3
+        fda_dates:
+          - '2025-07-03'
+        key_point: Treat early; secure the airway in laryngeal attacks.
+      - id: hae-02
+        stage: Long-term
+        line: Prophylaxis
+        population: By burden and preference
+        first_choice:
+          - Lanadelumab
+          - Garadacimab
+          - Donidalorsen
+          - Berotralstat
+          - C1-inhibitor SC
+        alternatives:
+          - Attenuated androgens only if nothing else
+        evidence:
+          - HELP
+          - VANGUARD
+          - OASIS-HAE
+          - APeX-2
+        fda_dates:
+          - '2025-06-16'
+          - '2025-08-21'
+        key_point: Gene editing (lonvoguran ziclumeran) is in late development.
+      - id: hae-03
+        stage: Short-term
+        line: Before procedures
+        population: Dental or airway surgery
+        first_choice:
+          - C1-inhibitor concentrate
+        alternatives:
+          - Keep on-demand drug ready
+        evidence:
+          - WAO guidance
+        fda_dates: []
+        key_point: Avoid estrogen and ACE inhibitors.
+  - id: attr-pn
+    name: Hereditary transthyretin amyloidosis with polyneuropathy
+    also_known_as:
+      - hATTR
+      - siRNA
+      - ASO
+    search_terms:
+      - transthyretin amyloidosis
+    overview: A model disease for RNA silencing. Early treatment preserves nerve function.
+    workup:
+      - TTR genotype
+      - nerve conduction and small-fiber tests
+      - cardiac imaging
+      - biopsy when needed
+      - vitamin A
+    guidelines:
+      - society: ISA/PNS
+        topic: ATTRv polyneuropathy guidance
+        year: null
+      - society: ESC
+        topic: Cardiomyopathies
+        year: 2023
+    where_guidelines_differ: Silencers are preferred over stabilizers for neuropathy; choice among them is by route
+      and interval.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: attr-pn-01
+        stage: Symptomatic
+        line: 1st line
+        population: Stage 1–2
+        first_choice:
+          - Vutrisiran
+          - Eplontersen
+        alternatives:
+          - Patisiran
+          - Tafamidis by region
+        evidence:
+          - HELIOS-A
+          - NEURO-TTRansform
+          - APOLLO
+        fda_dates: []
+        key_point: Vitamin A supplementation.
+      - id: attr-pn-02
+        stage: Presymptomatic
+        line: Monitoring
+        population: Carrier
+        first_choice:
+          - Regular assessment from 10 years before predicted onset
+        alternatives:
+          - Treat at first objective sign
+        evidence:
+          - Expert consensus
+        fda_dates: []
+        key_point: CRISPR editing (nexiguran ziclumeran) development has faced liver safety holds.
+      - id: attr-pn-03
+        stage: Advanced
+        line: Transplant
+        population: Selected
+        first_choice:
+          - Liver transplantation (rare now)
+        alternatives:
+          - Symptomatic care
+        evidence:
+          - Historical registry
+        fda_dates: []
+        key_point: Largely replaced by silencers.
+  - id: lysosomal
+    name: Lysosomal storage disease
+    also_known_as:
+      - Gaucher
+      - Fabry
+      - Pompe
+      - MPS
+      - Niemann-Pick
+    search_terms:
+      - Gaucher disease
+      - Fabry disease
+      - mucopolysaccharidosis
+      - Niemann-Pick
+    overview: Enzyme replacement treats the body but not the brain. Brain-penetrant enzymes, oral small molecules
+      and gene therapies approved in 2026 begin to close that gap.
+    workup:
+      - Enzyme activity and genotype
+      - biomarkers (lyso-Gb1, lyso-Gb3, GAGs)
+      - newborn screening
+      - cardiac, renal and neurologic baseline
+    guidelines:
+      - society: EWGGD/International
+        topic: Gaucher disease consensus
+        year: null
+      - society: European Fabry Working Group
+        topic: Treatment initiation and cessation
+        year: null
+      - society: ACMG
+        topic: Lysosomal disease guidance
+        year: null
+      - society: INPDR
+        topic: Niemann-Pick type C
+        year: null
+    where_guidelines_differ: Start and stop criteria for costly therapy vary by country.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: lysosomal-01
+        stage: Gaucher type 1
+        line: Treatment
+        population: Symptomatic
+        first_choice:
+          - Imiglucerase or velaglucerase
+          - Eliglustat (by CYP2D6)
+        alternatives:
+          - Miglustat
+        evidence:
+          - ENGAGE
+        fda_dates: []
+        key_point: Enzyme replacement does not reach the brain.
+      - id: lysosomal-02
+        stage: Gaucher type 3
+        line: Neurological
+        population: Neurological symptoms
+        first_choice:
+          - Venglustat with enzyme replacement
+        alternatives:
+          - Enzyme replacement alone
+        evidence:
+          - LEAP2MONO
+        fda_dates:
+          - '2026-11-18'
+        key_point: First treatment for neurological manifestations.
+      - id: lysosomal-03
+        stage: Fabry
+        line: Treatment
+        population: Classic males; symptomatic females
+        first_choice:
+          - Agalsidase or pegunigalsidase
+          - Migalastat if amenable variant
+        alternatives:
+          - Add RAS and SGLT2 inhibition
+        evidence:
+          - ATTRACT Fabry
+          - BALANCE Fabry
+        fda_dates: []
+        key_point: Treat before fibrosis.
+      - id: lysosomal-04
+        stage: MPS II (Hunter)
+        line: Treatment
+        population: Neuronopathic
+        first_choice:
+          - Tividenofusp alfa
+        alternatives:
+          - Idursulfase
+        evidence:
+          - COMPASS tividenofusp
+        fda_dates:
+          - '2026-03-24'
+        key_point: Crosses the blood-brain barrier through the transferrin receptor.
+      - id: lysosomal-05
+        stage: MPS IIIA (Sanfilippo A)
+        line: Gene therapy
+        population: Early disease
+        first_choice:
+          - Rebisufligene etisparvovec (Fayuvi, AAV9)
+        alternatives:
+          - Supportive care
+        evidence:
+          - Transpher A
+        fda_dates: []
+        key_point: Listed on FDA's approved gene therapy page in December 2026.
+      - id: lysosomal-06
+        stage: Niemann-Pick type C
+        line: Treatment
+        population: Neurological
+        first_choice:
+          - Arimoclomol + miglustat
+          - Levacetylleucine
+          - Adrabetadex in severe disease (see label)
+        alternatives:
+          - Supportive care
+        evidence:
+          - IB1001-301
+          - NPC-002
+        fda_dates:
+          - '2026-11-17'
+        key_point: Hearing loss with intrathecal cyclodextrin.
+  - id: metabolic-inborn
+    name: Inborn errors of metabolism
+    also_known_as:
+      - PKU
+      - urea cycle
+      - GSD
+      - Menkes
+      - TK2
+    search_terms:
+      - phenylketonuria
+      - glycogen storage disease
+      - urea cycle disorder
+      - inborn errors of metabolism
+    overview: Individually rare, collectively common. Many are found by newborn screening and are treatable if caught
+      early.
+    workup:
+      - Newborn screen, plasma amino acids, acylcarnitines, urine organic acids, ammonia
+      - exome or genome sequencing
+    guidelines:
+      - society: ACMG
+        topic: PKU
+        year: 2023
+      - society: European
+        topic: PKU
+        year: 2025
+      - society: European
+        topic: Urea cycle disorders
+        year: 2019
+    where_guidelines_differ: Target phenylalanine levels for adults differ between ACMG (120–360 µmol/L for life)
+      and European guidance (up to 600 in adults).
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: metabolic-inborn-01
+        stage: Phenylketonuria
+        line: Treatment
+        population: All ages
+        first_choice:
+          - Low-phenylalanine diet
+          - Sepiapterin
+        alternatives:
+          - Sapropterin
+          - Pegvaliase in adults
+        evidence:
+          - APHENITY
+          - PRISM
+        fda_dates:
+          - '2025-07-28'
+        key_point: Anaphylaxis risk with pegvaliase.
+      - id: metabolic-inborn-02
+        stage: Arginase 1 deficiency
+        line: Treatment
+        population: Age 2 and over
+        first_choice:
+          - Pegzilarginase + protein restriction
+        alternatives:
+          - Nitrogen scavengers
+        evidence:
+          - PEACE
+        fda_dates:
+          - '2026-02-23'
+        key_point: Lowers plasma arginine.
+      - id: metabolic-inborn-03
+        stage: Glycogen storage disease Ia
+        line: Treatment
+        population: Confirmed
+        first_choice:
+          - Cornstarch and frequent feeding
+          - Pariglasgene brecaparvovec (Genglycos, AAV8)
+        alternatives:
+          - Liver transplant
+        evidence:
+          - GlucoGene
+        fda_dates: []
+        key_point: Listed on FDA's approved gene therapy page in December 2026.
+      - id: metabolic-inborn-04
+        stage: Menkes disease
+        line: Treatment
+        population: Neonates
+        first_choice:
+          - Copper histidinate as early as possible
+        alternatives:
+          - Supportive care
+        evidence: []
+        fda_dates:
+          - '2026-01-12'
+        key_point: Outcome depends on starting within the first weeks.
+      - id: metabolic-inborn-05
+        stage: Thymidine kinase 2 deficiency
+        line: Treatment
+        population: Onset at age 12 or younger
+        first_choice:
+          - Doxecitine + doxribtimine
+        alternatives:
+          - Supportive care
+        evidence: []
+        fda_dates:
+          - '2025-11-03'
+        key_point: Monitor liver enzymes and diarrhea.
+      - id: metabolic-inborn-06
+        stage: MCT8 deficiency
+        line: Treatment
+        population: Peripheral thyrotoxicosis
+        first_choice:
+          - Tiratricol
+        alternatives:
+          - Supportive care
+        evidence:
+          - Triac Trial
+        fda_dates:
+          - '2026-09-28'
+        key_point: Does not correct the brain phenotype.
+  - id: leukodystrophy-neuro
+    name: Leukodystrophy and neurogenetic disease
+    also_known_as:
+      - MLD
+      - CALD
+      - AADC
+      - Rett
+      - Alexander
+    search_terms:
+      - metachromatic leukodystrophy
+      - adrenoleukodystrophy
+      - AADC deficiency
+      - Rett syndrome
+    overview: Ex vivo lentiviral and in vivo AAV therapies can prevent devastating decline, if given before symptoms.
+    workup:
+      - Arylsulfatase A
+      - very long chain fatty acids with MRI surveillance (Loes score)
+      - CSF neurotransmitters
+      - GFAP and MECP2 sequencing
+    guidelines:
+      - society: MLD Newborn Screening Alliance
+        topic: Expert consensus
+        year: null
+      - society: AMN/ALD International
+        topic: ALD recommendations
+        year: 2022
+    where_guidelines_differ: Newborn screening coverage, not guideline text, determines who benefits.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: leukodystrophy-neuro-01
+        stage: Metachromatic leukodystrophy
+        line: Ex vivo gene therapy
+        population: Presymptomatic or early
+        first_choice:
+          - Atidarsagene autotemcel
+        alternatives:
+          - Allogeneic transplant in late-onset
+        evidence:
+          - Arsa-cel phase 3
+        fda_dates: []
+        key_point: Busulfan conditioning.
+      - id: leukodystrophy-neuro-02
+        stage: Cerebral ALD
+        line: Transplant or gene therapy
+        population: Boys 4–17, early active
+        first_choice:
+          - Matched sibling transplant
+        alternatives:
+          - Elivaldogene autotemcel only if no matched donor
+        evidence:
+          - ALD-102
+        fda_dates: []
+        key_point: High rate of hematologic malignancy with elivaldogene; label restricted.
+      - id: leukodystrophy-neuro-03
+        stage: AADC deficiency
+        line: In vivo gene therapy
+        population: Confirmed
+        first_choice:
+          - Eladocagene exuparvovec (intraputaminal)
+        alternatives:
+          - Dopamine agonists
+        evidence:
+          - Eladocagene trials
+        fda_dates: []
+        key_point: Dyskinesia after treatment is expected.
+      - id: leukodystrophy-neuro-04
+        stage: Alexander disease
+        line: Antisense
+        population: GFAP mutation
+        first_choice:
+          - Zilganersen
+        alternatives:
+          - Supportive care
+        evidence:
+          - Zilganersen pivotal trial
+        fda_dates:
+          - '2026-09-03'
+        key_point: First disease-modifying drug.
+      - id: leukodystrophy-neuro-05
+        stage: Rett syndrome
+        line: Treatment
+        population: Age 2 and over
+        first_choice:
+          - Trofinetide
+        alternatives:
+          - Supportive care
+        evidence:
+          - LAVENDER
+        fda_dates: []
+        key_point: Diarrhea is very common.
+  - id: inborn-immunity
+    name: Inborn errors of immunity and otoferlin deafness
+    also_known_as:
+      - SCID
+      - WAS
+      - LAD-I
+      - OTOF
+    search_terms:
+      - severe combined immunodeficiency
+      - inborn errors of immunity
+      - Wiskott-Aldrich
+    overview: Correcting a patient's own stem cells can cure immune deficiency without a donor. In-ear gene therapy
+      has restored hearing in otoferlin deafness.
+    workup:
+      - TREC newborn screening
+      - lymphocyte subsets
+      - WASP or CD18 expression
+      - genetic hearing panel with OTOF
+    guidelines:
+      - society: ESID/EBMT
+        topic: Transplantation and gene therapy for IEI
+        year: null
+      - society: PIDTC
+        topic: SCID natural history and practice
+        year: null
+      - society: ACMG
+        topic: Hearing loss evaluation
+        year: 2022
+    where_guidelines_differ: With a matched sibling, transplant is still preferred for most immune deficiencies.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: inborn-immunity-01
+        stage: SCID
+        line: Curative
+        population: Any
+        first_choice:
+          - Matched sibling transplant as early as possible
+        alternatives:
+          - Gene therapy by genotype
+          - Haploidentical transplant
+        evidence:
+          - PIDTC cohort
+        fda_dates: []
+        key_point: Avoid live vaccines and non-irradiated blood.
+      - id: inborn-immunity-02
+        stage: Wiskott-Aldrich syndrome
+        line: Curative
+        population: No matched related donor
+        first_choice:
+          - Etuvetidigene autotemcel (Waskyra)
+        alternatives:
+          - Allogeneic transplant
+        evidence:
+          - TIGET-WAS
+        fda_dates: []
+        key_point: First gene therapy brought to approval by a non-profit sponsor.
+      - id: inborn-immunity-03
+        stage: Leukocyte adhesion deficiency I
+        line: Curative
+        population: Severe
+        first_choice:
+          - Marnetegragene autotemcel (Kresladi)
+        alternatives:
+          - Allogeneic transplant
+        evidence:
+          - RP-L201 trial
+        fda_dates: []
+        key_point: Lentiviral correction of CD18.
+      - id: inborn-immunity-04
+        stage: OTOF hearing loss
+        line: In vivo gene therapy
+        population: Biallelic OTOF, preserved outer hair cells
+        first_choice:
+          - Lunsotogene parvec (Otarmeni, dual AAV, intracochlear)
+        alternatives:
+          - Cochlear implant
+        evidence:
+          - CHORD
+        fda_dates: []
+        key_point: Do not implant the treated ear before evaluating response.
+      - id: inborn-immunity-05
+        stage: Congenital athymia
+        line: Tissue therapy
+        population: Absent thymus
+        first_choice:
+          - Cultured thymus tissue (Rethymic)
+        alternatives:
+          - Supportive care
+        evidence:
+          - Rethymic cohort
+        fda_dates: []
+        key_point: Immune recovery takes 6–12 months.

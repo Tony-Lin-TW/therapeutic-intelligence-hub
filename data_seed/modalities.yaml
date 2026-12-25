@@ -1,0 +1,166 @@
+antibodies:
+  label: Antibodies
+  summary: Proteins that bind one target with high precision. They can block a signal, recruit immune cells, or
+    deliver a payload.
+  subclasses:
+    mab:
+      label: Monoclonal antibodies
+      how_it_works: Bind a receptor or ligand and block it, or flag a cell for immune destruction (ADCC, ADCP, CDC).
+      watch_for: Infusion reactions, infections, class-specific immune effects. Long half-life means effects persist
+        after stopping.
+      where_it_is_going: Fc engineering for half-life or effector silencing, subcutaneous formulations, twice-yearly
+        dosing.
+      trial_query: monoclonal antibody
+      pubmed_query: '"antibodies, monoclonal"[MeSH Terms] AND clinical trial[Publication Type]'
+    adc:
+      label: Antibody-drug conjugates
+      how_it_works: Antibody + linker + cytotoxic payload. After binding, the complex is internalized and releases
+        the payload; membrane-permeable payloads also reach neighboring cells (bystander effect).
+      watch_for: 'Payload-driven toxicity: ILD with deruxtecan-type drugs, neuropathy with MMAE, eye effects with
+        MMAF and DM4, neutropenia with SN-38.'
+      where_it_is_going: Bispecific and dual-payload ADCs, new targets, sequencing after a previous ADC.
+      trial_query: antibody-drug conjugate
+      pubmed_query: '"immunoconjugates"[MeSH Terms] OR "antibody-drug conjugate"[Title/Abstract]'
+    bispecific:
+      label: Bispecific antibodies and T-cell engagers
+      how_it_works: Bind two targets at once, for example a tumor antigen and CD3 on T cells, or two growth receptors.
+      watch_for: Cytokine release and neurotoxicity with T-cell engagers, so step-up dosing is used. Infections
+        with B-cell or plasma cell targets.
+      where_it_is_going: Earlier-line use, autoimmune disease, solid tumors, trispecifics.
+      trial_query: bispecific antibody OR T-cell engager
+      pubmed_query: '"antibodies, bispecific"[MeSH Terms] OR "T-cell engager"[Title/Abstract]'
+    radioligand_fc:
+      label: Radioligands and Fc-fusion proteins
+      how_it_works: Radioligands bring a beta or alpha emitter to cells that express a target. Fc fusions attach
+        a receptor or protein to an antibody tail to trap ligands or extend half-life.
+      watch_for: 'Radioligands: cytopenias, kidney and salivary effects, radiation safety. Fc fusions: target-specific.'
+      where_it_is_going: Alpha emitters (actinium-225, lead-212), earlier-line PSMA and SSTR use, new targets such
+        as FAP.
+      trial_query: radioligand therapy OR lutetium OR actinium
+      pubmed_query: '"radioligand therapy"[Title/Abstract] OR "radiopharmaceuticals"[MeSH Terms] AND therapy[Title]'
+small_molecules:
+  label: Small molecules
+  summary: Low-molecular-weight drugs, mostly oral, that can enter cells and reach targets antibodies cannot.
+  subclasses:
+    enzyme_inhibitors:
+      label: Enzyme inhibitors
+      how_it_works: Occupy an active or allosteric site of an enzyme such as a kinase, protease or PARP.
+      watch_for: 'On-target effects predict toxicity: hyperglycemia with PI3K, neutropenia with CDK4/6, bleeding
+        with BTK. Check CYP3A interactions.'
+      where_it_is_going: Mutant-selective and brain-penetrant designs, RAS(ON) inhibitors, aldosterone synthase
+        inhibitors.
+      trial_query: kinase inhibitor
+      pubmed_query: '"protein kinase inhibitors"[MeSH Terms] AND clinical trial[Publication Type]'
+    receptor_modulators:
+      label: Receptor agonists
+      how_it_works: Activate, block or remove a receptor, including nuclear hormone receptors and GPCRs.
+      watch_for: Usually reflect the receptor biology in other tissues.
+      where_it_is_going: Oral versions of peptide drugs, orexin agonists, oral SERDs.
+      trial_query: receptor antagonist OR receptor agonist
+      pubmed_query: '"receptor antagonist"[Title/Abstract] AND randomized controlled trial[Publication Type]'
+    channel_transporter_modulators:
+      label: Ion channel
+      how_it_works: Change ion flow or protein folding and function, as with CFTR modulators, NaV1.8 blockers and
+        transthyretin stabilizers.
+      watch_for: Cardiac conduction, CNS effects or drug interactions, depending on tissue.
+      where_it_is_going: Non-opioid pain medicines, cardiac myosin inhibitors in new indications.
+      trial_query: ion channel blocker OR CFTR modulator
+      pubmed_query: '"CFTR modulator"[Title/Abstract] OR "NaV1.8"[Title/Abstract]'
+    ppi_inhibitors:
+      label: Protein-protein interaction inhibitors
+      how_it_works: Break up contact between two proteins, such as BCL2 with pro-apoptotic partners or menin with
+        KMT2A.
+      watch_for: Tumor lysis (BCL2), differentiation syndrome (menin).
+      where_it_is_going: Next-generation BCL2 inhibitors, menin inhibitor combinations.
+      trial_query: venetoclax OR menin inhibitor OR BCL2 inhibitor
+      pubmed_query: '"menin inhibitor"[Title/Abstract] OR "BCL-2 inhibitor"[Title/Abstract]'
+    protein_degraders:
+      label: Targeted protein degraders
+      how_it_works: PROTACs and molecular glues link a target protein to an E3 ligase, which marks it for destruction
+        by the proteasome. One drug molecule can remove many target molecules.
+      watch_for: Teratogenicity of cereblon-based drugs; cytopenias.
+      where_it_is_going: First PROTAC (vepdegestrant) approved in May 2026; BTK, AR and IRAK4 degraders in trials.
+      trial_query: PROTAC OR protein degrader
+      pubmed_query: '"PROTAC"[Title/Abstract] OR "molecular glue"[Title/Abstract]'
+    nucleic_acid_acting:
+      label: Cytotoxics
+      how_it_works: Damage DNA, block its synthesis, disrupt microtubules, or act on RNA and viral replication.
+      watch_for: 'Cytopenias, mucositis, neuropathy. Pharmacogenes matter: DPYD, UGT1A1, TPMT/NUDT15.'
+      where_it_is_going: Liposomal and conjugated delivery, RNA splicing modifiers.
+      trial_query: chemotherapy regimen
+      pubmed_query: '"antineoplastic combined chemotherapy protocols"[MeSH Terms] AND clinical trial, phase iii[Publication
+        Type]'
+proteins_peptides:
+  label: Proteins and peptides
+  summary: Hormones, enzymes, cytokines and engineered peptides that replace or mimic natural molecules.
+  subclasses:
+    peptide_hormone:
+      label: Peptides and hormones
+      how_it_works: Mimic or block natural peptide signals, such as incretins, insulin, somatostatin and natriuretic
+        peptides.
+      watch_for: Gastrointestinal effects with incretins, hypoglycemia with insulin, injection reactions.
+      where_it_is_going: Multi-agonists, amylin combinations, monthly dosing, oral delivery.
+      trial_query: GLP-1 receptor agonist OR peptide hormone
+      pubmed_query: '"glucagon-like peptide-1 receptor agonists"[MeSH Terms]'
+    enzyme_replacement:
+      label: Therapeutic enzymes
+      how_it_works: Supply a missing enzyme or add one that breaks down a harmful substance.
+      watch_for: Infusion reactions and neutralizing antibodies.
+      where_it_is_going: Blood-brain barrier shuttles.
+      trial_query: enzyme replacement therapy
+      pubmed_query: '"enzyme replacement therapy"[MeSH Terms]'
+    fusion_cytokine:
+      label: Cytokines and fusion proteins
+      how_it_works: Deliver immune or growth signals, or carry a toxin to a target cell.
+      watch_for: Capillary leak, flu-like symptoms.
+      where_it_is_going: Tumor-restricted IL-2 and IL-15 designs.
+      trial_query: interleukin-2 OR interleukin-15 agonist
+      pubmed_query: '"interleukin-15"[Title/Abstract] AND therapy[Title]'
+gene_therapy:
+  label: Gene and RNA therapy
+  summary: Treatments that add, silence, edit or correct genetic information, either inside the body or in cells
+    outside it.
+  subclasses:
+    in_vivo_aav:
+      label: In vivo AAV gene therapy
+      how_it_works: An adeno-associated virus carries a working gene into non-dividing cells such as neurons, muscle,
+        liver or retina.
+      watch_for: Liver injury, thrombotic microangiopathy, myocarditis; usually a single opportunity because antibodies
+        form.
+      where_it_is_going: Capsids that cross the blood-brain barrier or avoid the liver; redosing.
+      trial_query: AAV gene therapy
+      pubmed_query: '"dependovirus"[MeSH Terms] AND "genetic therapy"[MeSH Terms]'
+    ex_vivo_lv:
+      label: Ex vivo lentiviral gene therapy
+      how_it_works: Blood stem cells or skin cells are collected, corrected with a lentiviral vector and returned
+        after conditioning.
+      watch_for: Busulfan toxicity, infertility, delayed engraftment and insertional oncogenesis.
+      where_it_is_going: Non-genotoxic conditioning (anti-CD117), safer promoters.
+      trial_query: lentiviral gene therapy hematopoietic stem cell
+      pubmed_query: '"lentivirus"[MeSH Terms] AND "genetic therapy"[MeSH Terms] AND "hematopoietic stem cells"[MeSH
+        Terms]'
+    gene_editing:
+      label: Gene editing
+      how_it_works: CRISPR nucleases, base editors or prime editors change DNA at a chosen site, ex vivo or in vivo
+        through lipid nanoparticles.
+      watch_for: Off-target edits, chromosomal changes, liver enzyme rises with in vivo delivery.
+      where_it_is_going: In vivo editing for transthyretin, hereditary angioedema and PCSK9; personalized base editing.
+      trial_query: CRISPR OR base editing
+      pubmed_query: '"CRISPR-Cas systems"[MeSH Terms] AND clinical trial[Publication Type] OR "base editing"[Title]'
+    oligonucleotides:
+      label: Oligonucleotides
+      how_it_works: siRNA and antisense drugs bind RNA to silence it, change splicing or block a protein (aptamers).
+      watch_for: Injection reactions, thrombocytopenia with some, target-specific effects. Intrathecal route for
+        the brain.
+      where_it_is_going: Delivery beyond the liver (muscle, brain, fat); twice-yearly dosing.
+      trial_query: siRNA OR antisense oligonucleotide
+      pubmed_query: '"RNA, small interfering"[MeSH Terms] AND clinical trial[Publication Type] OR "oligonucleotides,
+        antisense"[MeSH Terms] AND clinical trial[Publication Type]'
+    local_vectors:
+      label: Oncolytic and locally delivered vectors
+      how_it_works: 'Viruses or plasmids injected, instilled or applied where the disease is: tumors, bladder, skin
+        or airway.'
+      watch_for: Fever, local reactions, viral shedding precautions.
+      where_it_is_going: Combination with PD-1 inhibitors; therapeutic vaccines for HPV disease.
+      trial_query: oncolytic virus
+      pubmed_query: '"oncolytic virotherapy"[MeSH Terms]'

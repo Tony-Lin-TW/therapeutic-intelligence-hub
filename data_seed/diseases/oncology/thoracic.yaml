@@ -1,0 +1,713 @@
+area: oncology
+area_label: Oncology
+group: Thoracic oncology
+diseases:
+  - id: nsclc-early
+    name: NSCLC, early and locally advanced
+    also_known_as:
+      - non-small cell lung cancer
+      - lung adenocarcinoma
+      - squamous lung cancer
+    search_terms:
+      - non-small cell lung cancer
+      - NSCLC
+      - lung cancer
+    overview: Stage I–III NSCLC is treated with curative intent. The plan rests on resectability, nodal stage, and
+      whether the tumor carries EGFR or ALK alterations, because driver-positive tumors gain little from checkpoint
+      inhibitors and have their own adjuvant options.
+    workup:
+      - PET-CT and brain MRI
+      - invasive mediastinal staging (EBUS/EUS)
+      - EGFR and ALK testing plus PD-L1 before systemic therapy
+      - lung function
+      - multidisciplinary review of resectability
+    guidelines:
+      - society: ESMO
+        topic: Early and locally advanced NSCLC (living guideline)
+        year: 2026
+      - society: NCCN
+        topic: Non-Small Cell Lung Cancer
+        year: null
+      - society: ASCO
+        topic: Adjuvant, neoadjuvant and stage III NSCLC
+        year: null
+      - society: IASLC
+        topic: Staging and molecular testing
+        year: null
+    where_guidelines_differ: Societies agree on testing EGFR/ALK/PD-L1 before surgery. They differ mainly on neoadjuvant-only
+      versus full perioperative immunotherapy, since no head-to-head trial has settled the value of the adjuvant
+      phase.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: nsclc-early-01
+        stage: Stage I
+        line: Surgery
+        population: Peripheral tumor up to 2 cm or stage IA, fit for surgery
+        first_choice:
+          - Segmentectomy or lobectomy with nodal assessment
+        alternatives:
+          - Stereotactic body radiotherapy if inoperable or surgery declined
+        evidence:
+          - JCOG0802
+          - CALGB 140503
+        fda_dates: []
+        key_point: Sublobar resection is acceptable for small peripheral node-negative tumors, not for all stage
+          I disease.
+      - id: nsclc-early-02
+        stage: Stage II–IIIB resectable
+        line: Perioperative
+        population: No EGFR/ALK alteration
+        first_choice:
+          - Neoadjuvant platinum doublet + PD-1/PD-L1 inhibitor, then surgery, with or without adjuvant continuation
+            (nivolumab, pembrolizumab or durvalumab)
+        alternatives:
+          - Upfront surgery then adjuvant chemotherapy
+          - Adjuvant atezolizumab or pembrolizumab after chemotherapy
+        evidence:
+          - CheckMate 816
+          - KEYNOTE-671
+          - AEGEAN
+          - CheckMate 77T
+          - IMpower010
+          - PEARLS
+        fda_dates: []
+        key_point: Pathological complete response is a strong prognostic marker. Confirm driver status first to
+          avoid giving immunotherapy to EGFR/ALK-positive disease.
+      - id: nsclc-early-03
+        stage: Stage IB–IIIA resected
+        line: Adjuvant
+        population: EGFR exon 19 deletion or L858R
+        first_choice:
+          - Osimertinib, after adjuvant chemotherapy when indicated
+        alternatives:
+          - Observation for stage IA
+        evidence:
+          - ADAURA
+        fda_dates: []
+        key_point: Overall survival benefit shown. Benefit is present with or without prior chemotherapy.
+      - id: nsclc-early-04
+        stage: Stage IB–IIIA resected
+        line: Adjuvant
+        population: ALK-positive
+        first_choice:
+          - Alectinib
+        alternatives:
+          - Platinum-based adjuvant chemotherapy
+        evidence:
+          - ALINA
+        fda_dates: []
+        key_point: Large disease-free survival benefit including fewer brain relapses.
+      - id: nsclc-early-05
+        stage: Stage III unresectable
+        line: Consolidation
+        population: No EGFR/ALK alteration, no progression after chemoradiotherapy
+        first_choice:
+          - Concurrent platinum chemoradiotherapy, then durvalumab
+        alternatives:
+          - Sequential chemoradiotherapy if concurrent is not feasible
+        evidence:
+          - PACIFIC
+        fda_dates: []
+        key_point: Start consolidation promptly after chemoradiotherapy. Distinguish radiation from immune pneumonitis.
+      - id: nsclc-early-06
+        stage: Stage III unresectable
+        line: Consolidation
+        population: EGFR exon 19 deletion or L858R
+        first_choice:
+          - Concurrent chemoradiotherapy, then osimertinib until progression
+        alternatives:
+          - Clinical trial
+        evidence:
+          - LAURA
+        fda_dates: []
+        key_point: Avoid durvalumab followed closely by osimertinib because of pneumonitis risk.
+  - id: nsclc-met
+    name: NSCLC, metastatic
+    also_known_as:
+      - non-small cell lung cancer
+      - stage IV lung cancer
+      - EGFR
+      - ALK
+    search_terms:
+      - non-small cell lung cancer
+      - NSCLC
+      - lung cancer
+    overview: Metastatic NSCLC is a collection of molecular diseases. Broad NGS on tissue and/or plasma comes first;
+      targetable drivers are treated with matched drugs, and immunotherapy-based treatment is used when no driver
+      is found.
+    workup:
+      - Broad NGS panel (EGFR, ALK, ROS1, RET, MET, BRAF, KRAS, HER2, NTRK, NRG1)
+      - PD-L1 TPS
+      - HER2 and c-Met IHC when relevant
+      - brain MRI
+      - repeat biopsy or ctDNA at progression on a targeted drug
+    guidelines:
+      - society: ESMO
+        topic: Oncogene-addicted metastatic NSCLC (living guideline)
+        year: 2026
+      - society: ASCO
+        topic: Stage IV NSCLC without driver alterations (living guideline)
+        year: 2026
+      - society: NCCN
+        topic: Non-Small Cell Lung Cancer
+        year: null
+      - society: IASLC
+        topic: Molecular testing (with CAP/AMP)
+        year: null
+    where_guidelines_differ: Guidelines agree on matched therapy first for drivers. Differences are mostly regional
+      access (for example ivonescimab and sacituzumab tirumotecan are used in China) and whether EGFR-mutated disease
+      should start with a combination or osimertinib alone.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: nsclc-met-01
+        stage: Metastatic
+        line: 1st line
+        population: EGFR exon 19 deletion or L858R
+        first_choice:
+          - Osimertinib + platinum-pemetrexed
+          - Amivantamab + lazertinib
+        alternatives:
+          - Osimertinib alone (older or frail patients, low disease burden, patient preference)
+        evidence:
+          - FLAURA2
+          - MARIPOSA
+          - FLAURA
+        fda_dates: []
+        key_point: Both combinations improve survival over osimertinib alone at the cost of more toxicity. Amivantamab-lazertinib
+          needs VTE prophylaxis and skin prevention.
+      - id: nsclc-met-02
+        stage: Metastatic
+        line: After osimertinib
+        population: EGFR-mutated, resistance profile known
+        first_choice:
+          - Amivantamab + carboplatin-pemetrexed
+        alternatives:
+          - Platinum-pemetrexed
+          - Datopotamab deruxtecan after EGFR therapy and platinum
+          - MET inhibitor + osimertinib for MET amplification where available
+        evidence:
+          - MARIPOSA-2
+          - TROPION-Lung05
+          - TROPION-Lung01
+          - SACHI
+        fda_dates: []
+        key_point: 'Rebiopsy: look for MET amplification, C797S and small-cell transformation, which is treated
+          with platinum-etoposide.'
+      - id: nsclc-met-03
+        stage: Metastatic
+        line: 1st line
+        population: EGFR exon 20 insertion
+        first_choice:
+          - Amivantamab + carboplatin-pemetrexed
+        alternatives:
+          - Platinum-pemetrexed
+        evidence:
+          - PAPILLON
+        fda_dates: []
+        key_point: Classical EGFR inhibitors are not effective for most exon 20 insertions.
+      - id: nsclc-met-04
+        stage: Metastatic
+        line: Later line
+        population: EGFR exon 20 insertion after platinum
+        first_choice:
+          - Sunvozertinib
+        alternatives:
+          - Amivantamab if not used before
+        evidence:
+          - WU-KONG1
+        fda_dates:
+          - '2025-07-02'
+        key_point: Accelerated approval. Watch for diarrhea, rash and ILD.
+      - id: nsclc-met-05
+        stage: Metastatic
+        line: 1st line
+        population: ALK-positive
+        first_choice:
+          - Lorlatinib
+          - Alectinib
+        alternatives:
+          - Brigatinib
+          - Ensartinib
+        evidence:
+          - CROWN
+          - ALEX
+          - ALTA-1L
+        fda_dates: []
+        key_point: Lorlatinib has the longest PFS and strong CNS control but causes lipid and neurocognitive effects.
+      - id: nsclc-met-06
+        stage: Metastatic
+        line: After ALK inhibitor
+        population: ALK-positive
+        first_choice:
+          - Lorlatinib after a second-generation inhibitor
+          - Neladalkib after alectinib, or after two or more ALK inhibitors plus platinum
+        alternatives:
+          - Platinum-pemetrexed
+        evidence:
+          - ALKOVE-1
+        fda_dates:
+          - '2026-11-17'
+        key_point: Compound mutations are common after lorlatinib. Rebiopsy where feasible.
+      - id: nsclc-met-07
+        stage: Metastatic
+        line: 1st line
+        population: ROS1-positive
+        first_choice:
+          - Repotrectinib
+          - Taletrectinib
+          - Entrectinib
+        alternatives:
+          - Crizotinib if no CNS disease
+        evidence:
+          - TRIDENT-1
+          - TRUST-I
+          - TRUST-II
+        fda_dates:
+          - '2025-06-11'
+        key_point: Prefer a CNS-active agent. Repotrectinib and entrectinib cause dizziness and other TRK-related
+          effects.
+      - id: nsclc-met-08
+        stage: Metastatic
+        line: After ROS1 inhibitor
+        population: ROS1-positive, including G2032R
+        first_choice:
+          - Zidesamtinib
+          - Repotrectinib
+          - Taletrectinib
+        alternatives:
+          - Platinum-pemetrexed
+        evidence:
+          - ARROS-1
+        fda_dates:
+          - '2026-07-22'
+        key_point: Zidesamtinib was designed to spare TRK and cover G2032R.
+      - id: nsclc-met-09
+        stage: Metastatic
+        line: 1st line
+        population: RET fusion
+        first_choice:
+          - Selpercatinib
+        alternatives:
+          - Pralsetinib
+        evidence:
+          - LIBRETTO-431
+          - ARROW
+        fda_dates: []
+        key_point: Superior to chemo-immunotherapy in a phase 3 trial. Monitor blood pressure, liver tests and QTc.
+      - id: nsclc-met-10
+        stage: Metastatic
+        line: 1st line
+        population: BRAF V600E
+        first_choice:
+          - Dabrafenib + trametinib
+          - Encorafenib + binimetinib
+        alternatives:
+          - Immunotherapy-based treatment
+        evidence:
+          - BRF113928
+          - PHAROS
+        fda_dates: []
+        key_point: Fever is the typical dabrafenib-trametinib toxicity. Immunotherapy also has activity here.
+      - id: nsclc-met-11
+        stage: Metastatic
+        line: 1st line
+        population: MET exon 14 skipping
+        first_choice:
+          - Capmatinib
+          - Tepotinib
+        alternatives:
+          - Crizotinib
+          - Chemo-immunotherapy
+        evidence:
+          - GEOMETRY mono-1
+          - VISION tepotinib
+        fda_dates: []
+        key_point: Peripheral edema is the class effect.
+      - id: nsclc-met-12
+        stage: Metastatic
+        line: Previously treated
+        population: High c-Met protein overexpression, non-squamous, EGFR wild-type
+        first_choice:
+          - Telisotuzumab vedotin
+        alternatives:
+          - Docetaxel-based therapy
+        evidence:
+          - LUMINOSITY
+        fda_dates:
+          - '2025-05-14'
+        key_point: Biomarker is protein IHC, not MET gene alteration. Neuropathy and ILD need monitoring.
+      - id: nsclc-met-13
+        stage: Metastatic
+        line: 1st line or later
+        population: HER2 (ERBB2) kinase-domain mutation, non-squamous
+        first_choice:
+          - Zongertinib
+          - Sevabertinib
+        alternatives:
+          - Trastuzumab deruxtecan after prior therapy
+        evidence:
+          - Beamion LUNG-1
+          - SOHO-01
+          - DESTINY-Lung02
+        fda_dates:
+          - '2026-02-26'
+          - '2026-09-09'
+        key_point: Oral HER2 inhibitors now cover untreated disease in the US under accelerated approval. This is
+          a mutation, distinct from HER2 IHC overexpression.
+      - id: nsclc-met-14
+        stage: Metastatic
+        line: Previously treated
+        population: KRAS G12C
+        first_choice:
+          - Sotorasib
+          - Adagrasib
+        alternatives:
+          - Docetaxel-based therapy
+        evidence:
+          - CodeBreaK 200
+          - KRYSTAL-12
+        fda_dates: []
+        key_point: Hepatotoxicity is more frequent soon after immunotherapy. First-line combinations are under study.
+      - id: nsclc-met-15
+        stage: Metastatic
+        line: Any line
+        population: NTRK fusion or NRG1 fusion
+        first_choice:
+          - 'NTRK: larotrectinib, entrectinib or repotrectinib'
+          - 'NRG1: zenocutuzumab after prior therapy'
+        alternatives:
+          - Standard therapy for the histology
+        evidence:
+          - eNRGy
+          - NAVIGATE
+        fda_dates: []
+        key_point: RNA-based sequencing improves fusion detection.
+      - id: nsclc-met-16
+        stage: Metastatic
+        line: 1st line
+        population: No driver, PD-L1 at least 50%
+        first_choice:
+          - Pembrolizumab, cemiplimab or atezolizumab alone
+        alternatives:
+          - Add platinum doublet for high tumor burden, rapid symptoms or never-smokers
+        evidence:
+          - KEYNOTE-024
+          - EMPOWER-Lung 1
+          - IMpower110
+        fda_dates: []
+        key_point: Chemotherapy addition raises early response but has no proven survival advantage over monotherapy
+          in this group.
+      - id: nsclc-met-17
+        stage: Metastatic
+        line: 1st line
+        population: No driver, non-squamous, PD-L1 below 50%
+        first_choice:
+          - Pembrolizumab + platinum-pemetrexed, then pemetrexed-pembrolizumab maintenance
+        alternatives:
+          - Nivolumab + ipilimumab with or without 2 cycles of chemotherapy
+          - Durvalumab + tremelimumab + chemotherapy
+          - Cemiplimab + chemotherapy
+        evidence:
+          - KEYNOTE-189
+          - CheckMate 9LA
+          - POSEIDON
+          - EMPOWER-Lung 3
+        fda_dates: []
+        key_point: CTLA-4 combinations are often considered with PD-L1 below 1% or STK11/KEAP1 mutation.
+      - id: nsclc-met-18
+        stage: Metastatic
+        line: 1st line
+        population: No driver, squamous
+        first_choice:
+          - Pembrolizumab + carboplatin + paclitaxel or nab-paclitaxel
+        alternatives:
+          - Nivolumab + ipilimumab with or without chemotherapy
+          - Cemiplimab + chemotherapy
+        evidence:
+          - KEYNOTE-407
+        fda_dates: []
+        key_point: Avoid pemetrexed and bevacizumab in squamous histology.
+      - id: nsclc-met-19
+        stage: Metastatic
+        line: 2nd line
+        population: No driver, after platinum and PD-(L)1 therapy
+        first_choice:
+          - Docetaxel with or without ramucirumab
+        alternatives:
+          - Gemcitabine
+          - Pemetrexed (non-squamous)
+          - Trastuzumab deruxtecan for HER2 IHC 3+
+          - Clinical trial
+        evidence:
+          - REVEL
+        fda_dates: []
+        key_point: An area of high unmet need. Re-check that NGS was complete.
+  - id: sclc
+    name: Small cell lung cancer
+    also_known_as:
+      - SCLC
+      - extensive-stage
+      - limited-stage
+    search_terms:
+      - small cell lung cancer
+      - SCLC
+    overview: SCLC is a fast-growing neuroendocrine cancer that responds quickly to chemotherapy but usually relapses.
+      Limited-stage disease fits one radiotherapy field and is treated for cure; extensive-stage disease is treated
+      with chemo-immunotherapy.
+    workup:
+      - Contrast CT, brain MRI and PET-CT
+      - sodium and LDH
+      - look for paraneoplastic syndromes (SIADH, Lambert-Eaton, Cushing)
+      - start treatment quickly
+    guidelines:
+      - society: ESMO
+        topic: Small cell lung cancer
+        year: null
+      - society: NCCN
+        topic: Small Cell Lung Cancer
+        year: null
+      - society: ASCO
+        topic: Systemic therapy for SCLC
+        year: null
+    where_guidelines_differ: 'Prophylactic cranial irradiation is the main point of variation: many centers now
+      accept MRI surveillance, especially in extensive-stage disease.'
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: sclc-01
+        stage: Limited stage
+        line: Curative
+        population: Fit for concurrent treatment
+        first_choice:
+          - Cisplatin-etoposide with early thoracic radiotherapy, then durvalumab consolidation
+        alternatives:
+          - Carboplatin if cisplatin is unsuitable
+          - Sequential chemoradiotherapy if frail
+        evidence:
+          - ADRIATIC
+          - CONVERT
+        fda_dates: []
+        key_point: Durvalumab after chemoradiotherapy improves overall survival. Offer PCI or MRI surveillance to
+          responders.
+      - id: sclc-02
+        stage: Limited stage
+        line: Very early
+        population: T1–2 N0 after mediastinal staging
+        first_choice:
+          - Lobectomy with nodal dissection, then platinum-etoposide
+        alternatives:
+          - SBRT then chemotherapy if inoperable
+        evidence:
+          - Retrospective series
+        fda_dates: []
+        key_point: Applies to a small minority of patients.
+      - id: sclc-03
+        stage: Extensive stage
+        line: 1st line
+        population: Untreated
+        first_choice:
+          - Carboplatin-etoposide + atezolizumab or durvalumab
+        alternatives:
+          - Other PD-(L)1 inhibitors in some regions (serplulimab, tislelizumab, toripalimab)
+          - Platinum-etoposide alone if immunotherapy is contraindicated
+        evidence:
+          - IMpower133
+          - CASPIAN
+          - ASTRUM-005
+        fda_dates: []
+        key_point: Immunotherapy adds a modest median gain with a long-term survivor tail.
+      - id: sclc-04
+        stage: Extensive stage
+        line: Maintenance
+        population: No progression after induction
+        first_choice:
+          - Lurbinectedin + atezolizumab
+        alternatives:
+          - Atezolizumab or durvalumab alone
+        evidence:
+          - IMforte
+        fda_dates:
+          - '2025-10-02'
+        key_point: Improves PFS and OS but adds myelosuppression, so select fit patients.
+      - id: sclc-05
+        stage: Extensive stage
+        line: Relapse
+        population: Progression on or after platinum
+        first_choice:
+          - Tarlatamab
+        alternatives:
+          - Lurbinectedin
+          - Topotecan
+          - Platinum rechallenge if the platinum-free interval is long
+        evidence:
+          - DeLLphi-304
+        fda_dates:
+          - '2025-11-19'
+        key_point: DLL3 x CD3 T-cell engager with a survival advantage over chemotherapy. Needs step-up dosing with
+          CRS and ICANS monitoring.
+  - id: mesothelioma
+    name: Pleural mesothelioma
+    also_known_as:
+      - malignant pleural mesothelioma
+      - asbestos
+    search_terms:
+      - mesothelioma
+    overview: An asbestos-related cancer of the pleura. Histology (epithelioid versus non-epithelioid) drives prognosis
+      and the relative benefit of immunotherapy.
+    workup:
+      - Pleural biopsy with histologic subtype
+      - BAP1 and MTAP loss (IHC)
+      - PET-CT
+      - occupational exposure history
+      - germline BAP1 testing if family history
+    guidelines:
+      - society: ESMO
+        topic: Malignant pleural mesothelioma
+        year: null
+      - society: NCCN
+        topic: 'Mesothelioma: Pleural'
+        year: null
+      - society: ASCO
+        topic: Pleural mesothelioma
+        year: 2025
+    where_guidelines_differ: The role of radical surgery has narrowed since MARS 2 showed worse outcomes with extended
+      pleurectomy; centers differ on who should still be offered it.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: mesothelioma-01
+        stage: Unresectable
+        line: 1st line
+        population: Non-epithelioid
+        first_choice:
+          - Nivolumab + ipilimumab
+        alternatives:
+          - Pembrolizumab + platinum-pemetrexed
+        evidence:
+          - CheckMate 743
+          - IND.227
+        fda_dates: []
+        key_point: Largest relative benefit of dual immunotherapy is in non-epithelioid histology.
+      - id: mesothelioma-02
+        stage: Unresectable
+        line: 1st line
+        population: Epithelioid
+        first_choice:
+          - Nivolumab + ipilimumab
+          - Pembrolizumab + platinum-pemetrexed
+          - Platinum-pemetrexed with or without bevacizumab
+        alternatives:
+          - Clinical trial
+        evidence:
+          - CheckMate 743
+          - IND.227
+          - MAPS
+        fda_dates: []
+        key_point: Choice depends on symptoms, comorbidity and need for fast response.
+      - id: mesothelioma-03
+        stage: Relapsed
+        line: Later line
+        population: After first-line therapy
+        first_choice:
+          - Immunotherapy if not used
+          - Platinum-pemetrexed if not used
+        alternatives:
+          - Gemcitabine with or without ramucirumab
+          - Vinorelbine
+        evidence:
+          - RAMES
+          - CONFIRM
+        fda_dates: []
+        key_point: Pleural drainage or pleurodesis and early palliative care matter at every stage.
+  - id: thymic
+    name: Thymoma and thymic carcinoma
+    also_known_as:
+      - thymic epithelial tumor
+    search_terms:
+      - thymoma
+      - thymic carcinoma
+      - thymic epithelial
+    overview: Rare anterior mediastinal tumors. Thymomas often come with autoimmune disease, especially myasthenia
+      gravis; thymic carcinomas are more aggressive.
+    workup:
+      - Contrast chest CT
+      - AChR antibodies before any surgery
+      - blood count for red-cell aplasia
+      - WHO type and Masaoka-Koga/TNM stage
+    guidelines:
+      - society: ESMO
+        topic: Thymic epithelial tumours
+        year: null
+      - society: NCCN
+        topic: Thymomas and Thymic Carcinomas
+        year: null
+      - society: ITMIG
+        topic: Standards and definitions
+        year: null
+    where_guidelines_differ: Practice is based on small studies, so recommendations largely converge on surgery
+      first. Postoperative radiotherapy thresholds vary.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: thymic-01
+        stage: Localized
+        line: Surgery
+        population: Resectable
+        first_choice:
+          - Complete thymectomy, with radiotherapy for incomplete resection or higher stage
+        alternatives:
+          - Neoadjuvant chemotherapy if borderline resectable
+        evidence:
+          - ITMIG database
+        fda_dates: []
+        key_point: Completeness of resection is the strongest prognostic factor.
+      - id: thymic-02
+        stage: Advanced
+        line: 1st line
+        population: Thymoma
+        first_choice:
+          - Cisplatin, doxorubicin, cyclophosphamide (CAP)
+        alternatives:
+          - Platinum-etoposide
+        evidence:
+          - Phase 2 data
+        fda_dates: []
+        key_point: Aim for downstaging and surgery where possible.
+      - id: thymic-03
+        stage: Advanced
+        line: 1st line
+        population: Thymic carcinoma
+        first_choice:
+          - Carboplatin-paclitaxel, with or without ramucirumab
+        alternatives:
+          - CAP
+        evidence:
+          - RELEVENT
+        fda_dates: []
+        key_point: Lower response rates than in thymoma.
+      - id: thymic-04
+        stage: Advanced
+        line: Later line
+        population: Pretreated
+        first_choice:
+          - Lenvatinib or sunitinib (carcinoma)
+          - Everolimus
+          - Somatostatin analog if octreotide-avid
+        alternatives:
+          - Pembrolizumab in thymic carcinoma with close monitoring
+        evidence:
+          - REMORA
+        fda_dates: []
+        key_point: Checkpoint inhibitors can cause severe myocarditis and myasthenia; generally avoid in thymoma.

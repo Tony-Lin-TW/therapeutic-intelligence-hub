@@ -1,0 +1,521 @@
+area: dermatology
+area_label: Dermatology
+group: Dermatology
+diseases:
+  - id: psoriasis
+    name: Psoriasis
+    also_known_as:
+      - IL-23
+      - IL-17
+      - TYK2
+      - icotrokinra
+    search_terms:
+      - psoriasis
+    overview: Clear or almost clear skin is now a realistic goal. In 2026 the first oral peptide blocking the IL-23
+      receptor became available.
+    workup:
+      - PASI/BSA, special sites, joint symptoms
+      - TB and hepatitis screen
+      - cardiovascular and metabolic risk
+    guidelines:
+      - society: AAD/NPF
+        topic: Psoriasis guidelines (topicals, biologics, systemic, phototherapy)
+        year: 2020
+      - society: EuroGuiDerm
+        topic: Systemic treatment of psoriasis vulgaris
+        year: 2025
+      - society: NICE
+        topic: Psoriasis (CG153)
+        year: null
+    where_guidelines_differ: Europe names first-line biologics more clearly; US guidance treats classes as comparable.
+      All predate icotrokinra.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: psoriasis-01
+        stage: Mild
+        line: 1st line
+        population: Limited area
+        first_choice:
+          - Topical corticosteroid + vitamin D analog
+        alternatives:
+          - Tapinarof
+          - Roflumilast cream
+          - Calcineurin inhibitor for face and folds
+        evidence:
+          - PSOARING
+          - DERMIS
+        fda_dates: []
+        key_point: Avoid long-term potent steroids.
+      - id: psoriasis-02
+        stage: Moderate to severe
+        line: 1st line systemic
+        population: Any
+        first_choice:
+          - IL-23 inhibitor
+          - IL-17 inhibitor
+          - Icotrokinra (oral)
+        alternatives:
+          - Methotrexate
+          - Phototherapy
+          - Deucravacitinib
+          - Apremilast
+        evidence:
+          - ICONIC-LEAD
+          - ICONIC-ADVANCE
+          - VOYAGE
+          - BE READY
+        fda_dates:
+          - '2026-03-17'
+        key_point: 'IL-17 inhibitors: candida, avoid in IBD.'
+      - id: psoriasis-03
+        stage: With psoriatic arthritis
+        line: Systemic
+        population: Joint disease
+        first_choice:
+          - IL-17 or TNF inhibitor
+          - IL-23 inhibitor
+        alternatives:
+          - JAK inhibitor
+        evidence:
+          - SPIRIT-H2H
+        fda_dates: []
+        key_point: Manage with rheumatology.
+      - id: psoriasis-04
+        stage: Generalized pustular
+        line: Acute flare
+        population: Widespread pustules
+        first_choice:
+          - Spesolimab
+        alternatives:
+          - Cyclosporine
+          - Infliximab
+        evidence:
+          - EFFISAYIL 1
+        fda_dates: []
+        key_point: Potentially life-threatening.
+  - id: atopic-derm
+    name: Atopic dermatitis and hand eczema
+    also_known_as:
+      - IL-4/13
+      - OX40
+      - JAK
+      - dupilumab
+    search_terms:
+      - atopic dermatitis
+      - atopic eczema
+      - hand eczema
+    overview: A barrier and type 2 immune disease that affects children most. Choice in moderate-severe disease
+      is between biologics and JAK inhibitors.
+    workup:
+      - EASI, itch score
+      - triggers and infection
+      - eye symptoms
+      - patch testing if atypical
+    guidelines:
+      - society: AAD
+        topic: 'Atopic dermatitis: topical; phototherapy and systemic (focused update)'
+        year: 2025
+      - society: EuroGuiDerm
+        topic: Atopic eczema
+        year: null
+      - society: AAAAI/ACAAI
+        topic: Atopic dermatitis
+        year: 2023
+    where_guidelines_differ: Agreement on biologics first for most; European regulators advise more caution with
+      JAK inhibitors.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: atopic-derm-01
+        stage: Mild to moderate
+        line: Topical
+        population: Any age
+        first_choice:
+          - Emollients + topical corticosteroid
+          - Calcineurin inhibitor for sensitive sites
+        alternatives:
+          - Tapinarof
+          - Roflumilast
+          - Ruxolitinib cream
+          - Difamilast
+        evidence:
+          - ADORING
+          - TRuE-AD
+        fda_dates:
+          - '2026-02-12'
+        key_point: Proactive twice-weekly maintenance.
+      - id: atopic-derm-02
+        stage: Moderate to severe
+        line: Systemic
+        population: Inadequate topical control
+        first_choice:
+          - Dupilumab
+          - Tralokinumab
+          - Lebrikizumab
+          - Nemolizumab
+        alternatives:
+          - Upadacitinib or abrocitinib
+          - Cyclosporine short term
+        evidence:
+          - SOLO
+          - ADvocate
+          - ARCADIA
+          - LEVEL UP
+        fda_dates: []
+        key_point: Conjunctivitis with IL-13 blockade. Risk review before JAK inhibitors.
+      - id: atopic-derm-03
+        stage: Chronic hand eczema
+        line: Treatment
+        population: Moderate to severe
+        first_choice:
+          - Potent topical steroid
+          - Delgocitinib cream
+        alternatives:
+          - Alitretinoin
+          - Phototherapy
+        evidence:
+          - DELTA 1
+          - DELTA 2
+        fda_dates:
+          - '2025-07-23'
+        key_point: Address occupational exposure.
+  - id: hs
+    name: Hidradenitis suppurativa
+    also_known_as:
+      - IL-17
+      - bimekizumab
+    search_terms:
+      - hidradenitis suppurativa
+    overview: Painful recurrent nodules and tunnels in skin folds. Diagnosis is often delayed by years.
+    workup:
+      - Hurley stage, IHS4
+      - smoking and weight
+      - depression
+      - IBD and spondyloarthritis
+    guidelines:
+      - society: European (EADV)
+        topic: Hidradenitis suppurativa S2k
+        year: 2025
+      - society: HS Foundations US/Canada
+        topic: Clinical management
+        year: null
+    where_guidelines_differ: Newer European guidance uses biologics earlier to prevent tunnels.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: hs-01
+        stage: Mild
+        line: 1st line
+        population: Hurley I
+        first_choice:
+          - Topical clindamycin
+          - Resorcinol
+          - Lifestyle support
+        alternatives:
+          - Oral tetracycline
+        evidence:
+          - Phase 2 data
+        fda_dates: []
+        key_point: Weight loss and smoking cessation help.
+      - id: hs-02
+        stage: Moderate to severe
+        line: Systemic
+        population: Hurley II–III
+        first_choice:
+          - Bimekizumab
+          - Secukinumab
+          - Adalimumab
+        alternatives:
+          - Clindamycin + rifampicin short term
+          - Infliximab
+          - JAK inhibitors in trials
+        evidence:
+          - BE HEARD
+          - SUNSHINE
+          - PIONEER
+        fda_dates: []
+        key_point: Combine with surgery for tunnels.
+      - id: hs-03
+        stage: Localized tunnels
+        line: Surgical
+        population: Chronic
+        first_choice:
+          - Deroofing or wide excision
+        alternatives:
+          - Laser
+        evidence:
+          - Cohort data
+        fda_dates: []
+        key_point: Time with medical control.
+  - id: csu
+    name: Chronic spontaneous urticaria
+    also_known_as:
+      - BTK
+      - omalizumab
+      - remibrutinib
+    search_terms:
+      - urticaria
+    overview: Recurrent hives without trigger for more than 6 weeks, driven by mast cells and autoantibodies.
+    workup:
+      - UAS7
+      - CRP, blood count, total IgE and anti-TPO
+      - exclude vasculitis and hereditary angioedema
+    guidelines:
+      - society: EAACI/GA2LEN/EuroGuiDerm/APAAACI
+        topic: Urticaria
+        year: 2022
+    where_guidelines_differ: The international guideline is due for update to include dupilumab and remibrutinib.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: csu-01
+        stage: Any
+        line: 1st line
+        population: All
+        first_choice:
+          - Second-generation antihistamine
+        alternatives:
+          - Up to four-fold dose
+        evidence:
+          - Guideline consensus
+        fda_dates: []
+        key_point: Avoid sedating antihistamines.
+      - id: csu-02
+        stage: Uncontrolled
+        line: 2nd line
+        population: On antihistamine
+        first_choice:
+          - Omalizumab
+          - Remibrutinib (oral)
+          - Dupilumab
+        alternatives:
+          - Cyclosporine
+        evidence:
+          - ASTERIA
+          - REMIX-1
+          - REMIX-2
+          - CUPID
+        fda_dates:
+          - '2025-09-30'
+        key_point: BTK inhibitor works quickly; watch for bleeding.
+  - id: alopecia-vitiligo
+    name: Alopecia areata and vitiligo
+    also_known_as:
+      - JAK inhibitors
+    search_terms:
+      - alopecia areata
+      - vitiligo
+    overview: Two T-cell driven diseases with high psychological burden. JAK inhibitors are the first approved targeted
+      treatments.
+    workup:
+      - SALT score
+      - VASI
+      - thyroid screening
+      - mental health screen
+    guidelines:
+      - society: EADV
+        topic: Alopecia areata
+        year: null
+      - society: International Vitiligo Task Force
+        topic: Management recommendations
+        year: 2023
+    where_guidelines_differ: Coverage policies vary because some payers see these as cosmetic, a view guidelines
+      reject.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: alopecia-vitiligo-01
+        stage: Alopecia areata
+        line: Severe
+        population: 50% or more scalp loss
+        first_choice:
+          - Baricitinib
+          - Ritlecitinib (age 12 and over)
+          - Deuruxolitinib
+        alternatives:
+          - Intralesional or systemic steroid
+        evidence:
+          - BRAVE-AA
+          - ALLEGRO
+          - THRIVE-AA
+        fda_dates: []
+        key_point: Relapse after stopping is common.
+      - id: alopecia-vitiligo-02
+        stage: Alopecia areata
+        line: Limited
+        population: Patchy
+        first_choice:
+          - Intralesional triamcinolone
+        alternatives:
+          - Topical steroid
+          - Contact immunotherapy
+        evidence:
+          - Standard practice
+        fda_dates: []
+        key_point: May resolve spontaneously.
+      - id: alopecia-vitiligo-03
+        stage: Vitiligo
+        line: Repigmentation
+        population: Non-segmental
+        first_choice:
+          - Ruxolitinib cream
+          - Narrowband UVB
+        alternatives:
+          - Topical calcineurin inhibitor
+          - Oral JAK inhibitor in trials
+        evidence:
+          - TRuE-V
+        fda_dates: []
+        key_point: Response takes 6–12 months.
+  - id: blistering-eb
+    name: Bullous pemphigoid, pemphigus and epidermolysis bullosa
+    also_known_as:
+      - gene therapy
+      - B-VEC
+      - dupilumab
+    search_terms:
+      - bullous pemphigoid
+      - pemphigus
+      - epidermolysis bullosa
+    overview: Fragile or autoimmune blistering skin. Dystrophic epidermolysis bullosa now has two gene-based products.
+    workup:
+      - Skin biopsy with direct immunofluorescence
+      - BP180/230 and desmoglein antibodies
+      - COL7A1 genotype
+    guidelines:
+      - society: EADV
+        topic: Bullous pemphigoid; pemphigus
+        year: null
+      - society: DEBRA International
+        topic: Epidermolysis bullosa guidelines
+        year: null
+    where_guidelines_differ: Rituximab is accepted first line for pemphigus in all major guidelines.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: blistering-eb-01
+        stage: Bullous pemphigoid
+        line: 1st line
+        population: Any
+        first_choice:
+          - Potent whole-body topical steroid
+          - Dupilumab
+        alternatives:
+          - Doxycycline
+          - Oral prednisolone
+        evidence:
+          - ADEPT
+          - BLISTER
+        fda_dates: []
+        key_point: Lower mortality with topical than with high-dose oral steroid.
+      - id: blistering-eb-02
+        stage: Pemphigus
+        line: 1st line
+        population: Moderate to severe
+        first_choice:
+          - Rituximab + tapering prednisolone
+        alternatives:
+          - Mycophenolate
+          - IVIG
+        evidence:
+          - RITUX 3
+        fda_dates: []
+        key_point: Pneumocystis prophylaxis as indicated.
+      - id: blistering-eb-03
+        stage: Dystrophic EB
+        line: Gene therapy
+        population: COL7A1 mutation
+        first_choice:
+          - Beremagene geperpavec (topical HSV-1 vector)
+          - Prademagene zamikeracel (gene-corrected skin sheets)
+        alternatives:
+          - Birch triterpenes gel
+          - Wound care
+        evidence:
+          - GEM-3
+          - VIITAL
+        fda_dates: []
+        key_point: Monitor for squamous cell carcinoma.
+  - id: acne-rosacea
+    name: Acne and rosacea
+    also_known_as:
+      - isotretinoin
+      - clascoterone
+    search_terms:
+      - acne
+      - rosacea
+    overview: Very common conditions where antibiotic stewardship matters.
+    workup:
+      - Severity and scarring
+      - hormonal features
+      - pregnancy status before isotretinoin
+      - mental health
+    guidelines:
+      - society: AAD
+        topic: Acne vulgaris
+        year: 2024
+      - society: NICE
+        topic: Acne vulgaris (NG198)
+        year: null
+      - society: ROSCO
+        topic: Rosacea consensus
+        year: null
+    where_guidelines_differ: Agreement on avoiding antibiotic monotherapy and limiting courses to about 12 weeks.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: acne-rosacea-01
+        stage: Acne, mild to moderate
+        line: Topical
+        population: Any
+        first_choice:
+          - Benzoyl peroxide + topical retinoid
+        alternatives:
+          - Add topical antibiotic
+          - Clascoterone
+          - Azelaic acid
+        evidence:
+          - AAD 2024
+        fda_dates: []
+        key_point: Fixed combinations aid adherence.
+      - id: acne-rosacea-02
+        stage: Acne, moderate to severe
+        line: Systemic
+        population: Scarring or widespread
+        first_choice:
+          - Oral isotretinoin
+        alternatives:
+          - Doxycycline or sarecycline with topical
+          - Spironolactone or combined pill in women
+        evidence:
+          - FASCE
+        fda_dates: []
+        key_point: Isotretinoin is strictly teratogenic.
+      - id: acne-rosacea-03
+        stage: Rosacea
+        line: Treatment
+        population: Papules, redness
+        first_choice:
+          - Ivermectin, metronidazole or azelaic acid
+        alternatives:
+          - Low-dose modified-release doxycycline
+          - Brimonidine
+        evidence:
+          - ATTRACT
+        fda_dates: []
+        key_point: Sun protection.

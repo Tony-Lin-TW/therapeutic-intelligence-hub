@@ -1,0 +1,740 @@
+area: infectious_disease
+area_label: Infectious disease
+group: Infectious disease
+diseases:
+  - id: hiv
+    name: HIV infection
+    also_known_as:
+      - integrase inhibitor
+      - lenacapavir
+      - PrEP
+    search_terms:
+      - HIV
+      - antiretroviral
+    overview: Treatment gives near-normal life expectancy and stops transmission. Twice-yearly injections have changed
+      prevention.
+    workup:
+      - Viral load, CD4, genotype resistance
+      - HLA-B*57:01 before abacavir
+      - hepatitis B and C
+      - renal function
+      - STI screen
+    guidelines:
+      - society: DHHS
+        topic: Adult and adolescent antiretroviral guidelines
+        year: null
+      - society: EACS
+        topic: HIV treatment guidelines
+        year: null
+      - society: WHO
+        topic: Consolidated HIV guidelines; lenacapavir for PrEP
+        year: 2025
+      - society: IAS-USA
+        topic: Antiretroviral recommendations
+        year: null
+    where_guidelines_differ: All recommend second-generation integrase inhibitors. Long-acting regimens are used
+      more in high-income countries.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: hiv-01
+        stage: Treatment-naive
+        line: 1st line
+        population: All, start same day if possible
+        first_choice:
+          - Bictegravir-TAF-emtricitabine
+          - Dolutegravir + tenofovir/emtricitabine or lamivudine
+        alternatives:
+          - Dolutegravir-lamivudine (no hepatitis B, viral load under 500,000)
+        evidence:
+          - GEMINI
+        fda_dates: []
+        key_point: Weight gain and rare hyperglycemia.
+      - id: hiv-02
+        stage: Suppressed
+        line: Switch
+        population: Preference or toxicity
+        first_choice:
+          - Cabotegravir + rilpivirine injections
+          - Doravirine-islatravir
+        alternatives:
+          - Two-drug oral regimen
+        evidence:
+          - ATLAS-2M
+        fda_dates:
+          - '2026-04-20'
+        key_point: Check archived resistance and hepatitis B status first.
+      - id: hiv-03
+        stage: Multidrug resistance
+        line: Salvage
+        population: Limited options
+        first_choice:
+          - Lenacapavir + optimized background
+        alternatives:
+          - Fostemsavir
+          - Ibalizumab
+        evidence:
+          - CAPELLA
+        fda_dates: []
+        key_point: Expert consultation.
+      - id: hiv-04
+        stage: Prevention
+        line: PrEP
+        population: Substantial risk
+        first_choice:
+          - Lenacapavir every 6 months
+          - Cabotegravir every 2 months
+          - Oral tenofovir-emtricitabine
+        alternatives:
+          - Event-driven oral PrEP in men
+        evidence:
+          - PURPOSE 1
+          - PURPOSE 2
+          - HPTN 083
+        fda_dates: []
+        key_point: Confirm HIV-negative with antigen/antibody and RNA test.
+  - id: viral-hepatitis
+    name: Hepatitis B, C and D
+    also_known_as:
+      - bepirovirsen
+      - bulevirtide
+      - DAA
+    search_terms:
+      - hepatitis B
+      - hepatitis C
+      - hepatitis D
+      - hepatitis delta
+    overview: Hepatitis C is curable in 8–12 weeks. In 2026 hepatitis B gained its first drug aimed at functional
+      cure, and hepatitis D its first US-approved therapy.
+    workup:
+      - HBsAg, HBeAg, HBV DNA, quantitative HBsAg
+      - HDV antibody in every HBsAg-positive person
+      - HCV RNA
+      - fibrosis stage
+      - HCC surveillance
+    guidelines:
+      - society: EASL
+        topic: Hepatitis B
+        year: 2025
+      - society: AASLD/IDSA
+        topic: Hepatitis B treatment focused update
+        year: 2025
+      - society: WHO
+        topic: Hepatitis B
+        year: 2024
+      - society: AASLD/IDSA
+        topic: HCV guidance
+        year: null
+      - society: EASL
+        topic: Hepatitis delta
+        year: 2023
+    where_guidelines_differ: EASL 2025, WHO and AASLD/IDSA all broadened hepatitis B treatment criteria. Bepirovirsen
+      is too new for current guidelines.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: viral-hepatitis-01
+        stage: Hepatitis B
+        line: 1st line
+        population: Viremia with fibrosis, raised ALT, or expanded criteria
+        first_choice:
+          - Tenofovir alafenamide, tenofovir disoproxil or entecavir
+        alternatives:
+          - Peginterferon for finite therapy
+        evidence:
+          - REVEAL-HBV
+        fda_dates: []
+        key_point: Prophylaxis before anti-CD20 or chemotherapy.
+      - id: viral-hepatitis-02
+        stage: Hepatitis B
+        line: Functional cure
+        population: No cirrhosis, on nucleos(t)ide therapy
+        first_choice:
+          - Bepirovirsen (finite course)
+        alternatives:
+          - Continue nucleos(t)ide analog
+        evidence:
+          - B-Well 1
+          - B-Well 2
+        fda_dates:
+          - '2026-10-20'
+        key_point: Best with low baseline HBsAg. ALT flares and injection reactions.
+      - id: viral-hepatitis-03
+        stage: Hepatitis D
+        line: Treatment
+        population: Viremic, compensated
+        first_choice:
+          - Bulevirtide
+        alternatives:
+          - Peginterferon alfa
+        evidence:
+          - MYR301
+        fda_dates:
+          - '2026-05-22'
+        key_point: Must also treat hepatitis B when indicated.
+      - id: viral-hepatitis-04
+        stage: Hepatitis C
+        line: 1st line
+        population: Any genotype
+        first_choice:
+          - Sofosbuvir-velpatasvir 12 weeks
+          - Glecaprevir-pibrentasvir 8 weeks
+        alternatives:
+          - Sofosbuvir-velpatasvir-voxilaprevir for failure
+        evidence:
+          - ASTRAL
+          - EXPEDITION
+        fda_dates: []
+        key_point: Test hepatitis B first (reactivation risk). Avoid protease inhibitors in decompensated cirrhosis.
+  - id: cap-respiratory
+    name: Pneumonia, influenza, COVID-19 and RSV
+    also_known_as:
+      - CAP
+      - antivirals
+      - vaccines
+    search_terms:
+      - community-acquired pneumonia
+      - influenza
+      - COVID-19
+      - respiratory syncytial virus
+    overview: Most respiratory infections need fewer antibiotics than are given. Severity scores and early antivirals
+      matter most.
+    workup:
+      - CURB-65 or PSI
+      - oximetry
+      - viral PCR
+      - legionella and pneumococcal antigen in severe disease
+      - lung ultrasound or X-ray
+    guidelines:
+      - society: ATS
+        topic: Community-acquired pneumonia update
+        year: 2025
+      - society: ERS/ESICM/ESCMID
+        topic: Severe CAP
+        year: 2023
+      - society: IDSA
+        topic: Influenza; COVID-19
+        year: null
+      - society: CDC/ACIP
+        topic: Immunization schedules
+        year: null
+    where_guidelines_differ: ATS 2025 supports shorter courses and corticosteroids in severe disease. National vaccine
+      policies currently differ more than before, so check local schedules.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: cap-respiratory-01
+        stage: Pneumonia
+        line: Outpatient
+        population: No comorbidity
+        first_choice:
+          - Amoxicillin or doxycycline
+        alternatives:
+          - Macrolide only where resistance is low
+        evidence:
+          - CAP-START
+        fda_dates: []
+        key_point: At least 3–5 days if stable.
+      - id: cap-respiratory-02
+        stage: Pneumonia
+        line: Inpatient
+        population: Non-severe
+        first_choice:
+          - Beta-lactam + macrolide
+        alternatives:
+          - Respiratory fluoroquinolone
+        evidence:
+          - CAP-START
+        fda_dates: []
+        key_point: Cover MRSA or Pseudomonas only with risk factors.
+      - id: cap-respiratory-03
+        stage: Pneumonia
+        line: Severe
+        population: ICU
+        first_choice:
+          - Beta-lactam + macrolide + hydrocortisone
+        alternatives:
+          - Beta-lactam + fluoroquinolone
+        evidence:
+          - CAPE COD
+        fda_dates: []
+        key_point: Avoid steroids in influenza pneumonia.
+      - id: cap-respiratory-04
+        stage: Influenza
+        line: Antiviral
+        population: High risk or hospitalized
+        first_choice:
+          - Oseltamivir
+        alternatives:
+          - Baloxavir (also reduces transmission)
+        evidence:
+          - CENTERSTONE
+        fda_dates: []
+        key_point: Start within 48 hours, later if severe.
+      - id: cap-respiratory-05
+        stage: COVID-19
+        line: Antiviral
+        population: High risk, mild to moderate
+        first_choice:
+          - Nirmatrelvir-ritonavir
+        alternatives:
+          - Remdesivir for 3 days
+          - Molnupiravir
+        evidence:
+          - EPIC-HR
+          - PINETREE
+        fda_dates: []
+        key_point: Check drug interactions.
+      - id: cap-respiratory-06
+        stage: COVID-19
+        line: Post-exposure
+        population: Household contact
+        first_choice:
+          - Ensitrelvir
+        alternatives:
+          - Observation
+        evidence:
+          - SCORPIO-PEP
+        fda_dates:
+          - '2026-05-29'
+        key_point: First oral drug approved for post-exposure prevention.
+      - id: cap-respiratory-07
+        stage: RSV
+        line: Prevention
+        population: Infants; adults 75 and over or at risk
+        first_choice:
+          - Nirsevimab or clesrovimab (infants)
+          - RSV vaccine (adults, pregnancy)
+        alternatives:
+          - Supportive care
+        evidence:
+          - MELODY
+          - CLEVER
+        fda_dates:
+          - '2025-06-09'
+        key_point: Give at the start of the season.
+  - id: sepsis
+    name: Sepsis and septic shock
+    also_known_as:
+      - vasopressors
+      - fluids
+      - antibiotics
+    search_terms:
+      - sepsis
+      - septic shock
+    overview: Life-threatening organ dysfunction from infection. Early recognition and source control save more
+      lives than any drug.
+    workup:
+      - Lactate
+      - blood cultures before antibiotics if no delay
+      - NEWS or SOFA rather than qSOFA alone
+      - imaging for source
+    guidelines:
+      - society: Surviving Sepsis Campaign
+        topic: Adult sepsis and septic shock
+        year: 2026
+      - society: Surviving Sepsis Campaign
+        topic: Pediatric sepsis
+        year: 2026
+      - society: NICE
+        topic: Suspected sepsis (NG253–255)
+        year: 2026
+    where_guidelines_differ: NICE scales antibiotic urgency to NEWS2 score; Surviving Sepsis asks for one hour in
+      shock and up to three when uncertain.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: sepsis-01
+        stage: First hour
+        line: Antimicrobials
+        population: Shock or high likelihood
+        first_choice:
+          - Broad-spectrum antibiotics within 1 hour
+        alternatives:
+          - Within 3 hours if possible sepsis without shock
+        evidence:
+          - Observational data
+        fda_dates: []
+        key_point: De-escalate daily.
+      - id: sepsis-02
+        stage: First hours
+        line: Resuscitation
+        population: Hypotension or high lactate
+        first_choice:
+          - Balanced crystalloid guided by dynamic measures
+        alternatives:
+          - Albumin after large volumes
+        evidence:
+          - SMART
+          - CLOVERS
+          - ANDROMEDA-SHOCK-2
+        fda_dates: []
+        key_point: Capillary refill is a useful target.
+      - id: sepsis-03
+        stage: Shock
+        line: Vasopressor
+        population: MAP below 65
+        first_choice:
+          - Norepinephrine, peripheral start acceptable
+        alternatives:
+          - Add vasopressin, then epinephrine
+        evidence:
+          - VASST
+        fda_dates: []
+        key_point: Lower target acceptable in older patients (65 trial).
+      - id: sepsis-04
+        stage: Shock
+        line: Refractory
+        population: Rising vasopressor need
+        first_choice:
+          - Hydrocortisone, with fludrocortisone considered
+        alternatives:
+          - Angiotensin II
+        evidence:
+          - ADRENAL
+          - APROCCHSS
+        fda_dates: []
+        key_point: Re-evaluate the source.
+  - id: uti-gonorrhea
+    name: Urinary tract infection and gonorrhea
+    also_known_as:
+      - gepotidacin
+      - zoliflodacin
+      - tebipenem
+      - resistant gram-negatives
+    search_terms:
+      - urinary tract infection
+      - gonorrhea
+      - gram-negative infections
+    overview: Resistance drives choices. Several new oral and intravenous agents were approved in 2025–2026.
+    workup:
+      - Urine culture when complicated or recurrent
+      - avoid testing asymptomatic patients
+      - NAAT at all exposed sites for gonorrhea with culture if treatment fails
+    guidelines:
+      - society: IDSA
+        topic: Complicated urinary tract infection
+        year: 2025
+      - society: IDSA
+        topic: Antimicrobial-resistant gram-negative infections
+        year: 2026
+      - society: EAU
+        topic: Urological infections
+        year: null
+      - society: CDC
+        topic: STI treatment guidelines
+        year: null
+    where_guidelines_differ: The 2025 IDSA guideline redefined "complicated" as infection beyond the bladder, regardless
+      of sex.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: uti-gonorrhea-01
+        stage: Uncomplicated cystitis
+        line: 1st line
+        population: Women
+        first_choice:
+          - Nitrofurantoin
+          - Pivmecillinam
+          - Fosfomycin
+        alternatives:
+          - Gepotidacin
+          - Trimethoprim-sulfamethoxazole if susceptible
+        evidence:
+          - EAGLE-2
+          - EAGLE-3
+        fda_dates:
+          - '2025-03-25'
+        key_point: Keep gepotidacin for resistance or intolerance.
+      - id: uti-gonorrhea-02
+        stage: Complicated UTI or pyelonephritis
+        line: Treatment
+        population: Systemic signs
+        first_choice:
+          - Third-generation cephalosporin or fluoroquinolone by severity and resistance risk, 7 days if improving
+        alternatives:
+          - Oral tebipenem when oral options are limited
+          - Cefepime-zidebactam
+        evidence:
+          - PIVOT-PO
+        fda_dates:
+          - '2026-05-29'
+          - '2026-06-17'
+        key_point: Switch to oral early.
+      - id: uti-gonorrhea-03
+        stage: Carbapenem-resistant
+        line: Directed
+        population: By mechanism
+        first_choice:
+          - Ceftazidime-avibactam (KPC, OXA-48)
+          - Aztreonam-avibactam (metallo-beta-lactamase)
+        alternatives:
+          - Cefiderocol
+          - Sulbactam-durlobactam for Acinetobacter
+        evidence:
+          - TANGO II
+          - REVISIT
+          - ATTACK
+        fda_dates: []
+        key_point: Get infectious disease input.
+      - id: uti-gonorrhea-04
+        stage: Gonorrhea
+        line: 1st line
+        population: Uncomplicated
+        first_choice:
+          - Ceftriaxone single dose
+        alternatives:
+          - Zoliflodacin
+          - Gepotidacin
+        evidence: []
+        fda_dates:
+          - '2025-12-12'
+        key_point: Treat chlamydia if not excluded; test of cure for pharyngeal infection.
+  - id: cdiff
+    name: Clostridioides difficile infection
+    also_known_as:
+      - CDI
+      - fidaxomicin
+      - microbiota therapy
+    search_terms:
+      - Clostridioides difficile
+    overview: A toxin-mediated colitis usually triggered by antibiotics. Preventing recurrence is the main challenge,
+      and microbiota products are now licensed.
+    workup:
+      - Test only with 3 or more unformed stools
+      - two-step testing
+      - white cells and creatinine for severity
+    guidelines:
+      - society: IDSA/SHEA
+        topic: Clostridioides difficile focused update
+        year: 2021
+      - society: ACG
+        topic: C. difficile
+        year: 2021
+      - society: AGA
+        topic: Fecal microbiota-based therapies
+        year: 2024
+      - society: ESCMID
+        topic: C. difficile
+        year: 2021
+    where_guidelines_differ: Fidaxomicin is preferred over vancomycin where affordable.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: cdiff-01
+        stage: Initial
+        line: 1st line
+        population: Non-severe or severe
+        first_choice:
+          - Fidaxomicin
+        alternatives:
+          - Oral vancomycin
+        evidence:
+          - EXTEND
+        fda_dates: []
+        key_point: Stop the inciting antibiotic.
+      - id: cdiff-02
+        stage: Fulminant
+        line: Emergency
+        population: Ileus, shock or megacolon
+        first_choice:
+          - High-dose oral vancomycin + IV metronidazole
+        alternatives:
+          - Surgery
+          - Microbiota transplant
+        evidence:
+          - IDSA guidance
+        fda_dates: []
+        key_point: Rectal vancomycin if ileus.
+      - id: cdiff-03
+        stage: Recurrence
+        line: Prevention
+        population: One or more recurrences
+        first_choice:
+          - Fidaxomicin (extended regimen), then live microbiota product (oral spores or rectal)
+        alternatives:
+          - Vancomycin taper
+          - Fecal microbiota transplant
+        evidence:
+          - ECOSPOR III
+          - PUNCH CD3
+        fda_dates: []
+        key_point: Wait 1–3 days after antibiotics.
+  - id: tb
+    name: Tuberculosis
+    also_known_as:
+      - BPaLM
+      - rifapentine
+    search_terms:
+      - tuberculosis
+    overview: Still the deadliest single infectious agent. Treatment has become shorter for both sensitive and resistant
+      disease.
+    workup:
+      - Molecular test with rifampicin resistance
+      - culture and extended resistance testing
+      - HIV
+      - liver tests
+      - vision
+    guidelines:
+      - society: WHO
+        topic: Consolidated tuberculosis guidelines
+        year: 2025
+      - society: ATS/CDC/ERS/IDSA
+        topic: Drug-susceptible and drug-resistant TB update
+        year: 2025
+    where_guidelines_differ: Uptake of the 4-month regimen is limited by cost and rifapentine access.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: tb-01
+        stage: Drug-susceptible
+        line: Treatment
+        population: Pulmonary
+        first_choice:
+          - Rifapentine-moxifloxacin-isoniazid-pyrazinamide for 4 months
+          - Standard 6-month HRZE regimen
+        alternatives:
+          - 4-month regimen for mild disease in children
+        evidence:
+          - Study 31
+          - SHINE
+        fda_dates: []
+        key_point: Pyridoxine with isoniazid.
+      - id: tb-02
+        stage: Rifampicin-resistant
+        line: Treatment
+        population: Fluoroquinolone-susceptible
+        first_choice:
+          - Bedaquiline, pretomanid, linezolid, moxifloxacin (BPaLM) for 6 months
+        alternatives:
+          - Other all-oral 9-month regimens
+        evidence:
+          - TB-PRACTECAL
+          - endTB
+        fda_dates: []
+        key_point: Monitor QTc, neuropathy and marrow.
+      - id: tb-03
+        stage: Infection
+        line: Preventive
+        population: Positive test, active disease excluded
+        first_choice:
+          - 3 months weekly isoniazid-rifapentine
+          - 1 month daily isoniazid-rifapentine
+          - 4 months rifampicin
+        alternatives:
+          - Isoniazid 6–9 months
+        evidence:
+          - PREVENT TB
+        fda_dates: []
+        key_point: Check interactions with rifamycins.
+      - id: tb-04
+        stage: Infection
+        line: Preventive, resistant contact
+        population: Household contact of MDR-TB
+        first_choice:
+          - Levofloxacin for 6 months
+        alternatives:
+          - Observation
+        evidence:
+          - TB CHAMP
+          - V-QUIN
+        fda_dates: []
+        key_point: WHO recommended since 2024.
+  - id: herpes-cmv
+    name: Herpes simplex, zoster and CMV
+    also_known_as:
+      - pritelivir
+      - letermovir
+      - maribavir
+    search_terms:
+      - herpes simplex
+      - cytomegalovirus
+      - herpes zoster
+    overview: Latent viruses that matter most in immunocompromised patients. New drugs avoid the DNA polymerase
+      and therefore usual resistance.
+    workup:
+      - PCR of lesions
+      - CMV viral load
+      - resistance genotyping when no response
+      - immune status
+    guidelines:
+      - society: Transplantation Society
+        topic: CMV international consensus
+        year: 2025
+      - society: ASTCT
+        topic: CMV and HSV in transplant
+        year: null
+      - society: IDSA
+        topic: Opportunistic infections
+        year: null
+    where_guidelines_differ: Prophylaxis versus preemptive therapy for CMV depends on organ and serostatus.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: herpes-cmv-01
+        stage: HSV
+        line: Immunocompromised
+        population: Mucocutaneous, including acyclovir-resistant
+        first_choice:
+          - Acyclovir or valacyclovir
+          - Pritelivir when resistant or intolerant
+        alternatives:
+          - Foscarnet
+        evidence:
+          - PRIOH-1
+        fda_dates:
+          - '2026-10-09'
+        key_point: Helicase-primase inhibitor with activity against acyclovir-resistant virus.
+      - id: herpes-cmv-02
+        stage: CMV
+        line: Prophylaxis
+        population: Seropositive allogeneic transplant recipient
+        first_choice:
+          - Letermovir
+        alternatives:
+          - Preemptive valganciclovir
+        evidence:
+          - Letermovir phase 3
+        fda_dates: []
+        key_point: No activity against HSV or VZV, so keep acyclovir.
+      - id: herpes-cmv-03
+        stage: CMV
+        line: Refractory
+        population: After transplant
+        first_choice:
+          - Maribavir
+        alternatives:
+          - Foscarnet
+          - Virus-specific T cells
+        evidence:
+          - SOLSTICE
+        fda_dates: []
+        key_point: Do not combine with ganciclovir.
+      - id: herpes-cmv-04
+        stage: Zoster
+        line: Prevention
+        population: Age 50 and over or immunocompromised
+        first_choice:
+          - Recombinant zoster vaccine
+        alternatives:
+          - Antiviral within 72 hours of rash
+        evidence:
+          - ZOE-50
+        fda_dates: []
+        key_point: Two doses.

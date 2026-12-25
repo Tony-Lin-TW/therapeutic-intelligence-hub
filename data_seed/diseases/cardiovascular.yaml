@@ -1,0 +1,918 @@
+area: cardiovascular
+area_label: Cardiovascular
+group: Cardiovascular
+diseases:
+  - id: heart-failure
+    name: Heart failure
+    also_known_as:
+      - HFrEF
+      - HFpEF
+      - SGLT2 inhibitor
+      - ARNI
+    search_terms:
+      - heart failure
+    overview: 'A syndrome of congestion and low output. In 2026 the ESC removed the "mildly reduced" group: HFrEF
+      now means LVEF below 50% and HFpEF 50% or above, with stages A to D as in the US.'
+    workup:
+      - NT-proBNP
+      - echocardiography
+      - ECG
+      - iron studies (TSAT)
+      - renal function and potassium
+      - look for amyloid, ischemia and arrhythmia
+    guidelines:
+      - society: ESC
+        topic: Heart failure
+        year: 2026
+      - society: AHA/ACC/HFSA
+        topic: Heart failure
+        year: 2022
+      - society: AHA/ACC/ESC/WHF
+        topic: Second Universal Definition of Heart Failure
+        year: 2026
+      - society: NICE
+        topic: Chronic heart failure (NG106)
+        year: 2025
+    where_guidelines_differ: ESC 2026 uses an LVEF cut-off of 50%, while the 2022 US guideline still separates HFmrEF
+      (41–49%). ESC also renamed drug tiers "foundational" and "additional" therapy, and gives incretin therapy
+      a formal place in obese HFpEF.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: heart-failure-01
+        stage: Stage A–B
+        line: Prevention
+        population: Hypertension, diabetes, CKD, or structural disease without symptoms
+        first_choice:
+          - Blood pressure control (systolic below 130)
+          - SGLT2 inhibitor in type 2 diabetes or CKD
+        alternatives:
+          - ACE inhibitor and beta-blocker if LVEF reduced
+          - Finerenone in diabetic CKD
+        evidence:
+          - 2026 ESC guideline
+          - DAPA-CKD
+        fda_dates: []
+        key_point: Treating risk early prevents heart failure.
+      - id: heart-failure-02
+        stage: Chronic HFrEF
+        line: Foundational
+        population: LVEF below 50%, symptomatic
+        first_choice:
+          - ARNI (or ACE inhibitor/ARB) + beta-blocker + MRA + SGLT2 inhibitor, started together at low doses
+        alternatives:
+          - Hydralazine-nitrate if RAS inhibitor not tolerated
+        evidence:
+          - PARADIGM-HF
+          - DAPA-HF
+          - EMPEROR-Reduced
+          - STRONG-HF
+        fda_dates: []
+        key_point: Rapid up-titration within weeks of discharge lowers readmission.
+      - id: heart-failure-03
+        stage: Chronic HFrEF
+        line: Additional
+        population: Persistent symptoms on foundational therapy
+        first_choice:
+          - Ivabradine (sinus rhythm, rate 70 or higher)
+          - Vericiguat after worsening
+          - Digitoxin or digoxin
+        alternatives:
+          - Intravenous iron if TSAT below 20%
+        evidence:
+          - SHIFT
+          - VICTORIA
+          - DIGIT-HF
+        fda_dates: []
+        key_point: Add by phenotype, not by routine.
+      - id: heart-failure-04
+        stage: Chronic HFrEF
+        line: Devices
+        population: LVEF 35% or lower after optimal therapy
+        first_choice:
+          - ICD
+          - CRT if LBBB with QRS 150 ms or more
+        alternatives:
+          - Mitral TEER for severe secondary regurgitation
+        evidence:
+          - MADIT-CRT
+          - COAPT
+          - RESHAPE-HF2
+        fda_dates: []
+        key_point: Reassess LVEF after 3 months of therapy.
+      - id: heart-failure-05
+        stage: Chronic HFpEF
+        line: Foundational
+        population: LVEF 50% or above
+        first_choice:
+          - SGLT2 inhibitor + MRA (finerenone or steroidal) + diuretic for congestion
+        alternatives:
+          - ARNI or ARB in selected patients
+        evidence:
+          - EMPEROR-Preserved
+          - DELIVER
+          - FINEARTS-HF
+        fda_dates: []
+        key_point: Exclude amyloidosis and constrictive disease.
+      - id: heart-failure-06
+        stage: Chronic HFpEF
+        line: Obesity
+        population: BMI 30 or higher, LVEF 45% or above
+        first_choice:
+          - Semaglutide or tirzepatide
+        alternatives:
+          - Structured weight loss and exercise
+        evidence:
+          - STEP-HFpEF
+          - SUMMIT
+        fda_dates: []
+        key_point: New recommendation in ESC 2026, regardless of diabetes.
+      - id: heart-failure-07
+        stage: Decompensated
+        line: In hospital
+        population: Congested
+        first_choice:
+          - Intravenous loop diuretic guided by urinary sodium
+        alternatives:
+          - Add acetazolamide or thiazide
+          - Inotropes or mechanical support in shock
+        evidence:
+          - ADVOR
+          - PUSH-AHF
+          - EMPULSE
+        fda_dates: []
+        key_point: Start SGLT2 inhibitor once stable, before discharge.
+  - id: hypertension
+    name: Hypertension
+    also_known_as:
+      - blood pressure
+      - resistant hypertension
+      - aldosterone synthase inhibitor
+    search_terms:
+      - hypertension
+      - high blood pressure
+    overview: The leading preventable cause of cardiovascular death. The newest development is a new drug class,
+      aldosterone synthase inhibitors, approved in the US in 2026.
+    workup:
+      - Repeated out-of-office measurement
+      - PREVENT or SCORE2 risk
+      - urine albumin-creatinine ratio
+      - potassium
+      - aldosterone-renin ratio in a wide group
+      - sleep apnea
+    guidelines:
+      - society: AHA/ACC
+        topic: High blood pressure in adults
+        year: 2025
+      - society: ESC
+        topic: Elevated blood pressure and hypertension
+        year: 2024
+      - society: ACC
+        topic: Resistant hypertension decision pathway
+        year: 2026
+      - society: ISH
+        topic: Global hypertension practice guidelines
+        year: 2026
+      - society: NICE
+        topic: Hypertension (NG136)
+        year: 2026
+    where_guidelines_differ: US guidelines define hypertension from 130/80 mmHg. ESC keeps 140/90 but labels 120–139/70–89
+      "elevated" and treats high-risk patients there. NICE keeps more conservative thresholds.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: hypertension-01
+        stage: Elevated or stage 1
+        line: Initial
+        population: Low 10-year risk
+        first_choice:
+          - Lifestyle for 3–6 months (sodium, weight, alcohol, exercise)
+        alternatives:
+          - Start a drug if target not reached
+        evidence:
+          - PREVENT-based thresholds
+        fda_dates: []
+        key_point: Potassium-enriched salt if kidney function allows.
+      - id: hypertension-02
+        stage: Confirmed
+        line: 1st line
+        population: Most adults needing drugs
+        first_choice:
+          - Two-drug single-pill combination of ACE inhibitor or ARB + dihydropyridine calcium blocker or thiazide-like
+            diuretic
+        alternatives:
+          - Monotherapy in frail or low-risk patients
+        evidence:
+          - SPRINT
+          - ACCOMPLISH
+          - ESPRIT
+        fda_dates: []
+        key_point: Aim below 130/80 if tolerated. Do not combine ACE inhibitor and ARB.
+      - id: hypertension-03
+        stage: Confirmed
+        line: Comorbidity-driven
+        population: CKD with albuminuria; diabetes; heart failure; post-MI
+        first_choice:
+          - RAS inhibitor-based
+          - add beta-blocker for heart failure or MI
+        alternatives:
+          - SGLT2 inhibitor for CKD or heart failure
+        evidence:
+          - KDIGO
+          - guideline consensus
+        fda_dates: []
+        key_point: Check creatinine and potassium after starting.
+      - id: hypertension-04
+        stage: Resistant
+        line: 4th line
+        population: Uncontrolled on 3 drugs including a diuretic
+        first_choice:
+          - Spironolactone
+        alternatives:
+          - Baxdrostat
+          - Lorundrostat
+          - Amiloride
+          - Renal denervation
+        evidence:
+          - PATHWAY-2
+          - BaxHTN
+          - Launch-HTN
+        fda_dates:
+          - '2026-05-15'
+          - '2026-12-18'
+        key_point: First confirm adherence and screen for primary aldosteronism. Aldosterone synthase inhibitors
+          need potassium monitoring.
+      - id: hypertension-05
+        stage: Pregnancy
+        line: Any
+        population: Chronic or gestational hypertension
+        first_choice:
+          - Labetalol
+          - Nifedipine extended release
+          - Methyldopa
+        alternatives:
+          - Intravenous labetalol or hydralazine for severe episodes
+        evidence:
+          - CHAP
+        fda_dates: []
+        key_point: ACE inhibitors and ARBs are contraindicated. Magnesium sulfate for severe preeclampsia.
+      - id: hypertension-06
+        stage: Emergency
+        line: Acute
+        population: Severe hypertension with organ damage
+        first_choice:
+          - Intravenous titratable drug by organ involved
+        alternatives:
+          - Oral therapy if no organ damage
+        evidence:
+          - Guideline consensus
+        fda_dates: []
+        key_point: Avoid rapid drops except in aortic dissection.
+  - id: acs
+    name: Acute coronary syndrome
+    also_known_as:
+      - STEMI
+      - NSTEMI
+      - myocardial infarction
+      - DAPT
+    search_terms:
+      - acute coronary syndrome
+      - acute coronary syndromes
+      - myocardial infarction
+    overview: Sudden plaque rupture or erosion. Speed of reperfusion decides outcome in STEMI, and risk stratification
+      decides timing in NSTE-ACS.
+    workup:
+      - ECG within 10 minutes
+      - high-sensitivity troponin 0/1 h or 0/2 h
+      - bedside echocardiography
+      - bleeding risk
+    guidelines:
+      - society: ACC/AHA
+        topic: Acute coronary syndromes
+        year: 2025
+      - society: ESC
+        topic: Acute coronary syndromes
+        year: 2023
+      - society: ESC/ACC/AHA/WHF
+        topic: Fifth Universal Definition of Myocardial Infarction
+        year: 2026
+    where_guidelines_differ: Both support shorter dual antiplatelet therapy for bleeding-prone patients. Routine
+      beta-blockers after MI with preserved LVEF are questioned after recent trials with mixed results.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: acs-01
+        stage: STEMI
+        line: Reperfusion
+        population: Within 12 hours of symptoms
+        first_choice:
+          - Primary PCI within 120 minutes
+        alternatives:
+          - Fibrinolysis then transfer if PCI is delayed
+        evidence:
+          - DANAMI-2
+          - STREAM
+        fda_dates: []
+        key_point: Radial access.
+      - id: acs-02
+        stage: NSTE-ACS
+        line: Invasive timing
+        population: High risk
+        first_choice:
+          - Angiography within 24 hours
+        alternatives:
+          - Immediate if unstable
+          - selective if low risk
+        evidence:
+          - TIMACS
+        fda_dates: []
+        key_point: Complete revascularization in most.
+      - id: acs-03
+        stage: ACS
+        line: Antithrombotic
+        population: After PCI
+        first_choice:
+          - Aspirin + ticagrelor or prasugrel for 12 months
+        alternatives:
+          - Ticagrelor alone after 1–3 months
+          - Clopidogrel if on anticoagulant or bleeding risk
+        evidence:
+          - PLATO
+          - TRITON
+          - TWILIGHT
+          - ULTIMATE-DAPT
+        fda_dates: []
+        key_point: No prasugrel after stroke or TIA.
+      - id: acs-04
+        stage: ACS
+        line: Secondary prevention
+        population: All
+        first_choice:
+          - High-intensity statin, adding ezetimibe or PCSK9-directed therapy to reach goal
+          - cardiac rehabilitation
+        alternatives:
+          - ACE inhibitor if LVEF reduced, diabetes or hypertension
+          - Colchicine in selected patients
+        evidence:
+          - IMPROVE-IT
+          - ODYSSEY OUTCOMES
+        fda_dates: []
+        key_point: Repeat lipids in 4–8 weeks.
+      - id: acs-05
+        stage: ACS
+        line: Cardiogenic shock
+        population: STEMI with shock
+        first_choice:
+          - Culprit-vessel PCI
+        alternatives:
+          - Microaxial flow pump in selected patients
+        evidence:
+          - CULPRIT-SHOCK
+          - DanGer Shock
+        fda_dates: []
+        key_point: Bleeding and limb complications limit devices.
+  - id: lipids
+    name: Dyslipidemia
+    also_known_as:
+      - LDL cholesterol
+      - PCSK9
+      - Lp(a)
+      - hypertriglyceridemia
+    search_terms:
+      - dyslipidemia
+      - dyslipidaemia
+      - hypercholesterolemia
+      - LDL cholesterol
+    overview: Lifetime LDL exposure causes atherosclerosis. The 2026 US guideline brought back explicit LDL-C goals
+      and recommends measuring lipoprotein(a) once in every adult.
+    workup:
+      - Lipid profile with non-HDL-C
+      - Lp(a) once
+      - apoB if triglycerides high
+      - family history and tendon xanthomas
+      - PREVENT or SCORE2
+      - coronary calcium if uncertain
+    guidelines:
+      - society: ACC/AHA
+        topic: Management of dyslipidemia
+        year: 2026
+      - society: ACC/AHA
+        topic: Primary prevention of cardiovascular disease
+        year: 2026
+      - society: ESC/EAS
+        topic: Dyslipidaemias focused update
+        year: 2025
+    where_guidelines_differ: After the 2026 update the US and European approaches are closer, since both now use
+      goals. ESC still sets lower targets for very-high-risk patients.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: lipids-01
+        stage: Primary prevention
+        line: 1st line
+        population: Raised calculated risk or LDL-C 190 mg/dL or more
+        first_choice:
+          - Moderate- to high-intensity statin
+        alternatives:
+          - Ezetimibe or bempedoic acid if statin-intolerant
+        evidence:
+          - JUPITER
+          - CLEAR Outcomes
+        fda_dates: []
+        key_point: Use calcium score to settle borderline decisions.
+      - id: lipids-02
+        stage: Secondary prevention
+        line: Escalation
+        population: Established cardiovascular disease above goal on statin
+        first_choice:
+          - Add ezetimibe, then PCSK9 antibody or inclisiran
+        alternatives:
+          - Oral enlicitide
+          - Lerodalcibep
+          - Bempedoic acid
+        evidence:
+          - FOURIER
+          - ODYSSEY OUTCOMES
+          - CORALreef Lipids
+        fda_dates:
+          - '2025-12-12'
+          - '2026-07-15'
+        key_point: Enlicitide is the first oral PCSK9 inhibitor; take fasting. Outcome trial is ongoing.
+      - id: lipids-03
+        stage: Familial hypercholesterolemia
+        line: Combined
+        population: Heterozygous or homozygous
+        first_choice:
+          - High-intensity statin + ezetimibe + PCSK9-directed therapy
+        alternatives:
+          - Evinacumab, lomitapide or apheresis in homozygous disease
+        evidence:
+          - TAUSSIG
+          - ELIPSE
+        fda_dates: []
+        key_point: Cascade-screen relatives.
+      - id: lipids-04
+        stage: Severe hypertriglyceridemia
+        line: Pancreatitis prevention
+        population: Triglycerides 500 mg/dL or higher; familial chylomicronemia
+        first_choice:
+          - Very-low-fat diet, no alcohol, glucose control
+          - Olezarsen
+          - Plozasiran (chylomicronemia syndrome)
+        alternatives:
+          - Fibrate
+          - Omega-3 fatty acids
+        evidence:
+          - CORE
+          - CORE2
+          - PALISADE
+        fda_dates:
+          - '2025-11-18'
+          - '2026-06-24'
+        key_point: APOC3 inhibitors reduce pancreatitis.
+  - id: afib
+    name: Atrial fibrillation
+    also_known_as:
+      - anticoagulation
+      - ablation
+      - DOAC
+    search_terms:
+      - atrial fibrillation
+    overview: 'The most common sustained arrhythmia. Care has four parts: comorbidities, stroke prevention, symptom
+      control and reassessment.'
+    workup:
+      - ECG confirmation
+      - CHA2DS2-VA or CHA2DS2-VASc
+      - echocardiography
+      - thyroid function
+      - sleep apnea, weight and alcohol
+    guidelines:
+      - society: ESC
+        topic: Atrial fibrillation (AF-CARE)
+        year: 2024
+      - society: ACC/AHA/ACCP/HRS
+        topic: Atrial fibrillation
+        year: 2023
+    where_guidelines_differ: ESC dropped sex from the stroke score (CHA2DS2-VA), while the US retains CHA2DS2-VASc.
+      Both elevate catheter ablation to first line in suitable paroxysmal AF.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: afib-01
+        stage: Stroke prevention
+        line: 1st line
+        population: CHA2DS2-VA 2 or more (consider at 1)
+        first_choice:
+          - Direct oral anticoagulant
+        alternatives:
+          - Warfarin for mechanical valve or moderate-severe mitral stenosis
+        evidence:
+          - RE-LY
+          - ROCKET AF
+          - ARISTOTLE
+          - ENGAGE AF
+        fda_dates: []
+        key_point: Do not use aspirin for stroke prevention in AF.
+      - id: afib-02
+        stage: Stroke prevention
+        line: Alternative
+        population: Long-term anticoagulation contraindicated
+        first_choice:
+          - Left atrial appendage occlusion
+        alternatives:
+          - Reduced antithrombotic plan
+        evidence:
+          - OPTION
+          - CHAMPION-AF
+        fda_dates: []
+        key_point: Discuss device versus drug risks.
+      - id: afib-03
+        stage: Rhythm control
+        line: Early
+        population: Within 12 months or symptomatic
+        first_choice:
+          - Catheter ablation (including pulsed field) or antiarrhythmic drug
+        alternatives:
+          - Cardioversion
+        evidence:
+          - EAST-AFNET 4
+          - EARLY-AF
+          - ADVENT
+        fda_dates: []
+        key_point: Continue anticoagulation by risk, not rhythm.
+      - id: afib-04
+        stage: Rate control
+        line: Ongoing
+        population: Persistent or permanent
+        first_choice:
+          - Beta-blocker
+          - Diltiazem or verapamil if LVEF 40% or higher
+        alternatives:
+          - Digoxin
+          - Pacemaker with AV-node ablation
+        evidence:
+          - RACE II
+        fda_dates: []
+        key_point: Resting rate below 110 is an acceptable start.
+      - id: afib-05
+        stage: Risk factors
+        line: Ongoing
+        population: All
+        first_choice:
+          - Weight loss, blood pressure control, alcohol reduction, sleep apnea treatment
+        alternatives:
+          - Incretin therapy in obesity
+        evidence:
+          - LEGACY
+        fda_dates: []
+        key_point: Reduces AF burden.
+  - id: pah
+    name: Pulmonary arterial hypertension
+    also_known_as:
+      - PAH
+      - sotatercept
+    search_terms:
+      - pulmonary arterial hypertension
+      - pulmonary hypertension
+    overview: Remodeling of small lung arteries leads to right heart failure. Sotatercept, an activin signaling
+      inhibitor, is the first drug aimed at remodeling itself.
+    workup:
+      - Right heart catheterization
+      - V/Q scan to exclude chronic thromboembolic disease
+      - connective tissue disease, HIV, liver and drug history
+      - four-strata risk score
+    guidelines:
+      - society: ESC/ERS
+        topic: Pulmonary hypertension
+        year: 2022
+      - society: ERS
+        topic: Treatment of PAH including sotatercept
+        year: 2026
+      - society: WSPH
+        topic: 7th World Symposium proceedings
+        year: 2024
+    where_guidelines_differ: The newest documents bring sotatercept forward, but timing (second step versus initial
+      therapy in high risk) is not uniform.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: pah-01
+        stage: Low or intermediate risk
+        line: Initial
+        population: No cardiopulmonary comorbidity
+        first_choice:
+          - Endothelin receptor antagonist + PDE5 inhibitor
+        alternatives:
+          - Calcium blocker only if vasoreactive
+        evidence:
+          - AMBITION
+        fda_dates: []
+        key_point: Pregnancy must be avoided on endothelin antagonists.
+      - id: pah-02
+        stage: High risk
+        line: Initial
+        population: Any
+        first_choice:
+          - Endothelin antagonist + PDE5 inhibitor + parenteral prostacyclin
+        alternatives:
+          - Lung transplant referral
+        evidence:
+          - TRITON selexipag
+          - registry data
+        fda_dates: []
+        key_point: Treat in an expert center.
+      - id: pah-03
+        stage: Follow-up
+        line: Escalation
+        population: Not at low risk
+        first_choice:
+          - Add sotatercept
+        alternatives:
+          - Add selexipag or prostacyclin
+          - Switch PDE5 inhibitor to riociguat
+        evidence:
+          - STELLAR
+          - ZENITH
+          - HYPERION
+        fda_dates: []
+        key_point: Monitor hemoglobin, platelets and bleeding.
+      - id: pah-04
+        stage: Chronic thromboembolic
+        line: Curative
+        population: Operable
+        first_choice:
+          - Pulmonary endarterectomy
+        alternatives:
+          - Balloon angioplasty
+          - Riociguat
+        evidence:
+          - CHEST-1
+          - RACE
+        fda_dates: []
+        key_point: Lifelong anticoagulation.
+  - id: hcm-attr
+    name: Hypertrophic cardiomyopathy and ATTR amyloid cardiomyopathy
+    also_known_as:
+      - mavacamten
+      - aficamten
+      - tafamidis
+      - vutrisiran
+    search_terms:
+      - hypertrophic cardiomyopathy
+      - transthyretin amyloid cardiomyopathy
+      - cardiac amyloidosis
+    overview: Two causes of a thick heart with very different treatment. Missing amyloidosis is a common and costly
+      error.
+    workup:
+      - Echocardiography with provoked gradient
+      - cardiac MRI
+      - genetic testing
+      - monoclonal protein screen plus bone scintigraphy for ATTR
+    guidelines:
+      - society: AHA/ACC
+        topic: Hypertrophic cardiomyopathy
+        year: 2026
+      - society: ESC
+        topic: Cardiomyopathies
+        year: 2023
+      - society: ACC
+        topic: Cardiac amyloidosis decision pathway
+        year: 2023
+    where_guidelines_differ: The US 2026 guideline follows wider experience with cardiac myosin inhibitors; ESC
+      positions them after beta-blockers.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: hcm-attr-01
+        stage: Obstructive HCM
+        line: 1st line
+        population: Symptomatic
+        first_choice:
+          - Non-vasodilating beta-blocker
+        alternatives:
+          - Verapamil or diltiazem
+        evidence:
+          - Guideline consensus
+        fda_dates: []
+        key_point: Avoid vasodilators and dehydration.
+      - id: hcm-attr-02
+        stage: Obstructive HCM
+        line: 2nd line
+        population: Persistent symptoms
+        first_choice:
+          - Mavacamten
+          - Aficamten
+        alternatives:
+          - Septal myectomy or alcohol ablation
+          - Disopyramide
+        evidence:
+          - EXPLORER-HCM
+          - SEQUOIA-HCM
+          - MAPLE-HCM
+        fda_dates:
+          - '2025-12-19'
+        key_point: Requires scheduled echocardiography because LVEF can fall.
+      - id: hcm-attr-03
+        stage: HCM
+        line: Sudden death prevention
+        population: High-risk features
+        first_choice:
+          - ICD
+        alternatives:
+          - Shared decision at intermediate risk
+        evidence:
+          - Risk score
+        fda_dates: []
+        key_point: Family screening.
+      - id: hcm-attr-04
+        stage: ATTR cardiomyopathy
+        line: Disease-modifying
+        population: Wild-type or variant, NYHA I–III
+        first_choice:
+          - Tafamidis
+          - Acoramidis
+          - Vutrisiran
+        alternatives:
+          - Clinical trial
+        evidence:
+          - ATTR-ACT
+          - ATTRibute-CM
+          - HELIOS-B
+        fda_dates: []
+        key_point: Start early. Combination benefit is unproven.
+  - id: valve
+    name: Valvular heart disease
+    also_known_as:
+      - aortic stenosis
+      - TAVI
+      - mitral regurgitation
+    search_terms:
+      - valvular heart disease
+      - aortic stenosis
+      - mitral regurgitation
+    overview: Symptoms or falling ventricular function in severe valve disease signal the need for intervention.
+      Medication does not replace it.
+    workup:
+      - Echocardiography
+      - CT for TAVI planning
+      - exercise test if asymptomatic
+      - heart team review
+    guidelines:
+      - society: ESC/EACTS
+        topic: Valvular heart disease
+        year: 2025
+      - society: ACC/AHA
+        topic: Valvular heart disease
+        year: 2020
+    where_guidelines_differ: ESC 2025 lowers the TAVI age threshold to about 70 years and endorses earlier treatment
+      of asymptomatic severe aortic stenosis; US thresholds start at 65.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: valve-01
+        stage: Aortic stenosis
+        line: Severe
+        population: Symptomatic, or LVEF below 50%
+        first_choice:
+          - TAVI in older patients
+          - Surgical replacement in younger
+        alternatives:
+          - Balloon valvuloplasty as bridge
+        evidence:
+          - PARTNER 3
+          - Evolut Low Risk
+          - NOTION-2
+        fda_dates: []
+        key_point: Lifetime valve planning matters.
+      - id: valve-02
+        stage: Aortic stenosis
+        line: Severe
+        population: Asymptomatic, low procedural risk
+        first_choice:
+          - Consider early intervention
+        alternatives:
+          - Close surveillance
+        evidence:
+          - EARLY TAVR
+          - RECOVERY
+          - EVOLVED
+        fda_dates: []
+        key_point: Shared decision.
+      - id: valve-03
+        stage: Mitral regurgitation
+        line: Primary
+        population: Severe, symptomatic or LV dysfunction
+        first_choice:
+          - Surgical repair
+        alternatives:
+          - Transcatheter edge-to-edge repair if high risk
+        evidence:
+          - EVEREST II
+        fda_dates: []
+        key_point: Repair is better than replacement.
+      - id: valve-04
+        stage: Tricuspid regurgitation
+        line: Severe
+        population: Symptomatic on diuretics
+        first_choice:
+          - Transcatheter edge-to-edge repair or replacement
+        alternatives:
+          - Surgery when having left-sided surgery
+        evidence:
+          - TRILUMINATE
+          - TRISCEND II
+        fda_dates: []
+        key_point: Improves quality of life.
+  - id: ckm
+    name: Cardiovascular-kidney-metabolic syndrome and primary prevention
+    also_known_as:
+      - CKM
+      - PREVENT
+      - obesity
+    search_terms:
+      - cardiovascular-kidney-metabolic
+      - primary prevention of cardiovascular disease
+    overview: A framework that links obesity, diabetes, kidney and heart disease. In 2026 it became a formal US
+      guideline with stages 0 to 4.
+    workup:
+      - BMI and waist
+      - blood pressure
+      - HbA1c
+      - lipids with Lp(a)
+      - eGFR and urine albumin-creatinine ratio
+      - PREVENT equations
+    guidelines:
+      - society: AHA/ACC/ADA/ASN
+        topic: CKM syndrome
+        year: 2026
+      - society: ACC/AHA
+        topic: Primary prevention of cardiovascular disease
+        year: 2026
+      - society: ESC/ERA
+        topic: Cardiovascular disease and chronic kidney disease
+        year: 2026
+    where_guidelines_differ: PREVENT replaces the pooled cohort equations in the US; Europe uses SCORE2.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: ckm-01
+        stage: Stage 1
+        line: Adiposity
+        population: Excess or dysfunctional fat
+        first_choice:
+          - Lifestyle program
+          - Incretin therapy when indicated
+        alternatives:
+          - Metabolic surgery
+        evidence:
+          - STEP 1
+          - SURMOUNT-1
+        fda_dates: []
+        key_point: Aim for sustained weight loss.
+      - id: ckm-02
+        stage: Stage 2
+        line: Risk factors or CKD
+        population: Diabetes, hypertension, CKD
+        first_choice:
+          - SGLT2 inhibitor
+          - GLP-1-based therapy
+          - Statin
+          - RAS inhibitor
+        alternatives:
+          - Finerenone in albuminuric diabetic CKD
+        evidence:
+          - EMPA-KIDNEY
+          - FLOW
+          - FIDELIO-DKD
+        fda_dates: []
+        key_point: Choose drugs by organ protection.
+      - id: ckm-03
+        stage: Stage 3–4
+        line: Subclinical or clinical disease
+        population: Atherosclerosis or heart failure
+        first_choice:
+          - Intensify lipid and pressure therapy with SGLT2 inhibitor and GLP-1-based therapy
+        alternatives:
+          - Coordinated multidisciplinary clinic
+        evidence:
+          - SELECT
+        fda_dates: []
+        key_point: Screen for social barriers to care.

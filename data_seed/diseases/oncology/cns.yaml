@@ -1,0 +1,452 @@
+area: oncology
+area_label: Oncology
+group: Central nervous system tumors
+diseases:
+  - id: gbm
+    name: Glioblastoma, IDH-wildtype
+    also_known_as:
+      - GBM
+      - MGMT
+      - temozolomide
+      - TTFields
+    search_terms:
+      - glioblastoma
+    overview: The most common malignant primary brain tumor in adults. Standard treatment has changed little since
+      2005, which makes trial access important.
+    workup:
+      - IDH, TERT, EGFR, chromosome 7/10
+      - MGMT promoter methylation
+      - MRI within 48 h after surgery
+      - amino-acid PET when recurrence is uncertain
+      - seizure and steroid plan
+    guidelines:
+      - society: EANO
+        topic: Diffuse gliomas of adulthood
+        year: null
+      - society: NCCN
+        topic: Central Nervous System Cancers
+        year: null
+      - society: ASCO
+        topic: Therapy for diffuse astrocytic and oligodendroglial tumors (with SNO)
+        year: null
+      - society: WHO
+        topic: CNS tumour classification (5th edition)
+        year: 2021
+    where_guidelines_differ: Bevacizumab is approved for recurrence in the US but not in the EU. Endorsement of
+      tumor treating fields varies with cost and access.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: gbm-01
+        stage: Newly diagnosed
+        line: 1st line
+        population: Age up to about 70 and fit
+        first_choice:
+          - Maximal safe resection, radiotherapy + temozolomide, then adjuvant temozolomide
+        alternatives:
+          - Add tumor treating fields
+        evidence:
+          - EORTC-NCIC 26981
+          - EF-14
+        fda_dates: []
+        key_point: Benefit of temozolomide is greatest with MGMT methylation. Pneumocystis prophylaxis during combined
+          treatment.
+      - id: gbm-02
+        stage: Newly diagnosed
+        line: 1st line
+        population: Elderly or frail
+        first_choice:
+          - Hypofractionated radiotherapy with temozolomide
+        alternatives:
+          - Temozolomide alone if MGMT-methylated
+          - Radiotherapy alone if unmethylated
+        evidence:
+          - CCTG CE.6
+          - NOA-08
+        fda_dates: []
+        key_point: Tailor to function and wishes.
+      - id: gbm-03
+        stage: Recurrent
+        line: Later line
+        population: Progression confirmed
+        first_choice:
+          - Clinical trial
+          - Re-resection if feasible
+        alternatives:
+          - Lomustine
+          - Bevacizumab
+          - Re-irradiation
+        evidence:
+          - EORTC 26101
+        fda_dates: []
+        key_point: Distinguish pseudoprogression in the first 3 months. FDA approved floretyrosine F-18 PET for
+          this question in September 2026.
+      - id: gbm-04
+        stage: Any stage
+        line: Rare targets
+        population: BRAF V600E, NTRK or FGFR fusion
+        first_choice:
+          - Matched targeted therapy
+        alternatives:
+          - Standard treatment first
+        evidence:
+          - ROAR
+        fda_dates: []
+        key_point: Uncommon, but worth testing in younger patients.
+  - id: idh-glioma
+    name: IDH-mutant glioma
+    also_known_as:
+      - astrocytoma
+      - oligodendroglioma
+      - 1p/19q
+      - vorasidenib
+    search_terms:
+      - glioma
+      - oligodendroglioma
+      - astrocytoma
+    overview: Slower-growing gliomas in younger adults. The first targeted drug, vorasidenib, delays the need for
+      radiotherapy and chemotherapy.
+    workup:
+      - IDH1/2, 1p/19q codeletion, ATRX, CDKN2A/B
+      - MRI volumetrics
+      - neurocognitive baseline
+      - fertility counseling
+    guidelines:
+      - society: EANO
+        topic: Diffuse gliomas of adulthood
+        year: null
+      - society: NCCN
+        topic: Central Nervous System Cancers
+        year: null
+      - society: ASCO
+        topic: Diffuse glioma guideline (with SNO), vorasidenib update
+        year: null
+    where_guidelines_differ: The open question is who can safely wait. Vorasidenib has shown progression, not survival,
+      benefit.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: idh-glioma-01
+        stage: Grade 2
+        line: After surgery
+        population: Residual or recurrent, not needing immediate radiotherapy
+        first_choice:
+          - Vorasidenib
+        alternatives:
+          - Active surveillance after gross total resection
+        evidence:
+          - INDIGO
+        fda_dates: []
+        key_point: Monitor liver enzymes. Affects contraception choice.
+      - id: idh-glioma-02
+        stage: Grade 2
+        line: High risk
+        population: Large residual, symptomatic
+        first_choice:
+          - Radiotherapy + PCV (oligodendroglioma) or temozolomide
+        alternatives:
+          - Vorasidenib in selected patients
+        evidence:
+          - RTOG 9802
+        fda_dates: []
+        key_point: Long survival makes late cognitive effects matter.
+      - id: idh-glioma-03
+        stage: Grade 3
+        line: 1st line
+        population: Oligodendroglioma
+        first_choice:
+          - Radiotherapy + PCV
+        alternatives:
+          - Radiotherapy + temozolomide
+        evidence:
+          - RTOG 9402
+          - EORTC 26951
+        fda_dates: []
+        key_point: Median survival exceeds 14 years.
+      - id: idh-glioma-04
+        stage: Grade 3–4
+        line: 1st line
+        population: Astrocytoma
+        first_choice:
+          - Radiotherapy, then 12 cycles temozolomide
+        alternatives:
+          - Concurrent temozolomide for grade 4
+        evidence:
+          - CATNON
+        fda_dates: []
+        key_point: CDKN2A/B deletion means grade 4.
+  - id: dmg
+    name: Diffuse midline glioma, H3 K27-altered
+    also_known_as:
+      - DIPG
+      - dordaviprone
+    search_terms:
+      - diffuse midline glioma
+      - diffuse intrinsic pontine glioma
+    overview: A lethal tumor of midline structures affecting mostly children and young adults.
+    workup:
+      - Biopsy for H3 K27M where safe
+      - MRI brain and spine
+      - hydrocephalus assessment
+    guidelines:
+      - society: EANO
+        topic: Pediatric and midline glioma guidance (with SIOPE)
+        year: null
+      - society: NCCN
+        topic: Pediatric CNS Cancers
+        year: null
+    where_guidelines_differ: Biopsy of pontine tumors is increasingly accepted to allow trial entry.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: dmg-01
+        stage: Newly diagnosed
+        line: 1st line
+        population: Any age
+        first_choice:
+          - Focal radiotherapy
+        alternatives:
+          - Clinical trial
+        evidence:
+          - Standard practice
+        fda_dates: []
+        key_point: Improves symptoms and survival by months.
+      - id: dmg-02
+        stage: Recurrent
+        line: 2nd line
+        population: H3 K27M, age 1 year or older
+        first_choice:
+          - Dordaviprone
+        alternatives:
+          - Re-irradiation
+          - Clinical trial (including GD2 CAR-T)
+        evidence: []
+        fda_dates:
+          - '2025-08-06'
+        key_point: Accelerated approval based on response rate; confirmatory ACTION trial is in the first-line setting.
+  - id: brainmets
+    name: Brain metastases
+    also_known_as:
+      - stereotactic radiosurgery
+      - leptomeningeal
+    search_terms:
+      - brain metastases
+      - brain metastasis
+    overview: More common than primary brain tumors. CNS-active systemic drugs now allow some patients to delay
+      radiotherapy.
+    workup:
+      - Contrast MRI
+      - number, volume and symptoms
+      - systemic disease status
+      - molecular profile of the primary
+    guidelines:
+      - society: ASCO
+        topic: Treatment for brain metastases (with SNO and ASTRO)
+        year: null
+      - society: EANO
+        topic: Brain metastasis from solid tumours (with ESMO)
+        year: null
+      - society: NCCN
+        topic: Central Nervous System Cancers
+        year: null
+    where_guidelines_differ: The number of lesions suitable for radiosurgery keeps rising (up to 10 or more), and
+      guidelines differ on the ceiling.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: brainmets-01
+        stage: Limited
+        line: Local
+        population: 1–4 lesions
+        first_choice:
+          - Stereotactic radiosurgery
+        alternatives:
+          - Surgery then cavity radiosurgery for large or symptomatic lesions
+        evidence:
+          - N107C
+          - JLGK0901
+        fda_dates: []
+        key_point: Avoid routine whole-brain radiotherapy.
+      - id: brainmets-02
+        stage: Multiple
+        line: Local
+        population: Extensive disease
+        first_choice:
+          - Hippocampal-avoidance whole-brain radiotherapy + memantine
+        alternatives:
+          - Radiosurgery for up to 10–15 lesions
+        evidence:
+          - NRG CC001
+        fda_dates: []
+        key_point: Protects memory.
+      - id: brainmets-03
+        stage: Asymptomatic
+        line: Systemic first
+        population: EGFR, ALK, HER2, melanoma
+        first_choice:
+          - CNS-active systemic therapy with close MRI
+        alternatives:
+          - Upfront radiosurgery
+        evidence:
+          - HER2CLIMB
+          - FLAURA
+          - CheckMate 204
+        fda_dates: []
+        key_point: Decide jointly with radiation oncology.
+      - id: brainmets-04
+        stage: Symptomatic
+        line: Supportive
+        population: Edema
+        first_choice:
+          - Dexamethasone at the lowest effective amount
+        alternatives:
+          - Surgery for mass effect
+        evidence:
+          - EANO/ESMO guidance
+        fda_dates: []
+        key_point: No prophylactic antiseizure drugs without seizures.
+  - id: meningioma
+    name: Meningioma
+    also_known_as:
+      - WHO grade
+    search_terms:
+      - meningioma
+    overview: The most common primary intracranial tumor, usually benign.
+    workup:
+      - MRI growth pattern
+      - WHO grade with molecular markers (TERT, CDKN2A/B)
+      - hormone exposure history (cyproterone, medroxyprogesterone)
+    guidelines:
+      - society: EANO
+        topic: Meningiomas
+        year: null
+      - society: NCCN
+        topic: Central Nervous System Cancers
+        year: null
+    where_guidelines_differ: Molecular grading increasingly overrides histology.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: meningioma-01
+        stage: Incidental
+        line: Observation
+        population: Small, asymptomatic
+        first_choice:
+          - MRI surveillance
+        alternatives:
+          - Radiosurgery if growing
+        evidence:
+          - IMPACT calculator
+        fda_dates: []
+        key_point: Stop progestogen exposure when relevant.
+      - id: meningioma-02
+        stage: Symptomatic
+        line: Local
+        population: Grade 1
+        first_choice:
+          - Resection
+        alternatives:
+          - Radiosurgery or fractionated radiotherapy
+        evidence:
+          - Simpson grade series
+        fda_dates: []
+        key_point: Observe after complete removal.
+      - id: meningioma-03
+        stage: Higher grade
+        line: Adjuvant
+        population: Grade 2–3
+        first_choice:
+          - Resection + radiotherapy
+        alternatives:
+          - Observation after complete grade 2 resection
+          - SSTR-targeted radioligand or bevacizumab at recurrence
+        evidence:
+          - RTOG 0539
+        fda_dates: []
+        key_point: Systemic therapy has limited effect.
+  - id: pcnsl
+    name: Primary CNS lymphoma
+    also_known_as:
+      - PCNSL
+      - methotrexate
+      - BTK inhibitor
+    search_terms:
+      - primary central nervous system lymphoma
+      - primary CNS lymphoma
+    overview: An aggressive B-cell lymphoma confined to the brain, eye or CSF. Curable in some patients with high-dose
+      methotrexate.
+    workup:
+      - Biopsy before steroids if possible
+      - slit-lamp examination
+      - CSF
+      - HIV
+      - whole-body PET-CT to exclude systemic disease
+    guidelines:
+      - society: EANO
+        topic: Primary CNS lymphoma
+        year: null
+      - society: NCCN
+        topic: Central Nervous System Cancers
+        year: null
+      - society: EHA
+        topic: Primary CNS lymphoma (EHA-ESMO)
+        year: 2024
+    where_guidelines_differ: The best methotrexate partner and consolidation (transplant versus others) differ by
+      center and age.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: pcnsl-01
+        stage: Newly diagnosed
+        line: Induction
+        population: Fit
+        first_choice:
+          - High-dose methotrexate-based combination (for example MATRix or R-MPV)
+        alternatives:
+          - Methotrexate-rituximab-temozolomide in older patients
+        evidence:
+          - IELSG32
+        fda_dates: []
+        key_point: Requires renal function, hydration and leucovorin rescue.
+      - id: pcnsl-02
+        stage: First remission
+        line: Consolidation
+        population: Transplant-eligible
+        first_choice:
+          - High-dose thiotepa-based chemotherapy + autologous transplant
+        alternatives:
+          - Non-myeloablative chemotherapy
+          - Reduced-dose whole-brain radiotherapy
+        evidence:
+          - IELSG43
+          - Alliance 51101
+        fda_dates: []
+        key_point: Avoid full-dose whole-brain radiotherapy in older patients.
+      - id: pcnsl-03
+        stage: Relapsed or refractory
+        line: 2nd line
+        population: After high-dose methotrexate
+        first_choice:
+          - Tirabrutinib
+        alternatives:
+          - Methotrexate rechallenge
+          - Ibrutinib
+          - Lenalidomide-rituximab
+          - CD19 CAR-T in trials
+        evidence:
+          - PROSPECT tirabrutinib
+        fda_dates:
+          - '2026-12-03'
+        key_point: Accelerated US approval; already used in Japan.

@@ -1,0 +1,607 @@
+area: metabolic_endocrine
+area_label: Metabolic and endocrine
+group: Metabolic and endocrine
+diseases:
+  - id: t2d
+    name: Type 2 diabetes
+    also_known_as:
+      - GLP-1
+      - SGLT2
+      - tirzepatide
+      - weekly insulin
+    search_terms:
+      - type 2 diabetes
+    overview: Treatment is chosen by organs at risk and weight, not only by glucose. Once-weekly basal insulins
+      reached the US market in 2026.
+    workup:
+      - HbA1c
+      - eGFR and urine albumin-creatinine ratio
+      - cardiovascular and heart failure history
+      - liver fibrosis (FIB-4)
+      - eyes and feet
+      - BMI
+    guidelines:
+      - society: ADA
+        topic: Standards of Care in Diabetes 2027
+        year: 2026
+      - society: ADA/EASD
+        topic: Management of type 2 diabetes consensus
+        year: 2026
+      - society: NICE
+        topic: Type 2 diabetes (NG28)
+        year: 2026
+      - society: KDIGO
+        topic: Diabetes in CKD
+        year: 2022
+    where_guidelines_differ: ADA/EASD put cardiorenal protection first regardless of HbA1c. NICE 2026 keeps cost-effectiveness
+      central but has moved to earlier SGLT2 inhibitor use.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: t2d-01
+        stage: Any stage
+        line: Foundation
+        population: All
+        first_choice:
+          - Nutrition, activity, weight goal, diabetes education
+        alternatives:
+          - Continuous glucose monitoring, also in many non-insulin users
+        evidence:
+          - Look AHEAD
+          - DiRECT
+        fda_dates: []
+        key_point: Remission is possible early with 10–15 kg loss.
+      - id: t2d-02
+        stage: Organ protection
+        line: 1st line
+        population: Atherosclerotic disease or high risk
+        first_choice:
+          - GLP-1 receptor agonist with proven benefit and/or SGLT2 inhibitor
+        alternatives:
+          - Tirzepatide
+        evidence:
+          - LEADER
+          - SUSTAIN-6
+          - SURPASS-CVOT
+        fda_dates: []
+        key_point: Independent of baseline HbA1c and metformin use.
+      - id: t2d-03
+        stage: Organ protection
+        line: 1st line
+        population: Heart failure
+        first_choice:
+          - SGLT2 inhibitor
+        alternatives:
+          - Incretin therapy in obese HFpEF
+        evidence:
+          - DAPA-HF
+          - EMPEROR-Preserved
+        fda_dates: []
+        key_point: Avoid pioglitazone and saxagliptin.
+      - id: t2d-04
+        stage: Organ protection
+        line: 1st line
+        population: Chronic kidney disease
+        first_choice:
+          - SGLT2 inhibitor + RAS inhibitor
+          - Semaglutide
+        alternatives:
+          - Finerenone, also in combination with an SGLT2 inhibitor
+        evidence:
+          - CREDENCE
+          - FLOW
+          - CONFIDENCE
+        fda_dates: []
+        key_point: Expected small early eGFR dip.
+      - id: t2d-05
+        stage: Weight and glucose
+        line: 1st line
+        population: Obesity
+        first_choice:
+          - Tirzepatide or semaglutide
+        alternatives:
+          - Other GLP-1 agonists
+          - Oral orforglipron
+          - Metabolic surgery
+        evidence:
+          - SURPASS-2
+          - SURMOUNT-2
+          - ACHIEVE-1
+        fda_dates: []
+        key_point: Protect muscle mass; check retinopathy when lowering glucose quickly.
+      - id: t2d-06
+        stage: Glucose lowering
+        line: Cost-sensitive
+        population: No compelling indication
+        first_choice:
+          - Metformin
+        alternatives:
+          - Sulfonylurea
+          - Pioglitazone
+          - DPP-4 inhibitor
+        evidence:
+          - UKPDS
+        fda_dates: []
+        key_point: Check B12 on long-term metformin.
+      - id: t2d-07
+        stage: Insulin
+        line: Initiation
+        population: Symptomatic hyperglycemia or incretin not enough
+        first_choice:
+          - 'Basal insulin: glargine, degludec, or once-weekly icodec or efsitora'
+        alternatives:
+          - Basal insulin + GLP-1 fixed combination
+        evidence:
+          - ONWARDS
+          - QWINT
+        fda_dates:
+          - '2026-03-26'
+          - '2026-09-23'
+        key_point: Consider antibodies and C-peptide if lean or losing weight.
+  - id: t1d
+    name: Type 1 diabetes
+    also_known_as:
+      - teplizumab
+      - automated insulin delivery
+      - islet transplantation
+    search_terms:
+      - type 1 diabetes
+    overview: 'Autoimmune loss of beta cells. The field now covers three phases: delay before symptoms, automated
+      insulin after diagnosis, and cell replacement for selected patients.'
+    workup:
+      - Islet autoantibodies (GAD, IA-2, ZnT8, IAA)
+      - C-peptide
+      - thyroid and celiac screening
+      - relatives screening
+    guidelines:
+      - society: ADA
+        topic: Standards of Care in Diabetes 2027
+        year: 2026
+      - society: EASD/ADA
+        topic: Individualising diabetes technology
+        year: 2026
+      - society: ISPAD
+        topic: Childhood and adolescent diabetes
+        year: 2024
+    where_guidelines_differ: Automated insulin delivery is the preferred approach in all. Autoantibody screening
+      programs vary by country.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: t1d-01
+        stage: Stage 2
+        line: Prevention
+        population: Two or more autoantibodies with dysglycemia
+        first_choice:
+          - Teplizumab
+        alternatives:
+          - Monitoring
+        evidence:
+          - TN-10
+        fda_dates: []
+        key_point: Delays clinical diabetes by about 2–3 years.
+      - id: t1d-02
+        stage: Stage 3
+        line: Treatment
+        population: All
+        first_choice:
+          - Automated insulin delivery with CGM
+        alternatives:
+          - Multiple daily injections with CGM
+        evidence:
+          - iDCL
+          - DCCT
+        fda_dates: []
+        key_point: Teach ketone testing and sick-day rules.
+      - id: t1d-03
+        stage: Severe hypoglycemia
+        line: Cell therapy
+        population: Recurrent despite best care
+        first_choice:
+          - Islet transplantation (donislecel in the US)
+        alternatives:
+          - Pancreas transplant
+          - Stem cell-derived islets (zimislecel) in trials
+        evidence:
+          - CIT-07
+          - FORWARD-101
+        fda_dates: []
+        key_point: Requires immunosuppression.
+      - id: t1d-04
+        stage: Emergency
+        line: DKA
+        population: Any
+        first_choice:
+          - Fluids, potassium, then intravenous insulin
+        alternatives:
+          - Subcutaneous rapid insulin in mild cases
+        evidence:
+          - ADA/EASD hyperglycemic crisis consensus
+        fda_dates: []
+        key_point: Do not start insulin if potassium is very low.
+  - id: obesity
+    name: Obesity
+    also_known_as:
+      - semaglutide
+      - tirzepatide
+      - orforglipron
+      - CagriSema
+      - bariatric surgery
+    search_terms:
+      - obesity
+    overview: A chronic relapsing disease. Drugs now approach the weight loss of surgery, and oral non-peptide options
+      arrived in 2026.
+    workup:
+      - BMI plus waist or waist-to-height ratio
+      - comorbidity staging
+      - medication review
+      - eating disorder screen
+      - endocrine or genetic causes when early or severe
+    guidelines:
+      - society: ADA
+        topic: Standards of Care in Overweight and Obesity
+        year: 2026
+      - society: ACP
+        topic: Pharmacologic treatment of obesity
+        year: 2026
+      - society: WHO
+        topic: GLP-1 therapy for obesity
+        year: 2025
+      - society: NICE
+        topic: Overweight and obesity management
+        year: 2025
+    where_guidelines_differ: ACP names semaglutide and tirzepatide as first-line drugs. WHO issued conditional support
+      with emphasis on equity and long-term evidence.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: obesity-01
+        stage: Any
+        line: Foundation
+        population: All
+        first_choice:
+          - Nutrition, activity including resistance training, sleep and behavioral support
+        alternatives:
+          - Meal replacement
+        evidence:
+          - Look AHEAD
+        fda_dates: []
+        key_point: Combine with, not before, medication when indicated.
+      - id: obesity-02
+        stage: Pharmacologic
+        line: 1st line
+        population: BMI 30 or more, or 27 or more with comorbidity
+        first_choice:
+          - Tirzepatide
+          - Semaglutide
+        alternatives:
+          - Semaglutide-cagrilintide
+          - Orforglipron (oral)
+        evidence:
+          - SURMOUNT-5
+          - STEP 1
+          - REDEFINE 1
+          - ATTAIN-1
+        fda_dates:
+          - '2026-04-01'
+          - '2026-12-17'
+        key_point: Weight returns after stopping; plan for long-term use.
+      - id: obesity-03
+        stage: Pharmacologic
+        line: Alternative
+        population: Incretins unsuitable
+        first_choice:
+          - Phentermine-topiramate
+          - Naltrexone-bupropion
+        alternatives:
+          - Orlistat
+        evidence:
+          - EQUIP
+          - COR-I
+        fda_dates: []
+        key_point: Topiramate is teratogenic.
+      - id: obesity-04
+        stage: Genetic or hypothalamic
+        line: Targeted
+        population: POMC, PCSK1, LEPR deficiency, Bardet-Biedl, acquired hypothalamic obesity
+        first_choice:
+          - Setmelanotide
+        alternatives:
+          - Incretin therapy
+        evidence:
+          - TRANSCEND setmelanotide
+        fda_dates:
+          - '2026-03-19'
+        key_point: MC4R agonist; causes skin darkening.
+      - id: obesity-05
+        stage: Surgical
+        line: Escalation
+        population: BMI 35 or more, or 30 or more with diabetes
+        first_choice:
+          - Sleeve gastrectomy or gastric bypass
+        alternatives:
+          - Endoscopic sleeve
+        evidence:
+          - STAMPEDE metabolic
+          - SOS
+        fda_dates: []
+        key_point: Lifelong micronutrient follow-up.
+  - id: thyroid-fn
+    name: Hyperthyroidism and hypothyroidism
+    also_known_as:
+      - Graves disease
+      - levothyroxine
+    search_terms:
+      - hyperthyroidism
+      - hypothyroidism
+      - Graves disease
+    overview: Common, treatable, and often overtreated. Biotin supplements can distort laboratory results.
+    workup:
+      - TSH and free T4
+      - TRAb
+      - TPO antibodies
+      - uptake scan if unclear
+      - pregnancy status
+    guidelines:
+      - society: ATA
+        topic: Hyperthyroidism; hypothyroidism; thyroid disease in pregnancy
+        year: null
+      - society: ETA
+        topic: Graves hyperthyroidism
+        year: 2018
+      - society: NICE
+        topic: Thyroid disease (NG145)
+        year: null
+    where_guidelines_differ: Europe and Asia favor long antithyroid drug courses; the US has used radioiodine more,
+      but this is declining.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: thyroid-fn-01
+        stage: Graves
+        line: 1st line
+        population: Most patients
+        first_choice:
+          - Methimazole for 12–18 months or longer
+        alternatives:
+          - Radioiodine
+          - Thyroidectomy
+        evidence:
+          - Long-term methimazole trial
+        fda_dates: []
+        key_point: Propylthiouracil in the first trimester. Warn about agranulocytosis.
+      - id: thyroid-fn-02
+        stage: Hypothyroidism
+        line: Replacement
+        population: Overt
+        first_choice:
+          - Levothyroxine
+        alternatives:
+          - Trial of T4/T3 combination in persistent symptoms
+        evidence:
+          - ATA guidance
+        fda_dates: []
+        key_point: Take away from calcium and iron.
+      - id: thyroid-fn-03
+        stage: Subclinical hypothyroidism
+        line: Selective
+        population: TSH above 10, pregnancy, or symptomatic younger adults
+        first_choice:
+          - Levothyroxine
+        alternatives:
+          - Observation, especially over 65
+        evidence:
+          - TRUST
+        fda_dates: []
+        key_point: Many normalize on repeat testing.
+      - id: thyroid-fn-04
+        stage: Thyroid storm
+        line: Emergency
+        population: Clinical diagnosis
+        first_choice:
+          - Beta-blocker, thionamide, iodine after thionamide, hydrocortisone
+        alternatives:
+          - Plasma exchange
+        evidence:
+          - ATA/JTA guidance
+        fda_dates: []
+        key_point: Treat the trigger.
+  - id: adrenal-pituitary
+    name: Adrenal and pituitary disorders
+    also_known_as:
+      - primary aldosteronism
+      - Cushing
+      - acromegaly
+      - adrenal insufficiency
+      - CAH
+    search_terms:
+      - primary aldosteronism
+      - Cushing syndrome
+      - acromegaly
+      - adrenal insufficiency
+    overview: Hormone excess or deficiency syndromes that are frequently missed. Screening for primary aldosteronism
+      has been broadened to nearly everyone with hypertension.
+    workup:
+      - Aldosterone-renin ratio
+      - late-night salivary cortisol, dexamethasone suppression, urinary cortisol
+      - IGF-1
+      - morning cortisol and ACTH test
+    guidelines:
+      - society: Endocrine Society
+        topic: Primary aldosteronism
+        year: 2025
+      - society: Endocrine Society
+        topic: Glucocorticoid-induced adrenal insufficiency (with ESE)
+        year: 2024
+      - society: Pituitary Society
+        topic: Cushing disease and acromegaly consensus
+        year: null
+    where_guidelines_differ: The 2025 guideline suggests screening all people with hypertension, a much wider reach
+      than the 2016 version.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: adrenal-pituitary-01
+        stage: Primary aldosteronism
+        line: Treatment
+        population: Unilateral
+        first_choice:
+          - Laparoscopic adrenalectomy
+        alternatives:
+          - Mineralocorticoid receptor antagonist
+        evidence:
+          - SPARTACUS
+        fda_dates: []
+        key_point: Adrenal vein sampling if surgery is considered.
+      - id: adrenal-pituitary-02
+        stage: Primary aldosteronism
+        line: Treatment
+        population: Bilateral
+        first_choice:
+          - Spironolactone or eplerenone
+        alternatives:
+          - Finerenone
+          - Aldosterone synthase inhibitors under study
+        evidence:
+          - Endocrine Society 2025
+        fda_dates: []
+        key_point: Titrate to unsuppressed renin.
+      - id: adrenal-pituitary-03
+        stage: Cushing syndrome
+        line: Treatment
+        population: Pituitary, adrenal or ectopic
+        first_choice:
+          - Surgery
+        alternatives:
+          - Osilodrostat, metyrapone, ketoconazole or pasireotide
+        evidence:
+          - LINC-3
+        fda_dates: []
+        key_point: VTE prophylaxis and infection vigilance.
+      - id: adrenal-pituitary-04
+        stage: Acromegaly
+        line: Treatment
+        population: After or instead of surgery
+        first_choice:
+          - Somatostatin receptor ligand
+          - Oral paltusotine
+        alternatives:
+          - Pegvisomant
+          - Pasireotide
+          - Radiotherapy
+        evidence:
+          - PATHFNDR-1
+          - PATHFNDR-2
+        fda_dates:
+          - '2025-09-25'
+        key_point: First once-daily oral nonpeptide option.
+      - id: adrenal-pituitary-05
+        stage: Adrenal insufficiency
+        line: Replacement
+        population: Primary or secondary
+        first_choice:
+          - Hydrocortisone, with fludrocortisone if primary
+        alternatives:
+          - Modified-release hydrocortisone
+        evidence:
+          - Endocrine Society
+        fda_dates: []
+        key_point: Stress dosing and injection kit prevent crisis.
+      - id: adrenal-pituitary-06
+        stage: Congenital adrenal hyperplasia
+        line: Treatment
+        population: Classic 21-hydroxylase deficiency
+        first_choice:
+          - Glucocorticoid + mineralocorticoid
+          - add crinecerfont to lower steroid exposure
+        alternatives:
+          - Androgen monitoring
+        evidence:
+          - CAHtalyst
+        fda_dates: []
+        key_point: CRF1 antagonist approved in 2024.
+  - id: menopause
+    name: Menopause symptoms
+    also_known_as:
+      - vasomotor symptoms
+      - hormone therapy
+      - neurokinin antagonists
+    search_terms:
+      - menopause
+      - vasomotor symptoms
+    overview: Hormone therapy remains the most effective treatment. Neurokinin antagonists provide a hormone-free
+      choice.
+    workup:
+      - Age, time since menopause, uterus status, breast cancer, VTE and cardiovascular history
+      - bleeding evaluation
+    guidelines:
+      - society: ACP
+        topic: Vasomotor symptoms of menopause
+        year: 2026
+      - society: ACOG
+        topic: Menopausal symptoms
+        year: 2026
+      - society: NICE
+        topic: Menopause (NG23)
+        year: 2026
+      - society: The Menopause Society
+        topic: Hormone therapy position statement
+        year: null
+    where_guidelines_differ: Broad agreement on benefit under age 60 or within 10 years of menopause.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: menopause-01
+        stage: Vasomotor symptoms
+        line: 1st line
+        population: No contraindication
+        first_choice:
+          - Estrogen (with progestogen if uterus present)
+        alternatives:
+          - Transdermal route if VTE risk
+        evidence:
+          - WHI
+        fda_dates: []
+        key_point: Reassess yearly.
+      - id: menopause-02
+        stage: Vasomotor symptoms
+        line: Non-hormonal
+        population: Hormone therapy unsuitable or declined
+        first_choice:
+          - SNRI or SSRI
+          - Elinzanetant
+          - Fezolinetant
+        alternatives:
+          - Gabapentin
+        evidence:
+          - OASIS
+          - SKYLIGHT
+        fda_dates:
+          - '2025-10-24'
+        key_point: Liver monitoring with fezolinetant. Avoid paroxetine with tamoxifen.
+      - id: menopause-03
+        stage: Genitourinary symptoms
+        line: Local
+        population: Vaginal dryness or dyspareunia
+        first_choice:
+          - Low-dose vaginal estrogen
+        alternatives:
+          - Moisturizers
+          - Prasterone
+          - Ospemifene
+        evidence:
+          - ACOG guidance
+        fda_dates: []
+        key_point: Minimal systemic absorption.

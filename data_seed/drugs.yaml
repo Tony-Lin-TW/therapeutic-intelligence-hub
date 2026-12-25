@@ -1,0 +1,1877 @@
+# One entry per drug. modality = <modality>.<subclass> from modalities.yaml or cell_therapy.<class>
+- name: pembrolizumab
+  target: PD-1 inhibitor
+  watch_for: 'Immune-related adverse events: colitis, pneumonitis, hepatitis, endocrine'
+  modality: antibodies.mab
+- name: nivolumab
+  target: PD-1 inhibitor
+  watch_for: Immune-related adverse events
+  modality: antibodies.mab
+- name: cemiplimab
+  target: PD-1 inhibitor
+  watch_for: Immune-related adverse events
+  modality: antibodies.mab
+- name: dostarlimab
+  target: PD-1 inhibitor
+  watch_for: Immune-related adverse events
+  modality: antibodies.mab
+- name: toripalimab
+  target: PD-1 inhibitor
+  watch_for: Immune-related adverse events
+  modality: antibodies.mab
+- name: tislelizumab
+  target: PD-1 inhibitor
+  watch_for: Immune-related adverse events
+  modality: antibodies.mab
+- name: penpulimab
+  target: PD-1 inhibitor
+  watch_for: Immune-related adverse events
+  modality: antibodies.mab
+- name: camrelizumab
+  target: PD-1 inhibitor
+  watch_for: Reactive capillary endothelial proliferation, immune-related events
+  modality: antibodies.mab
+- name: retifanlimab
+  target: PD-1 inhibitor
+  watch_for: Immune-related adverse events
+  modality: antibodies.mab
+- name: serplulimab
+  target: PD-1 inhibitor
+  watch_for: Immune-related adverse events
+  modality: antibodies.mab
+- name: atezolizumab
+  target: PD-L1 inhibitor
+  watch_for: Immune-related adverse events
+  modality: antibodies.mab
+- name: durvalumab
+  target: PD-L1 inhibitor
+  watch_for: Immune-related adverse events, pneumonitis after radiotherapy
+  modality: antibodies.mab
+- name: avelumab
+  target: PD-L1 inhibitor
+  watch_for: Infusion reactions, immune-related events
+  modality: antibodies.mab
+- name: cosibelimab
+  target: PD-L1 inhibitor
+  watch_for: Immune-related adverse events
+  modality: antibodies.mab
+- name: ipilimumab
+  target: CTLA-4 inhibitor
+  watch_for: Colitis, hypophysitis, hepatitis
+  modality: antibodies.mab
+- name: tremelimumab
+  target: CTLA-4 inhibitor
+  watch_for: Colitis, hepatitis, rash
+  modality: antibodies.mab
+- name: relatlimab
+  target: LAG-3 inhibitor
+  watch_for: Immune-related adverse events, myocarditis
+  modality: antibodies.mab
+- name: trastuzumab
+  target: HER2 antibody
+  watch_for: Cardiac dysfunction; contraindicated in pregnancy
+  modality: antibodies.mab
+- name: pertuzumab
+  target: HER2 dimerization inhibitor
+  watch_for: Diarrhea, cardiac dysfunction
+  modality: antibodies.mab
+- name: margetuximab
+  target: Fc-engineered HER2 antibody
+  watch_for: Cardiac dysfunction, infusion reactions
+  modality: antibodies.mab
+- name: bevacizumab
+  target: VEGF-A antibody
+  watch_for: Hypertension, bleeding, GI perforation, poor wound healing
+  modality: antibodies.mab
+- name: ramucirumab
+  target: VEGFR2 antibody
+  watch_for: Hypertension, bleeding
+  modality: antibodies.mab
+- name: cetuximab
+  target: EGFR antibody
+  watch_for: Acneiform rash, hypomagnesemia, infusion reactions
+  modality: antibodies.mab
+- name: panitumumab
+  target: EGFR antibody
+  watch_for: Rash, hypomagnesemia
+  modality: antibodies.mab
+- name: zolbetuximab
+  target: Claudin 18.2 antibody
+  watch_for: Severe nausea and vomiting in early cycles
+  modality: antibodies.mab
+- name: rituximab
+  target: CD20 antibody
+  watch_for: Hepatitis B reactivation, infections, infusion reactions
+  modality: antibodies.mab
+- name: obinutuzumab
+  target: CD20 antibody (glycoengineered)
+  watch_for: Infusion reactions, neutropenia, hepatitis B reactivation
+  modality: antibodies.mab
+- name: ocrelizumab
+  target: CD20 antibody
+  watch_for: Infections, infusion reactions, lower vaccine response
+  modality: antibodies.mab
+- name: ofatumumab
+  target: CD20 antibody
+  watch_for: Injection reactions, infections
+  modality: antibodies.mab
+- name: ublituximab
+  target: CD20 antibody
+  watch_for: Infusion reactions, infections
+  modality: antibodies.mab
+- name: tafasitamab
+  target: CD19 antibody
+  watch_for: Cytopenias, infections
+  modality: antibodies.mab
+- name: inebilizumab
+  target: CD19 antibody
+  watch_for: Infections, hypogammaglobulinemia
+  modality: antibodies.mab
+- name: daratumumab
+  target: CD38 antibody
+  watch_for: Infusion reactions, infections, interferes with blood typing
+  modality: antibodies.mab
+- name: isatuximab
+  target: CD38 antibody
+  watch_for: Infusion reactions, neutropenia, infections
+  modality: antibodies.mab
+- name: dinutuximab
+  target: GD2 antibody
+  watch_for: Neuropathic pain, capillary leak
+  modality: antibodies.mab
+- name: naxitamab
+  target: GD2 antibody
+  watch_for: Pain, hypertension or hypotension during infusion
+  modality: antibodies.mab
+- name: denosumab
+  target: RANKL antibody
+  watch_for: Hypocalcemia, jaw osteonecrosis, rebound fractures after stopping
+  modality: antibodies.mab
+- name: romosozumab
+  target: Sclerostin antibody
+  watch_for: Possible cardiovascular events
+  modality: antibodies.mab
+- name: burosumab
+  target: FGF23 antibody
+  watch_for: Hyperphosphatemia, injection reactions
+  modality: antibodies.mab
+- name: adalimumab
+  target: TNF inhibitor
+  watch_for: Tuberculosis and other infections, demyelination
+  modality: antibodies.mab
+- name: infliximab
+  target: TNF inhibitor
+  watch_for: Infections, infusion reactions, antidrug antibodies
+  modality: antibodies.mab
+- name: golimumab
+  target: TNF inhibitor
+  watch_for: Infections
+  modality: antibodies.mab
+- name: certolizumab
+  target: TNF inhibitor (Fab, pegylated)
+  watch_for: Infections; minimal placental transfer
+  modality: antibodies.mab
+- name: secukinumab
+  target: IL-17A inhibitor
+  watch_for: Candidiasis, IBD exacerbation
+  modality: antibodies.mab
+- name: ixekizumab
+  target: IL-17A inhibitor
+  watch_for: Injection reactions, candidiasis, IBD exacerbation
+  modality: antibodies.mab
+- name: bimekizumab
+  target: IL-17A/F inhibitor
+  watch_for: Oral candidiasis, liver enzyme rise
+  modality: antibodies.mab
+- name: guselkumab
+  target: IL-23 (p19) inhibitor
+  watch_for: Upper respiratory infection
+  modality: antibodies.mab
+- name: risankizumab
+  target: IL-23 (p19) inhibitor
+  watch_for: Upper respiratory infection
+  modality: antibodies.mab
+- name: tildrakizumab
+  target: IL-23 (p19) inhibitor
+  watch_for: Upper respiratory infection
+  modality: antibodies.mab
+- name: mirikizumab
+  target: IL-23 (p19) inhibitor
+  watch_for: Upper respiratory infection, liver enzyme rise
+  modality: antibodies.mab
+- name: ustekinumab
+  target: IL-12/23 inhibitor
+  watch_for: Infections
+  modality: antibodies.mab
+- name: vedolizumab
+  target: Alpha4beta7 integrin inhibitor (gut-selective)
+  watch_for: Nasopharyngitis, infusion reactions
+  modality: antibodies.mab
+- name: natalizumab
+  target: Alpha4 integrin inhibitor
+  watch_for: Progressive multifocal leukoencephalopathy
+  modality: antibodies.mab
+- name: tocilizumab
+  target: IL-6 receptor inhibitor
+  watch_for: Infections, GI perforation, raised lipids; masks CRP
+  modality: antibodies.mab
+- name: sarilumab
+  target: IL-6 receptor inhibitor
+  watch_for: Neutropenia, infections
+  modality: antibodies.mab
+- name: satralizumab
+  target: IL-6 receptor inhibitor
+  watch_for: Infections, neutropenia
+  modality: antibodies.mab
+- name: dupilumab
+  target: IL-4 receptor alpha inhibitor
+  watch_for: Conjunctivitis, injection reactions, eosinophilia
+  modality: antibodies.mab
+- name: tralokinumab
+  target: IL-13 inhibitor
+  watch_for: Conjunctivitis
+  modality: antibodies.mab
+- name: lebrikizumab
+  target: IL-13 inhibitor
+  watch_for: Conjunctivitis
+  modality: antibodies.mab
+- name: nemolizumab
+  target: IL-31 receptor inhibitor
+  watch_for: Headache, eczema-like reactions
+  modality: antibodies.mab
+- name: mepolizumab
+  target: IL-5 inhibitor
+  watch_for: Headache, injection reactions
+  modality: antibodies.mab
+- name: benralizumab
+  target: IL-5 receptor alpha antibody
+  watch_for: Headache, hypersensitivity
+  modality: antibodies.mab
+- name: depemokimab
+  target: Long-acting IL-5 inhibitor (every 6 months)
+  watch_for: Hypersensitivity, injection reactions
+  modality: antibodies.mab
+- name: tezepelumab
+  target: TSLP inhibitor
+  watch_for: Pharyngitis, arthralgia
+  modality: antibodies.mab
+- name: omalizumab
+  target: Anti-IgE
+  watch_for: Anaphylaxis (rare), injection reactions
+  modality: antibodies.mab
+- name: spesolimab
+  target: IL-36 receptor inhibitor
+  watch_for: Infections, infusion reactions
+  modality: antibodies.mab
+- name: belimumab
+  target: BAFF (BLyS) inhibitor
+  watch_for: Infections, mood symptoms
+  modality: antibodies.mab
+- name: ianalumab
+  target: BAFF receptor antibody, B-cell depleting
+  watch_for: Infusion reactions, infections, neutropenia
+  modality: antibodies.mab
+- name: anifrolumab
+  target: Type I interferon receptor inhibitor
+  watch_for: Herpes zoster, respiratory infections
+  modality: antibodies.mab
+- name: sibeprenlimab
+  target: APRIL inhibitor
+  watch_for: Infections, lower immunoglobulins
+  modality: antibodies.mab
+- name: canakinumab
+  target: IL-1 beta inhibitor
+  watch_for: Infections
+  modality: antibodies.mab
+- name: eculizumab
+  target: C5 complement inhibitor
+  watch_for: Meningococcal infection
+  modality: antibodies.mab
+- name: ravulizumab
+  target: C5 complement inhibitor (long-acting)
+  watch_for: Meningococcal infection
+  modality: antibodies.mab
+- name: gefurulimab
+  target: C5 complement inhibitor (self-injected)
+  watch_for: Meningococcal infection
+  modality: antibodies.mab
+- name: crovalimab
+  target: C5 complement inhibitor (SC)
+  watch_for: Meningococcal infection, immune complex reactions on switching
+  modality: antibodies.mab
+- name: narsoplimab
+  target: MASP-2 (lectin pathway) inhibitor
+  watch_for: Infections, bleeding in transplant setting
+  modality: antibodies.mab
+- name: rozanolixizumab
+  target: FcRn blocker
+  watch_for: Headache, aseptic meningitis, infections
+  modality: antibodies.mab
+- name: nipocalimab
+  target: FcRn blocker
+  watch_for: Infections, lower IgG
+  modality: antibodies.mab
+- name: evolocumab
+  target: PCSK9 antibody
+  watch_for: Injection reactions
+  modality: antibodies.mab
+- name: alirocumab
+  target: PCSK9 antibody
+  watch_for: Injection reactions
+  modality: antibodies.mab
+- name: evinacumab
+  target: ANGPTL3 antibody
+  watch_for: Nasopharyngitis; fetal toxicity
+  modality: antibodies.mab
+- name: crizanlizumab
+  target: P-selectin inhibitor
+  watch_for: Infusion reactions with pain
+  modality: antibodies.mab
+- name: emicizumab
+  target: Factor IXa x factor X bispecific antibody
+  watch_for: Thrombosis or microangiopathy with activated prothrombin complex
+  modality: antibodies.mab
+- name: concizumab
+  target: TFPI inhibitor
+  watch_for: Thrombosis
+  modality: antibodies.mab
+- name: marstacimab
+  target: TFPI inhibitor
+  watch_for: Thrombosis, injection reactions
+  modality: antibodies.mab
+- name: lanadelumab
+  target: Plasma kallikrein inhibitor
+  watch_for: Injection reactions
+  modality: antibodies.mab
+- name: garadacimab
+  target: Factor XIIa inhibitor
+  watch_for: Injection reactions
+  modality: antibodies.mab
+- name: lecanemab
+  target: Anti-amyloid antibody (protofibrils)
+  watch_for: ARIA (edema or bleeding), infusion reactions
+  modality: antibodies.mab
+- name: donanemab
+  target: Anti-amyloid antibody (plaque)
+  watch_for: ARIA, infusion reactions
+  modality: antibodies.mab
+- name: teprotumumab
+  target: IGF-1 receptor inhibitor
+  watch_for: Hearing loss, hyperglycemia, muscle cramps
+  modality: antibodies.mab
+- name: veligrotug
+  target: IGF-1 receptor inhibitor
+  watch_for: Hearing loss, hyperglycemia, muscle cramps
+  modality: antibodies.mab
+- name: teplizumab
+  target: CD3 antibody
+  watch_for: Lymphopenia, cytokine release, rash
+  modality: antibodies.mab
+- name: axatilimab
+  target: CSF-1R antibody
+  watch_for: Liver enzyme rise, infections, periorbital edema
+  modality: antibodies.mab
+- name: apitegromab
+  target: Myostatin activation inhibitor
+  watch_for: Respiratory infections, fever
+  modality: antibodies.mab
+- name: garetosmab
+  target: Activin A inhibitor
+  watch_for: Nosebleeds, abscesses, serious events under study
+  modality: antibodies.mab
+- name: nirsevimab
+  target: RSV F protein antibody (infants)
+  watch_for: Rash, injection reactions
+  modality: antibodies.mab
+- name: clesrovimab
+  target: RSV F protein antibody (infants)
+  watch_for: Rash, injection reactions
+  modality: antibodies.mab
+- name: faricimab
+  target: VEGF-A x Ang-2 bispecific antibody (intravitreal)
+  watch_for: Endophthalmitis, intraocular inflammation
+  modality: antibodies.mab
+- name: ranibizumab
+  target: VEGF-A Fab (intravitreal)
+  watch_for: Endophthalmitis, pressure rise
+  modality: antibodies.mab
+- name: trastuzumab deruxtecan
+  target: HER2 ADC, topoisomerase I payload
+  watch_for: ILD/pneumonitis, nausea, neutropenia, cardiac dysfunction
+  modality: antibodies.adc
+- name: trastuzumab emtansine
+  target: HER2 ADC, DM1 payload
+  watch_for: Thrombocytopenia, hepatotoxicity
+  modality: antibodies.adc
+- name: sacituzumab govitecan
+  target: TROP2 ADC, SN-38 payload
+  watch_for: Neutropenia, diarrhea (UGT1A1*28)
+  modality: antibodies.adc
+- name: datopotamab deruxtecan
+  target: TROP2 ADC, topoisomerase I payload
+  watch_for: Stomatitis, ocular surface events, ILD
+  modality: antibodies.adc
+- name: sacituzumab tirumotecan
+  target: TROP2 ADC, topoisomerase I payload
+  watch_for: Anemia, neutropenia, stomatitis
+  modality: antibodies.adc
+- name: enfortumab vedotin
+  target: Nectin-4 ADC, MMAE payload
+  watch_for: Skin reactions (SJS/TEN), hyperglycemia, neuropathy
+  modality: antibodies.adc
+- name: tisotumab vedotin
+  target: Tissue factor ADC, MMAE payload
+  watch_for: Ocular toxicity, neuropathy, bleeding
+  modality: antibodies.adc
+- name: mirvetuximab soravtansine
+  target: Folate receptor alpha ADC, DM4 payload
+  watch_for: Keratopathy, blurred vision, pneumonitis
+  modality: antibodies.adc
+- name: telisotuzumab vedotin
+  target: c-Met ADC, MMAE payload
+  watch_for: Neuropathy, ILD, edema
+  modality: antibodies.adc
+- name: brentuximab vedotin
+  target: CD30 ADC, MMAE payload
+  watch_for: Neuropathy, neutropenia, PML; avoid with bleomycin
+  modality: antibodies.adc
+- name: polatuzumab vedotin
+  target: CD79b ADC, MMAE payload
+  watch_for: Neuropathy, cytopenias
+  modality: antibodies.adc
+- name: loncastuximab tesirine
+  target: CD19 ADC, PBD payload
+  watch_for: Edema, effusions, photosensitivity
+  modality: antibodies.adc
+- name: inotuzumab ozogamicin
+  target: CD22 ADC, calicheamicin payload
+  watch_for: Sinusoidal obstruction syndrome
+  modality: antibodies.adc
+- name: gemtuzumab ozogamicin
+  target: CD33 ADC, calicheamicin payload
+  watch_for: Sinusoidal obstruction syndrome, bleeding
+  modality: antibodies.adc
+- name: belantamab mafodotin
+  target: BCMA ADC, MMAF payload
+  watch_for: Keratopathy, thrombocytopenia
+  modality: antibodies.adc
+- name: pivekimab sunirine
+  target: CD123 ADC, IGN payload
+  watch_for: Edema, cytopenias, sinusoidal obstruction syndrome
+  modality: antibodies.adc
+- name: disitamab vedotin
+  target: HER2 ADC, MMAE payload
+  watch_for: Neuropathy, neutropenia
+  modality: antibodies.adc
+- name: amivantamab
+  target: EGFR x MET bispecific antibody
+  watch_for: Infusion reactions, rash, paronychia, VTE with lazertinib
+  modality: antibodies.bispecific
+- name: zenocutuzumab
+  target: HER2 x HER3 bispecific antibody (NRG1 fusion)
+  watch_for: Diarrhea, infusion reactions
+  modality: antibodies.bispecific
+- name: zanidatamab
+  target: HER2 biparatopic bispecific antibody
+  watch_for: Diarrhea, infusion reactions, cardiac dysfunction
+  modality: antibodies.bispecific
+- name: ivonescimab
+  target: PD-1 x VEGF bispecific antibody
+  watch_for: Immune-related events, hypertension, proteinuria
+  modality: antibodies.bispecific
+- name: tarlatamab
+  target: DLL3 x CD3 T-cell engager
+  watch_for: Cytokine release syndrome, ICANS, taste change
+  modality: antibodies.bispecific
+- name: blinatumomab
+  target: CD19 x CD3 T-cell engager
+  watch_for: Cytokine release syndrome, neurotoxicity
+  modality: antibodies.bispecific
+- name: teclistamab
+  target: BCMA x CD3 T-cell engager
+  watch_for: Cytokine release syndrome, infections, low immunoglobulins
+  modality: antibodies.bispecific
+- name: elranatamab
+  target: BCMA x CD3 T-cell engager
+  watch_for: Cytokine release syndrome, infections
+  modality: antibodies.bispecific
+- name: linvoseltamab
+  target: BCMA x CD3 T-cell engager
+  watch_for: Cytokine release syndrome, infections
+  modality: antibodies.bispecific
+- name: talquetamab
+  target: GPRC5D x CD3 T-cell engager
+  watch_for: Cytokine release syndrome; taste, skin and nail changes
+  modality: antibodies.bispecific
+- name: epcoritamab
+  target: CD20 x CD3 T-cell engager
+  watch_for: Cytokine release syndrome, infections
+  modality: antibodies.bispecific
+- name: glofitamab
+  target: CD20 x CD3 T-cell engager
+  watch_for: Cytokine release syndrome, tumor flare
+  modality: antibodies.bispecific
+- name: mosunetuzumab
+  target: CD20 x CD3 T-cell engager
+  watch_for: Cytokine release syndrome, infections
+  modality: antibodies.bispecific
+- name: tebentafusp
+  target: gp100 x CD3 TCR bispecific (HLA-A*02:01)
+  watch_for: Cytokine release syndrome, rash, liver enzyme rise
+  modality: antibodies.bispecific
+- name: 177Lu-PSMA-617
+  target: PSMA radioligand therapy
+  watch_for: Dry mouth, cytopenias, renal effects
+  modality: antibodies.radioligand_fc
+- name: 177Lu-DOTATATE
+  target: Somatostatin receptor radioligand therapy
+  watch_for: Cytopenias, renal effects, rare myelodysplasia
+  modality: antibodies.radioligand_fc
+- name: radium-223
+  target: Alpha-emitting bone-seeking radionuclide
+  watch_for: Cytopenias, fractures without bone protection
+  modality: antibodies.radioligand_fc
+- name: efgartigimod
+  target: FcRn blocker (Fc fragment)
+  watch_for: Infections, headache
+  modality: antibodies.radioligand_fc
+- name: sotatercept
+  target: Activin signaling inhibitor (receptor-Fc fusion)
+  watch_for: Raised hemoglobin, bleeding, telangiectasia
+  modality: antibodies.radioligand_fc
+- name: luspatercept
+  target: TGF-beta superfamily ligand trap (receptor-Fc fusion)
+  watch_for: Bone pain, hypertension, thrombosis
+  modality: antibodies.radioligand_fc
+- name: aflibercept
+  target: VEGF trap (receptor-Fc fusion)
+  watch_for: Endophthalmitis (eye); hypertension (systemic)
+  modality: antibodies.radioligand_fc
+- name: atacicept
+  target: BAFF/APRIL inhibitor (TACI-Fc fusion)
+  watch_for: Infections, lower immunoglobulins, injection reactions
+  modality: antibodies.radioligand_fc
+- name: abatacept
+  target: T-cell costimulation blocker (CTLA-4-Fc)
+  watch_for: Infections
+  modality: antibodies.radioligand_fc
+- name: belatacept
+  target: T-cell costimulation blocker (CTLA-4-Fc)
+  watch_for: Post-transplant lymphoproliferative disease in EBV-negative patients
+  modality: antibodies.radioligand_fc
+- name: efanesoctocog alfa
+  target: Ultra-long half-life factor VIII (Fc-VWF-XTEN fusion)
+  watch_for: Headache; inhibitor development
+  modality: antibodies.radioligand_fc
+- name: zilurgisertib
+  target: ALK2 (ACVR1) kinase inhibitor
+  watch_for: See current label
+  modality: small_molecules.enzyme_inhibitors
+- name: osimertinib
+  target: EGFR inhibitor (3rd generation)
+  watch_for: ILD, QTc prolongation, cardiomyopathy, diarrhea
+  modality: small_molecules.enzyme_inhibitors
+- name: lazertinib
+  target: EGFR inhibitor (3rd generation)
+  watch_for: Rash, paresthesia, VTE with amivantamab
+  modality: small_molecules.enzyme_inhibitors
+- name: sunvozertinib
+  target: EGFR exon 20 inhibitor
+  watch_for: Diarrhea, rash, ILD
+  modality: small_molecules.enzyme_inhibitors
+- name: zongertinib
+  target: HER2 inhibitor (EGFR-sparing)
+  watch_for: Diarrhea, liver enzyme rise
+  modality: small_molecules.enzyme_inhibitors
+- name: sevabertinib
+  target: HER2/EGFR inhibitor
+  watch_for: Diarrhea, rash
+  modality: small_molecules.enzyme_inhibitors
+- name: tucatinib
+  target: HER2 inhibitor
+  watch_for: Diarrhea, hepatotoxicity
+  modality: small_molecules.enzyme_inhibitors
+- name: neratinib
+  target: Pan-HER inhibitor
+  watch_for: Severe diarrhea
+  modality: small_molecules.enzyme_inhibitors
+- name: lapatinib
+  target: EGFR/HER2 inhibitor
+  watch_for: Diarrhea, rash, hepatotoxicity
+  modality: small_molecules.enzyme_inhibitors
+- name: pyrotinib
+  target: Pan-HER inhibitor
+  watch_for: Diarrhea
+  modality: small_molecules.enzyme_inhibitors
+- name: alectinib
+  target: ALK inhibitor
+  watch_for: Constipation, myalgia, bradycardia
+  modality: small_molecules.enzyme_inhibitors
+- name: lorlatinib
+  target: ALK/ROS1 inhibitor (3rd generation)
+  watch_for: Hyperlipidemia, CNS effects, edema
+  modality: small_molecules.enzyme_inhibitors
+- name: brigatinib
+  target: ALK inhibitor
+  watch_for: Early pulmonary events, hypertension
+  modality: small_molecules.enzyme_inhibitors
+- name: ensartinib
+  target: ALK inhibitor
+  watch_for: Rash
+  modality: small_molecules.enzyme_inhibitors
+- name: neladalkib
+  target: ALK inhibitor (4th generation, TRK-sparing)
+  watch_for: Liver enzyme rise, constipation
+  modality: small_molecules.enzyme_inhibitors
+- name: zidesamtinib
+  target: ROS1 inhibitor (TRK-sparing)
+  watch_for: Edema, constipation, liver enzyme rise
+  modality: small_molecules.enzyme_inhibitors
+- name: crizotinib
+  target: ALK/ROS1/MET inhibitor
+  watch_for: Visual disturbance, edema
+  modality: small_molecules.enzyme_inhibitors
+- name: repotrectinib
+  target: ROS1/TRK inhibitor
+  watch_for: Dizziness, taste change, ILD
+  modality: small_molecules.enzyme_inhibitors
+- name: taletrectinib
+  target: ROS1/TRK inhibitor
+  watch_for: Liver enzyme rise, diarrhea
+  modality: small_molecules.enzyme_inhibitors
+- name: entrectinib
+  target: ROS1/TRK inhibitor
+  watch_for: Cognitive effects, heart failure, weight gain
+  modality: small_molecules.enzyme_inhibitors
+- name: larotrectinib
+  target: TRK inhibitor
+  watch_for: Dizziness, liver enzyme rise
+  modality: small_molecules.enzyme_inhibitors
+- name: selpercatinib
+  target: RET inhibitor
+  watch_for: Hypertension, liver enzyme rise, QTc prolongation
+  modality: small_molecules.enzyme_inhibitors
+- name: pralsetinib
+  target: RET inhibitor
+  watch_for: Pneumonitis, hypertension, neutropenia
+  modality: small_molecules.enzyme_inhibitors
+- name: capmatinib
+  target: MET inhibitor
+  watch_for: Peripheral edema, nausea
+  modality: small_molecules.enzyme_inhibitors
+- name: tepotinib
+  target: MET inhibitor
+  watch_for: Peripheral edema
+  modality: small_molecules.enzyme_inhibitors
+- name: savolitinib
+  target: MET inhibitor
+  watch_for: Edema, liver enzyme rise
+  modality: small_molecules.enzyme_inhibitors
+- name: sotorasib
+  target: KRAS G12C inhibitor
+  watch_for: Diarrhea, hepatotoxicity
+  modality: small_molecules.enzyme_inhibitors
+- name: adagrasib
+  target: KRAS G12C inhibitor
+  watch_for: GI effects, QTc prolongation, hepatotoxicity
+  modality: small_molecules.enzyme_inhibitors
+- name: daraxonrasib
+  target: RAS(ON) multi-selective inhibitor
+  watch_for: Rash, stomatitis, diarrhea
+  modality: small_molecules.enzyme_inhibitors
+- name: dabrafenib
+  target: BRAF inhibitor
+  watch_for: Fever, new skin cancers
+  modality: small_molecules.enzyme_inhibitors
+- name: trametinib
+  target: MEK inhibitor
+  watch_for: Cardiomyopathy, retinal effects, rash
+  modality: small_molecules.enzyme_inhibitors
+- name: encorafenib
+  target: BRAF inhibitor
+  watch_for: Skin cancers, QTc prolongation
+  modality: small_molecules.enzyme_inhibitors
+- name: binimetinib
+  target: MEK inhibitor
+  watch_for: Serous retinopathy, cardiomyopathy, CK rise
+  modality: small_molecules.enzyme_inhibitors
+- name: tovorafenib
+  target: Pan-RAF inhibitor
+  watch_for: Hair color change, bleeding, growth slowing
+  modality: small_molecules.enzyme_inhibitors
+- name: selumetinib
+  target: MEK inhibitor
+  watch_for: Cardiomyopathy, ocular effects, rash
+  modality: small_molecules.enzyme_inhibitors
+- name: mirdametinib
+  target: MEK inhibitor
+  watch_for: Rash, ocular effects, cardiomyopathy
+  modality: small_molecules.enzyme_inhibitors
+- name: avutometinib
+  target: RAF/MEK clamp
+  watch_for: Rash, ocular effects, CK rise
+  modality: small_molecules.enzyme_inhibitors
+- name: defactinib
+  target: FAK inhibitor
+  watch_for: Nausea, bilirubin rise
+  modality: small_molecules.enzyme_inhibitors
+- name: palbociclib
+  target: CDK4/6 inhibitor
+  watch_for: Neutropenia
+  modality: small_molecules.enzyme_inhibitors
+- name: ribociclib
+  target: CDK4/6 inhibitor
+  watch_for: Neutropenia, QTc prolongation, hepatotoxicity
+  modality: small_molecules.enzyme_inhibitors
+- name: abemaciclib
+  target: CDK4/6 inhibitor
+  watch_for: Diarrhea, VTE, ILD
+  modality: small_molecules.enzyme_inhibitors
+- name: alpelisib
+  target: PI3K alpha inhibitor
+  watch_for: Hyperglycemia, rash, diarrhea
+  modality: small_molecules.enzyme_inhibitors
+- name: inavolisib
+  target: PI3K alpha inhibitor and mutant degrader
+  watch_for: Hyperglycemia, stomatitis, diarrhea
+  modality: small_molecules.enzyme_inhibitors
+- name: gedatolisib
+  target: Pan-PI3K/mTOR inhibitor (IV)
+  watch_for: Stomatitis, neutropenia, rash
+  modality: small_molecules.enzyme_inhibitors
+- name: capivasertib
+  target: AKT inhibitor
+  watch_for: Diarrhea, rash, hyperglycemia
+  modality: small_molecules.enzyme_inhibitors
+- name: everolimus
+  target: mTOR inhibitor
+  watch_for: Stomatitis, pneumonitis, hyperglycemia
+  modality: small_molecules.enzyme_inhibitors
+- name: olaparib
+  target: PARP inhibitor
+  watch_for: Anemia, nausea, rare MDS/AML
+  modality: small_molecules.enzyme_inhibitors
+- name: niraparib
+  target: PARP inhibitor
+  watch_for: Thrombocytopenia, hypertension
+  modality: small_molecules.enzyme_inhibitors
+- name: talazoparib
+  target: PARP inhibitor
+  watch_for: Anemia, cytopenias
+  modality: small_molecules.enzyme_inhibitors
+- name: rucaparib
+  target: PARP inhibitor
+  watch_for: Anemia, liver enzyme rise
+  modality: small_molecules.enzyme_inhibitors
+- name: imatinib
+  target: BCR-ABL1/KIT/PDGFRA inhibitor
+  watch_for: Edema, cramps, cytopenias
+  modality: small_molecules.enzyme_inhibitors
+- name: dasatinib
+  target: BCR-ABL1/SRC inhibitor
+  watch_for: Pleural effusion, pulmonary hypertension
+  modality: small_molecules.enzyme_inhibitors
+- name: nilotinib
+  target: BCR-ABL1 inhibitor
+  watch_for: Vascular occlusion, QTc prolongation, hyperglycemia
+  modality: small_molecules.enzyme_inhibitors
+- name: bosutinib
+  target: BCR-ABL1/SRC inhibitor
+  watch_for: Diarrhea, hepatotoxicity
+  modality: small_molecules.enzyme_inhibitors
+- name: ponatinib
+  target: BCR-ABL1 inhibitor including T315I
+  watch_for: Arterial occlusion, hepatotoxicity
+  modality: small_molecules.enzyme_inhibitors
+- name: asciminib
+  target: BCR-ABL1 allosteric (STAMP) inhibitor
+  watch_for: Pancreatic enzyme rise, hypertension
+  modality: small_molecules.enzyme_inhibitors
+- name: gilteritinib
+  target: FLT3 inhibitor
+  watch_for: Differentiation syndrome, liver enzyme rise
+  modality: small_molecules.enzyme_inhibitors
+- name: quizartinib
+  target: FLT3-ITD inhibitor
+  watch_for: QTc prolongation
+  modality: small_molecules.enzyme_inhibitors
+- name: midostaurin
+  target: Multikinase/FLT3 inhibitor
+  watch_for: Nausea, pneumonitis
+  modality: small_molecules.enzyme_inhibitors
+- name: ivosidenib
+  target: IDH1 inhibitor
+  watch_for: Differentiation syndrome, QTc prolongation
+  modality: small_molecules.enzyme_inhibitors
+- name: olutasidenib
+  target: IDH1 inhibitor
+  watch_for: Hepatotoxicity, differentiation syndrome
+  modality: small_molecules.enzyme_inhibitors
+- name: enasidenib
+  target: IDH2 inhibitor
+  watch_for: Differentiation syndrome, bilirubin rise
+  modality: small_molecules.enzyme_inhibitors
+- name: vorasidenib
+  target: IDH1/2 inhibitor (brain-penetrant)
+  watch_for: Hepatotoxicity
+  modality: small_molecules.enzyme_inhibitors
+- name: ibrutinib
+  target: BTK inhibitor (covalent)
+  watch_for: Atrial fibrillation, bleeding, hypertension
+  modality: small_molecules.enzyme_inhibitors
+- name: acalabrutinib
+  target: BTK inhibitor (covalent)
+  watch_for: Headache, bleeding, infections
+  modality: small_molecules.enzyme_inhibitors
+- name: zanubrutinib
+  target: BTK inhibitor (covalent)
+  watch_for: Neutropenia, bleeding
+  modality: small_molecules.enzyme_inhibitors
+- name: pirtobrutinib
+  target: BTK inhibitor (non-covalent)
+  watch_for: Bleeding, infections, neutropenia
+  modality: small_molecules.enzyme_inhibitors
+- name: tirabrutinib
+  target: BTK inhibitor (covalent)
+  watch_for: Rash, neutropenia
+  modality: small_molecules.enzyme_inhibitors
+- name: remibrutinib
+  target: BTK inhibitor
+  watch_for: Bleeding, nasopharyngitis
+  modality: small_molecules.enzyme_inhibitors
+- name: rilzabrutinib
+  target: BTK inhibitor (reversible covalent)
+  watch_for: Diarrhea, nausea
+  modality: small_molecules.enzyme_inhibitors
+- name: ruxolitinib
+  target: JAK1/2 inhibitor
+  watch_for: Cytopenias, infections, withdrawal syndrome
+  modality: small_molecules.enzyme_inhibitors
+- name: fedratinib
+  target: JAK2 inhibitor
+  watch_for: Wernicke encephalopathy (check thiamine), GI effects
+  modality: small_molecules.enzyme_inhibitors
+- name: pacritinib
+  target: JAK2/IRAK1 inhibitor
+  watch_for: Diarrhea, bleeding
+  modality: small_molecules.enzyme_inhibitors
+- name: momelotinib
+  target: JAK1/2 and ACVR1 inhibitor
+  watch_for: Infections, thrombocytopenia
+  modality: small_molecules.enzyme_inhibitors
+- name: tofacitinib
+  target: JAK inhibitor
+  watch_for: Infections, VTE, cardiovascular events, malignancy
+  modality: small_molecules.enzyme_inhibitors
+- name: baricitinib
+  target: JAK1/2 inhibitor
+  watch_for: Infections, VTE, raised lipids
+  modality: small_molecules.enzyme_inhibitors
+- name: upadacitinib
+  target: JAK1-selective inhibitor
+  watch_for: Infections, acne, VTE, cardiovascular events
+  modality: small_molecules.enzyme_inhibitors
+- name: abrocitinib
+  target: JAK1-selective inhibitor
+  watch_for: Nausea, thrombocytopenia, infections
+  modality: small_molecules.enzyme_inhibitors
+- name: ritlecitinib
+  target: JAK3/TEC inhibitor
+  watch_for: Infections, hearing effects
+  modality: small_molecules.enzyme_inhibitors
+- name: deuruxolitinib
+  target: JAK1/2 inhibitor
+  watch_for: Infections, thrombosis
+  modality: small_molecules.enzyme_inhibitors
+- name: delgocitinib
+  target: Topical pan-JAK inhibitor
+  watch_for: Application-site reactions
+  modality: small_molecules.enzyme_inhibitors
+- name: brepocitinib
+  target: TYK2/JAK1 inhibitor
+  watch_for: Infections, CK rise
+  modality: small_molecules.enzyme_inhibitors
+- name: deucravacitinib
+  target: TYK2 allosteric inhibitor
+  watch_for: Upper respiratory infection, acne
+  modality: small_molecules.enzyme_inhibitors
+- name: sunitinib
+  target: VEGFR/KIT/PDGFR inhibitor
+  watch_for: Hypertension, hand-foot syndrome, hypothyroidism
+  modality: small_molecules.enzyme_inhibitors
+- name: sorafenib
+  target: VEGFR/RAF inhibitor
+  watch_for: Hand-foot syndrome, diarrhea, hypertension
+  modality: small_molecules.enzyme_inhibitors
+- name: lenvatinib
+  target: VEGFR/FGFR/RET inhibitor
+  watch_for: Hypertension, proteinuria, fatigue
+  modality: small_molecules.enzyme_inhibitors
+- name: cabozantinib
+  target: VEGFR/MET/AXL inhibitor
+  watch_for: Diarrhea, hand-foot syndrome, fistula
+  modality: small_molecules.enzyme_inhibitors
+- name: axitinib
+  target: VEGFR inhibitor
+  watch_for: Hypertension, diarrhea
+  modality: small_molecules.enzyme_inhibitors
+- name: pazopanib
+  target: VEGFR inhibitor
+  watch_for: Hepatotoxicity, hypertension
+  modality: small_molecules.enzyme_inhibitors
+- name: regorafenib
+  target: VEGFR/KIT multikinase inhibitor
+  watch_for: Hand-foot syndrome, hepatotoxicity
+  modality: small_molecules.enzyme_inhibitors
+- name: fruquintinib
+  target: VEGFR inhibitor (selective)
+  watch_for: Hypertension, hand-foot syndrome
+  modality: small_molecules.enzyme_inhibitors
+- name: tivozanib
+  target: VEGFR inhibitor
+  watch_for: Hypertension, dysphonia
+  modality: small_molecules.enzyme_inhibitors
+- name: vandetanib
+  target: RET/VEGFR/EGFR inhibitor
+  watch_for: QTc prolongation, diarrhea
+  modality: small_molecules.enzyme_inhibitors
+- name: ripretinib
+  target: KIT/PDGFRA switch-control inhibitor
+  watch_for: Alopecia, hand-foot syndrome
+  modality: small_molecules.enzyme_inhibitors
+- name: avapritinib
+  target: KIT/PDGFRA D842V inhibitor
+  watch_for: Cognitive effects, intracranial bleeding
+  modality: small_molecules.enzyme_inhibitors
+- name: bezuclastinib
+  target: KIT A-loop inhibitor
+  watch_for: Hair color change, liver enzyme rise
+  modality: small_molecules.enzyme_inhibitors
+- name: pimicotinib
+  target: CSF1R inhibitor
+  watch_for: CK rise, periorbital edema, rash
+  modality: small_molecules.enzyme_inhibitors
+- name: vimseltinib
+  target: CSF1R inhibitor
+  watch_for: Periorbital edema, CK rise
+  modality: small_molecules.enzyme_inhibitors
+- name: erdafitinib
+  target: FGFR inhibitor
+  watch_for: Hyperphosphatemia, serous retinopathy, nail changes
+  modality: small_molecules.enzyme_inhibitors
+- name: pemigatinib
+  target: FGFR inhibitor
+  watch_for: Hyperphosphatemia, eye toxicity
+  modality: small_molecules.enzyme_inhibitors
+- name: futibatinib
+  target: FGFR inhibitor (irreversible)
+  watch_for: Hyperphosphatemia, nail and eye toxicity
+  modality: small_molecules.enzyme_inhibitors
+- name: lirafugratinib
+  target: FGFR2-selective inhibitor
+  watch_for: Hand-foot syndrome, stomatitis, nail changes
+  modality: small_molecules.enzyme_inhibitors
+- name: nirogacestat
+  target: Gamma-secretase inhibitor
+  watch_for: Diarrhea, ovarian dysfunction
+  modality: small_molecules.enzyme_inhibitors
+- name: belumosudil
+  target: ROCK2 inhibitor
+  watch_for: Infections, liver enzyme rise
+  modality: small_molecules.enzyme_inhibitors
+- name: vismodegib
+  target: Hedgehog (SMO) inhibitor
+  watch_for: Muscle cramps, taste loss; teratogenic
+  modality: small_molecules.enzyme_inhibitors
+- name: sonidegib
+  target: Hedgehog (SMO) inhibitor
+  watch_for: Muscle symptoms, CK rise; teratogenic
+  modality: small_molecules.enzyme_inhibitors
+- name: letrozole
+  target: Aromatase inhibitor
+  watch_for: Arthralgia, bone loss
+  modality: small_molecules.enzyme_inhibitors
+- name: anastrozole
+  target: Aromatase inhibitor
+  watch_for: Arthralgia, bone loss
+  modality: small_molecules.enzyme_inhibitors
+- name: exemestane
+  target: Steroidal aromatase inactivator
+  watch_for: Arthralgia, bone loss
+  modality: small_molecules.enzyme_inhibitors
+- name: abiraterone
+  target: CYP17A1 inhibitor
+  watch_for: Hypertension, hypokalemia, liver enzyme rise
+  modality: small_molecules.enzyme_inhibitors
+- name: bortezomib
+  target: Proteasome inhibitor
+  watch_for: Neuropathy, thrombocytopenia, zoster
+  modality: small_molecules.enzyme_inhibitors
+- name: carfilzomib
+  target: Proteasome inhibitor
+  watch_for: Heart failure, hypertension, dyspnea
+  modality: small_molecules.enzyme_inhibitors
+- name: eflornithine
+  target: Ornithine decarboxylase inhibitor
+  watch_for: Hearing loss, cytopenias
+  modality: small_molecules.enzyme_inhibitors
+- name: empagliflozin
+  target: SGLT2 inhibitor
+  watch_for: Genital infection, euglycemic ketoacidosis
+  modality: small_molecules.enzyme_inhibitors
+- name: dapagliflozin
+  target: SGLT2 inhibitor
+  watch_for: Genital infection, euglycemic ketoacidosis
+  modality: small_molecules.enzyme_inhibitors
+- name: enlicitide
+  target: Oral PCSK9 inhibitor (macrocyclic peptide)
+  watch_for: GI effects; take fasting
+  modality: small_molecules.enzyme_inhibitors
+- name: bempedoic acid
+  target: ATP citrate lyase inhibitor
+  watch_for: Hyperuricemia, tendon rupture
+  modality: small_molecules.enzyme_inhibitors
+- name: rosuvastatin
+  target: HMG-CoA reductase inhibitor
+  watch_for: Myalgia, liver enzyme rise
+  modality: small_molecules.enzyme_inhibitors
+- name: atorvastatin
+  target: HMG-CoA reductase inhibitor
+  watch_for: Myalgia, liver enzyme rise
+  modality: small_molecules.enzyme_inhibitors
+- name: baxdrostat
+  target: Aldosterone synthase inhibitor
+  watch_for: Hyperkalemia, hyponatremia
+  modality: small_molecules.enzyme_inhibitors
+- name: lorundrostat
+  target: Aldosterone synthase inhibitor
+  watch_for: Hyperkalemia, hyponatremia
+  modality: small_molecules.enzyme_inhibitors
+- name: apixaban
+  target: Factor Xa inhibitor
+  watch_for: Bleeding
+  modality: small_molecules.enzyme_inhibitors
+- name: rivaroxaban
+  target: Factor Xa inhibitor
+  watch_for: Bleeding
+  modality: small_molecules.enzyme_inhibitors
+- name: asundexian
+  target: Factor XIa inhibitor
+  watch_for: Bleeding (low rate in trials)
+  modality: small_molecules.enzyme_inhibitors
+- name: sebetralstat
+  target: Oral plasma kallikrein inhibitor
+  watch_for: Headache
+  modality: small_molecules.enzyme_inhibitors
+- name: berotralstat
+  target: Oral plasma kallikrein inhibitor
+  watch_for: GI effects, QTc at high exposure
+  modality: small_molecules.enzyme_inhibitors
+- name: brensocatib
+  target: DPP1 (cathepsin C) inhibitor
+  watch_for: Hyperkeratosis, gingival events
+  modality: small_molecules.enzyme_inhibitors
+- name: nintedanib
+  target: Multikinase antifibrotic
+  watch_for: Diarrhea, liver enzyme rise
+  modality: small_molecules.enzyme_inhibitors
+- name: nerandomilast
+  target: PDE4B-preferential inhibitor
+  watch_for: Diarrhea, weight loss
+  modality: small_molecules.enzyme_inhibitors
+- name: ensifentrine
+  target: Inhaled PDE3/4 inhibitor
+  watch_for: Back pain, hypertension, mood effects
+  modality: small_molecules.enzyme_inhibitors
+- name: roflumilast
+  target: PDE4 inhibitor
+  watch_for: Diarrhea, weight loss, mood effects
+  modality: small_molecules.enzyme_inhibitors
+- name: apremilast
+  target: PDE4 inhibitor
+  watch_for: Diarrhea, nausea, mood effects
+  modality: small_molecules.enzyme_inhibitors
+- name: difamilast
+  target: Topical PDE4 inhibitor
+  watch_for: Application-site pain
+  modality: small_molecules.enzyme_inhibitors
+- name: febuxostat
+  target: Xanthine oxidase inhibitor
+  watch_for: Cardiovascular caution, liver enzyme rise
+  modality: small_molecules.enzyme_inhibitors
+- name: allopurinol
+  target: Xanthine oxidase inhibitor
+  watch_for: Hypersensitivity syndrome (HLA-B*58:01)
+  modality: small_molecules.enzyme_inhibitors
+- name: venglustat
+  target: Glucosylceramide synthase inhibitor (brain-penetrant)
+  watch_for: Diarrhea, nausea, cataract monitoring
+  modality: small_molecules.enzyme_inhibitors
+- name: eliglustat
+  target: Glucosylceramide synthase inhibitor
+  watch_for: CYP2D6 interactions, QTc prolongation
+  modality: small_molecules.enzyme_inhibitors
+- name: givinostat
+  target: HDAC inhibitor
+  watch_for: Diarrhea, thrombocytopenia, raised triglycerides
+  modality: small_molecules.enzyme_inhibitors
+- name: nirmatrelvir
+  target: SARS-CoV-2 main protease inhibitor (with ritonavir)
+  watch_for: Drug interactions, taste change
+  modality: small_molecules.enzyme_inhibitors
+- name: ensitrelvir
+  target: SARS-CoV-2 main protease inhibitor
+  watch_for: CYP3A interactions; avoid in pregnancy
+  modality: small_molecules.enzyme_inhibitors
+- name: baloxavir
+  target: Influenza cap-dependent endonuclease inhibitor
+  watch_for: Diarrhea; avoid with dairy or antacids
+  modality: small_molecules.enzyme_inhibitors
+- name: oseltamivir
+  target: Neuraminidase inhibitor
+  watch_for: Nausea
+  modality: small_molecules.enzyme_inhibitors
+- name: bictegravir
+  target: HIV integrase inhibitor
+  watch_for: Weight gain, headache
+  modality: small_molecules.enzyme_inhibitors
+- name: dolutegravir
+  target: HIV integrase inhibitor
+  watch_for: Insomnia, weight gain
+  modality: small_molecules.enzyme_inhibitors
+- name: cabotegravir
+  target: HIV integrase inhibitor (long-acting injectable)
+  watch_for: Injection reactions
+  modality: small_molecules.enzyme_inhibitors
+- name: pritelivir
+  target: HSV helicase-primase inhibitor
+  watch_for: Headache, GI effects
+  modality: small_molecules.enzyme_inhibitors
+- name: letermovir
+  target: CMV terminase inhibitor
+  watch_for: Nausea, drug interactions
+  modality: small_molecules.enzyme_inhibitors
+- name: maribavir
+  target: CMV UL97 kinase inhibitor
+  watch_for: Taste change
+  modality: small_molecules.enzyme_inhibitors
+- name: iptacopan
+  target: Oral complement factor B inhibitor
+  watch_for: Encapsulated bacterial infection, raised lipids
+  modality: small_molecules.enzyme_inhibitors
+- name: danicopan
+  target: Oral complement factor D inhibitor
+  watch_for: Encapsulated bacterial infection
+  modality: small_molecules.enzyme_inhibitors
+- name: linerixibat
+  target: IBAT inhibitor
+  watch_for: Diarrhea, abdominal pain
+  modality: small_molecules.enzyme_inhibitors
+- name: osilodrostat
+  target: 11-beta-hydroxylase inhibitor
+  watch_for: Adrenal insufficiency, QTc prolongation
+  modality: small_molecules.enzyme_inhibitors
+- name: donepezil
+  target: Acetylcholinesterase inhibitor
+  watch_for: Bradycardia, GI effects
+  modality: small_molecules.enzyme_inhibitors
+- name: tamoxifen
+  target: Selective estrogen receptor modulator
+  watch_for: VTE, endometrial cancer, hot flashes
+  modality: small_molecules.receptor_modulators
+- name: fulvestrant
+  target: Selective estrogen receptor degrader (IM)
+  watch_for: Injection-site pain
+  modality: small_molecules.receptor_modulators
+- name: elacestrant
+  target: Oral SERD
+  watch_for: Nausea, raised lipids
+  modality: small_molecules.receptor_modulators
+- name: imlunestrant
+  target: Oral SERD
+  watch_for: Diarrhea, fatigue
+  modality: small_molecules.receptor_modulators
+- name: camizestrant
+  target: Oral SERD
+  watch_for: Bradycardia, visual effects
+  modality: small_molecules.receptor_modulators
+- name: giredestrant
+  target: Oral SERD
+  watch_for: Bradycardia, arthralgia
+  modality: small_molecules.receptor_modulators
+- name: enzalutamide
+  target: Androgen receptor inhibitor
+  watch_for: Fatigue, falls, seizures
+  modality: small_molecules.receptor_modulators
+- name: apalutamide
+  target: Androgen receptor inhibitor
+  watch_for: Rash, fractures, hypothyroidism
+  modality: small_molecules.receptor_modulators
+- name: darolutamide
+  target: Androgen receptor inhibitor
+  watch_for: Fatigue; low CNS penetration
+  modality: small_molecules.receptor_modulators
+- name: relacorilant
+  target: Selective glucocorticoid receptor antagonist
+  watch_for: Neutropenia, adrenal insufficiency risk
+  modality: small_molecules.receptor_modulators
+- name: spironolactone
+  target: Mineralocorticoid receptor antagonist (steroidal)
+  watch_for: Hyperkalemia, gynecomastia
+  modality: small_molecules.receptor_modulators
+- name: finerenone
+  target: Mineralocorticoid receptor antagonist (non-steroidal)
+  watch_for: Hyperkalemia
+  modality: small_molecules.receptor_modulators
+- name: sparsentan
+  target: Dual endothelin and angiotensin receptor antagonist
+  watch_for: Hypotension, hepatotoxicity; teratogenic
+  modality: small_molecules.receptor_modulators
+- name: atrasentan
+  target: Endothelin A receptor antagonist
+  watch_for: Fluid retention, anemia; teratogenic
+  modality: small_molecules.receptor_modulators
+- name: sacubitril-valsartan
+  target: ARNI (neprilysin inhibitor + ARB)
+  watch_for: Hypotension, hyperkalemia, angioedema
+  modality: small_molecules.receptor_modulators
+- name: resmetirom
+  target: Thyroid hormone receptor beta agonist (liver)
+  watch_for: Diarrhea, nausea
+  modality: small_molecules.receptor_modulators
+- name: seladelpar
+  target: PPAR delta agonist
+  watch_for: Headache, fracture monitoring
+  modality: small_molecules.receptor_modulators
+- name: elafibranor
+  target: PPAR alpha/delta agonist
+  watch_for: Weight gain, muscle injury
+  modality: small_molecules.receptor_modulators
+- name: orforglipron
+  target: Oral non-peptide GLP-1 receptor agonist
+  watch_for: GI effects, pulse rise
+  modality: small_molecules.receptor_modulators
+- name: rimegepant
+  target: CGRP receptor antagonist
+  watch_for: Nausea
+  modality: small_molecules.receptor_modulators
+- name: atogepant
+  target: CGRP receptor antagonist (preventive)
+  watch_for: Constipation, nausea
+  modality: small_molecules.receptor_modulators
+- name: elinzanetant
+  target: Neurokinin 1/3 receptor antagonist
+  watch_for: Somnolence, headache
+  modality: small_molecules.receptor_modulators
+- name: fezolinetant
+  target: Neurokinin 3 receptor antagonist
+  watch_for: Hepatotoxicity
+  modality: small_molecules.receptor_modulators
+- name: oveporexton
+  target: Orexin 2 receptor agonist
+  watch_for: Insomnia, urinary urgency
+  modality: small_molecules.receptor_modulators
+- name: tavapadon
+  target: Dopamine D1/D5 partial agonist
+  watch_for: Nausea, headache, dizziness
+  modality: small_molecules.receptor_modulators
+- name: xanomeline-trospium
+  target: M1/M4 muscarinic agonist with peripheral blocker
+  watch_for: Nausea, raised heart rate, urinary retention
+  modality: small_molecules.receptor_modulators
+- name: milsaperidone
+  target: D2/5-HT2A antagonist
+  watch_for: Orthostatic hypotension, QTc prolongation
+  modality: small_molecules.receptor_modulators
+- name: brexpiprazole
+  target: D2 partial agonist
+  watch_for: Akathisia, weight gain
+  modality: small_molecules.receptor_modulators
+- name: clozapine
+  target: Multireceptor antipsychotic
+  watch_for: Neutropenia, myocarditis, constipation, seizures
+  modality: small_molecules.receptor_modulators
+- name: paltusotine
+  target: Oral somatostatin receptor 2 agonist
+  watch_for: Diarrhea, gallstones
+  modality: small_molecules.receptor_modulators
+- name: crinecerfont
+  target: CRF1 receptor antagonist
+  watch_for: Fatigue, adrenal insufficiency risk
+  modality: small_molecules.receptor_modulators
+- name: avacopan
+  target: C5a receptor antagonist
+  watch_for: Hepatotoxicity
+  modality: small_molecules.receptor_modulators
+- name: ozanimod
+  target: S1P receptor modulator
+  watch_for: Bradycardia at start, infections, macular edema
+  modality: small_molecules.receptor_modulators
+- name: etrasimod
+  target: S1P receptor modulator
+  watch_for: Bradycardia at start, infections, macular edema
+  modality: small_molecules.receptor_modulators
+- name: siponimod
+  target: S1P receptor modulator
+  watch_for: Bradycardia at start, infections
+  modality: small_molecules.receptor_modulators
+- name: eltrombopag
+  target: TPO receptor agonist
+  watch_for: Hepatotoxicity, thrombosis
+  modality: small_molecules.receptor_modulators
+- name: tolvaptan
+  target: Vasopressin V2 receptor antagonist
+  watch_for: Hepatotoxicity, polyuria
+  modality: small_molecules.receptor_modulators
+- name: ticagrelor
+  target: P2Y12 inhibitor (reversible)
+  watch_for: Bleeding, dyspnea
+  modality: small_molecules.receptor_modulators
+- name: clopidogrel
+  target: P2Y12 inhibitor
+  watch_for: Bleeding; CYP2C19 variation
+  modality: small_molecules.receptor_modulators
+- name: icotrokinra
+  target: Oral IL-23 receptor antagonist peptide
+  watch_for: Upper respiratory infection
+  modality: small_molecules.receptor_modulators
+- name: tiratricol
+  target: Thyroid hormone analog (TRIAC)
+  watch_for: Signs of thyrotoxicosis at start
+  modality: small_molecules.receptor_modulators
+- name: suzetrigine
+  target: NaV1.8 sodium channel blocker
+  watch_for: Itch, CK rise; CYP3A interactions
+  modality: small_molecules.channel_transporter_modulators
+- name: elexacaftor-tezacaftor-ivacaftor
+  target: CFTR modulator
+  watch_for: Liver injury, rash, mood changes
+  modality: small_molecules.channel_transporter_modulators
+- name: vanzacaftor-tezacaftor-deutivacaftor
+  target: CFTR modulator (once daily)
+  watch_for: Liver injury, rash
+  modality: small_molecules.channel_transporter_modulators
+- name: mavacamten
+  target: Cardiac myosin inhibitor
+  watch_for: Systolic heart failure; CYP interactions
+  modality: small_molecules.channel_transporter_modulators
+- name: aficamten
+  target: Cardiac myosin inhibitor
+  watch_for: Systolic heart failure
+  modality: small_molecules.channel_transporter_modulators
+- name: ivabradine
+  target: If channel inhibitor
+  watch_for: Bradycardia, visual phosphenes
+  modality: small_molecules.channel_transporter_modulators
+- name: vericiguat
+  target: Soluble guanylate cyclase stimulator
+  watch_for: Hypotension, anemia
+  modality: small_molecules.channel_transporter_modulators
+- name: lamotrigine
+  target: Sodium channel blocker (antiseizure)
+  watch_for: Severe rash with fast titration
+  modality: small_molecules.channel_transporter_modulators
+- name: levetiracetam
+  target: SV2A modulator (antiseizure)
+  watch_for: Irritability, somnolence
+  modality: small_molecules.channel_transporter_modulators
+- name: cenobamate
+  target: Sodium channel blocker and GABA-A modulator
+  watch_for: DRESS with fast titration
+  modality: small_molecules.channel_transporter_modulators
+- name: acoltremon
+  target: TRPM8 agonist (eye drop)
+  watch_for: Instillation-site stinging
+  modality: small_molecules.channel_transporter_modulators
+- name: vonoprazan
+  target: Potassium-competitive acid blocker
+  watch_for: Diarrhea; C. difficile risk
+  modality: small_molecules.channel_transporter_modulators
+- name: tafamidis
+  target: Transthyretin stabilizer
+  watch_for: Well tolerated
+  modality: small_molecules.channel_transporter_modulators
+- name: acoramidis
+  target: Transthyretin stabilizer
+  watch_for: Mild GI effects
+  modality: small_molecules.channel_transporter_modulators
+- name: mitapivat
+  target: Pyruvate kinase activator
+  watch_for: Hepatocellular injury in thalassemia, insomnia
+  modality: small_molecules.channel_transporter_modulators
+- name: venetoclax
+  target: BCL2 inhibitor
+  watch_for: Tumor lysis syndrome, neutropenia
+  modality: small_molecules.ppi_inhibitors
+- name: sonrotoclax
+  target: BCL2 inhibitor (next generation)
+  watch_for: Tumor lysis syndrome, neutropenia
+  modality: small_molecules.ppi_inhibitors
+- name: revumenib
+  target: Menin inhibitor
+  watch_for: Differentiation syndrome, QTc prolongation
+  modality: small_molecules.ppi_inhibitors
+- name: ziftomenib
+  target: Menin inhibitor
+  watch_for: Differentiation syndrome, itch
+  modality: small_molecules.ppi_inhibitors
+- name: belzutifan
+  target: HIF-2 alpha inhibitor
+  watch_for: Anemia, hypoxia; teratogenic
+  modality: small_molecules.ppi_inhibitors
+- name: lifitegrast
+  target: LFA-1/ICAM-1 antagonist (eye drop)
+  watch_for: Taste change, eye irritation
+  modality: small_molecules.ppi_inhibitors
+- name: vepdegestrant
+  target: PROTAC estrogen receptor degrader
+  watch_for: QTc prolongation, liver enzyme rise
+  modality: small_molecules.protein_degraders
+- name: lenalidomide
+  target: Cereblon modulator (IMiD)
+  watch_for: VTE, cytopenias, second cancers; teratogenic
+  modality: small_molecules.protein_degraders
+- name: pomalidomide
+  target: Cereblon modulator (IMiD)
+  watch_for: Neutropenia, VTE; teratogenic
+  modality: small_molecules.protein_degraders
+- name: iberdomide
+  target: Cereblon E3 ligase modulator (CELMoD)
+  watch_for: Neutropenia, infections; teratogenic
+  modality: small_molecules.protein_degraders
+- name: arsenic trioxide
+  target: PML-RARA degrader
+  watch_for: Differentiation syndrome, QTc prolongation
+  modality: small_molecules.protein_degraders
+- name: risdiplam
+  target: SMN2 splicing modifier (oral small molecule)
+  watch_for: Diarrhea, rash
+  modality: small_molecules.nucleic_acid_acting
+- name: carboplatin
+  target: Platinum DNA crosslinker
+  watch_for: Thrombocytopenia, hypersensitivity
+  modality: small_molecules.nucleic_acid_acting
+- name: cisplatin
+  target: Platinum DNA crosslinker
+  watch_for: Nephrotoxicity, ototoxicity, nausea
+  modality: small_molecules.nucleic_acid_acting
+- name: oxaliplatin
+  target: Platinum DNA crosslinker
+  watch_for: Neuropathy
+  modality: small_molecules.nucleic_acid_acting
+- name: gemcitabine
+  target: Nucleoside analog
+  watch_for: Cytopenias
+  modality: small_molecules.nucleic_acid_acting
+- name: pemetrexed
+  target: Antifolate
+  watch_for: Cytopenias; needs folate and B12
+  modality: small_molecules.nucleic_acid_acting
+- name: capecitabine
+  target: Fluoropyrimidine
+  watch_for: Hand-foot syndrome, diarrhea; DPYD testing
+  modality: small_molecules.nucleic_acid_acting
+- name: trifluridine-tipiracil
+  target: Nucleoside analog
+  watch_for: Neutropenia
+  modality: small_molecules.nucleic_acid_acting
+- name: docetaxel
+  target: Microtubule stabilizer
+  watch_for: Neutropenia, edema, neuropathy
+  modality: small_molecules.nucleic_acid_acting
+- name: paclitaxel
+  target: Microtubule stabilizer
+  watch_for: Neuropathy, hypersensitivity
+  modality: small_molecules.nucleic_acid_acting
+- name: eribulin
+  target: Microtubule inhibitor
+  watch_for: Neutropenia, neuropathy
+  modality: small_molecules.nucleic_acid_acting
+- name: trabectedin
+  target: DNA minor groove binder
+  watch_for: Hepatotoxicity, rhabdomyolysis
+  modality: small_molecules.nucleic_acid_acting
+- name: lurbinectedin
+  target: Transcription inhibitor
+  watch_for: Cytopenias, hepatotoxicity
+  modality: small_molecules.nucleic_acid_acting
+- name: temozolomide
+  target: DNA alkylator
+  watch_for: Thrombocytopenia, lymphopenia
+  modality: small_molecules.nucleic_acid_acting
+- name: azacitidine
+  target: Hypomethylating agent
+  watch_for: Cytopenias
+  modality: small_molecules.nucleic_acid_acting
+- name: imetelstat
+  target: Telomerase inhibitor
+  watch_for: Thrombocytopenia, neutropenia
+  modality: small_molecules.nucleic_acid_acting
+- name: methotrexate
+  target: Antifolate
+  watch_for: Hepatotoxicity, cytopenias, pneumonitis; teratogenic
+  modality: small_molecules.nucleic_acid_acting
+- name: hydroxyurea
+  target: Ribonucleotide reductase inhibitor
+  watch_for: Cytopenias, skin ulcers
+  modality: small_molecules.nucleic_acid_acting
+- name: gepotidacin
+  target: Bacterial topoisomerase inhibitor (triazaacenaphthylene)
+  watch_for: Diarrhea, QTc, cholinergic effects
+  modality: small_molecules.nucleic_acid_acting
+- name: zoliflodacin
+  target: Bacterial topoisomerase inhibitor (spiropyrimidinetrione)
+  watch_for: Headache, neutropenia
+  modality: small_molecules.nucleic_acid_acting
+- name: tenofovir alafenamide
+  target: Nucleotide reverse transcriptase inhibitor
+  watch_for: Weight and lipid changes
+  modality: small_molecules.nucleic_acid_acting
+- name: lenacapavir
+  target: HIV capsid inhibitor
+  watch_for: Injection-site nodules
+  modality: small_molecules.nucleic_acid_acting
+- name: inclisiran
+  target: siRNA against PCSK9
+  watch_for: Injection reactions
+  modality: gene_therapy.oligonucleotides
+- name: olezarsen
+  target: Antisense against APOC3
+  watch_for: Injection reactions, arthralgia
+  modality: gene_therapy.oligonucleotides
+- name: plozasiran
+  target: siRNA against APOC3
+  watch_for: Hyperglycemia, headache
+  modality: gene_therapy.oligonucleotides
+- name: donidalorsen
+  target: Antisense against prekallikrein
+  watch_for: Injection reactions
+  modality: gene_therapy.oligonucleotides
+- name: fitusiran
+  target: siRNA against antithrombin
+  watch_for: Thrombosis, gallbladder events, hepatotoxicity
+  modality: gene_therapy.oligonucleotides
+- name: cemdisiran
+  target: siRNA against complement C5
+  watch_for: Meningococcal infection
+  modality: gene_therapy.oligonucleotides
+- name: bepirovirsen
+  target: Antisense against hepatitis B RNAs
+  watch_for: Injection reactions, ALT flares
+  modality: gene_therapy.oligonucleotides
+- name: vutrisiran
+  target: siRNA against transthyretin
+  watch_for: Low vitamin A
+  modality: gene_therapy.oligonucleotides
+- name: patisiran
+  target: siRNA against transthyretin
+  watch_for: Infusion reactions, low vitamin A
+  modality: gene_therapy.oligonucleotides
+- name: eplontersen
+  target: Antisense against transthyretin
+  watch_for: Low vitamin A
+  modality: gene_therapy.oligonucleotides
+- name: nusinersen
+  target: Antisense SMN2 splicing modifier
+  watch_for: Lumbar puncture effects, thrombocytopenia
+  modality: gene_therapy.oligonucleotides
+- name: tofersen
+  target: Antisense against SOD1
+  watch_for: Myelitis, raised intracranial pressure
+  modality: gene_therapy.oligonucleotides
+- name: zilganersen
+  target: Antisense against GFAP
+  watch_for: Lumbar puncture effects
+  modality: gene_therapy.oligonucleotides
+- name: eteplirsen
+  target: Exon 51 skipping oligonucleotide
+  watch_for: Hypersensitivity
+  modality: gene_therapy.oligonucleotides
+- name: avacincaptad pegol
+  target: Complement C5 aptamer (intravitreal)
+  watch_for: New exudative macular degeneration
+  modality: gene_therapy.oligonucleotides
+- name: pegcetacoplan
+  target: Complement C3 inhibitor (pegylated peptide)
+  watch_for: Encapsulated bacterial infection; new exudation in the eye
+  modality: proteins_peptides.peptide_hormone
+- name: semaglutide
+  target: GLP-1 receptor agonist
+  watch_for: GI effects, gallbladder disease, retinopathy worsening
+  modality: proteins_peptides.peptide_hormone
+- name: tirzepatide
+  target: GIP/GLP-1 receptor agonist
+  watch_for: GI effects, gallbladder disease
+  modality: proteins_peptides.peptide_hormone
+- name: liraglutide
+  target: GLP-1 receptor agonist
+  watch_for: GI effects
+  modality: proteins_peptides.peptide_hormone
+- name: semaglutide-cagrilintide
+  target: GLP-1 + amylin receptor agonists
+  watch_for: GI effects
+  modality: proteins_peptides.peptide_hormone
+- name: insulin icodec
+  target: Once-weekly basal insulin
+  watch_for: Hypoglycemia
+  modality: proteins_peptides.peptide_hormone
+- name: insulin efsitora
+  target: Once-weekly basal insulin (Fc fusion)
+  watch_for: Hypoglycemia
+  modality: proteins_peptides.peptide_hormone
+- name: setmelanotide
+  target: MC4 receptor agonist
+  watch_for: Skin darkening, spontaneous erections
+  modality: proteins_peptides.peptide_hormone
+- name: teriparatide
+  target: PTH receptor agonist
+  watch_for: Hypercalcemia, dizziness
+  modality: proteins_peptides.peptide_hormone
+- name: abaloparatide
+  target: PTHrP analog
+  watch_for: Hypercalciuria, palpitations
+  modality: proteins_peptides.peptide_hormone
+- name: octreotide
+  target: Somatostatin analog
+  watch_for: Gallstones, diarrhea
+  modality: proteins_peptides.peptide_hormone
+- name: lanreotide
+  target: Somatostatin analog
+  watch_for: Gallstones, diarrhea
+  modality: proteins_peptides.peptide_hormone
+- name: vosoritide
+  target: C-type natriuretic peptide analog
+  watch_for: Injection reactions, transient low blood pressure
+  modality: proteins_peptides.peptide_hormone
+- name: navepegritide
+  target: Weekly C-type natriuretic peptide prodrug
+  watch_for: Injection reactions
+  modality: proteins_peptides.peptide_hormone
+- name: rusfertide
+  target: Hepcidin mimetic
+  watch_for: Injection reactions, anemia
+  modality: proteins_peptides.peptide_hormone
+- name: linaclotide
+  target: Guanylate cyclase C agonist
+  watch_for: Diarrhea
+  modality: proteins_peptides.peptide_hormone
+- name: bulevirtide
+  target: HBV/HDV entry inhibitor (NTCP)
+  watch_for: Raised bile acids, injection reactions
+  modality: proteins_peptides.peptide_hormone
+- name: zilucoplan
+  target: C5 inhibitor peptide
+  watch_for: Meningococcal infection, injection reactions
+  modality: proteins_peptides.peptide_hormone
+- name: terlipressin
+  target: Vasopressin analog
+  watch_for: Respiratory failure, ischemia
+  modality: proteins_peptides.peptide_hormone
+- name: icatibant
+  target: Bradykinin B2 receptor antagonist
+  watch_for: Injection reactions
+  modality: proteins_peptides.peptide_hormone
+- name: tividenofusp alfa
+  target: Brain-penetrant iduronate-2-sulfatase
+  watch_for: Infusion reactions, anemia
+  modality: proteins_peptides.enzyme_replacement
+- name: imiglucerase
+  target: Glucocerebrosidase replacement
+  watch_for: Hypersensitivity
+  modality: proteins_peptides.enzyme_replacement
+- name: pegzilarginase
+  target: Arginase 1 enzyme
+  watch_for: Hypersensitivity
+  modality: proteins_peptides.enzyme_replacement
+- name: pegloticase
+  target: Uricase
+  watch_for: Infusion reactions; G6PD testing
+  modality: proteins_peptides.enzyme_replacement
+- name: pegvaliase
+  target: Phenylalanine ammonia lyase
+  watch_for: Anaphylaxis
+  modality: proteins_peptides.enzyme_replacement
+- name: tenecteplase
+  target: Plasminogen activator
+  watch_for: Bleeding
+  modality: proteins_peptides.enzyme_replacement
+- name: alteplase
+  target: Plasminogen activator
+  watch_for: Bleeding, angioedema
+  modality: proteins_peptides.enzyme_replacement
+- name: nogapendekin alfa inbakicept
+  target: IL-15 receptor agonist (intravesical)
+  watch_for: Dysuria, hematuria
+  modality: proteins_peptides.fusion_cytokine
+- name: tagraxofusp
+  target: CD123-directed fusion toxin
+  watch_for: Capillary leak syndrome, hepatotoxicity
+  modality: proteins_peptides.fusion_cytokine
+- name: ropeginterferon alfa-2b
+  target: Interferon alfa
+  watch_for: Flu-like symptoms, depression, autoimmunity
+  modality: proteins_peptides.fusion_cytokine
+- name: lerodalcibep
+  target: PCSK9-binding fusion protein
+  watch_for: Injection reactions
+  modality: proteins_peptides.fusion_cytokine
+- name: erythropoiesis-stimulating agent
+  target: Erythropoietin receptor agonist
+  watch_for: Thrombosis, hypertension
+  modality: proteins_peptides.fusion_cytokine
+- name: onasemnogene abeparvovec
+  target: AAV9 SMN1 gene replacement
+  watch_for: Acute liver injury, thrombocytopenia, microangiopathy
+  modality: gene_therapy.in_vivo_aav
+- name: voretigene neparvovec
+  target: AAV2 RPE65 (subretinal)
+  watch_for: Eye inflammation, chorioretinal atrophy
+  modality: gene_therapy.in_vivo_aav
+- name: etranacogene dezaparvovec
+  target: AAV5 factor IX Padua
+  watch_for: Liver enzyme rise, infusion reactions
+  modality: gene_therapy.in_vivo_aav
+- name: valoctocogene roxaparvovec
+  target: AAV5 factor VIII
+  watch_for: Liver enzyme rise, declining expression
+  modality: gene_therapy.in_vivo_aav
+- name: delandistrogene moxeparvovec
+  target: AAVrh74 micro-dystrophin
+  watch_for: Acute liver failure, myocarditis, myositis
+  modality: gene_therapy.in_vivo_aav
+- name: eladocagene exuparvovec
+  target: AAV2 AADC (intraputaminal)
+  watch_for: Dyskinesia, procedure risk
+  modality: gene_therapy.in_vivo_aav
+- name: lunsotogene parvec
+  target: Dual AAV OTOF (intracochlear)
+  watch_for: Procedure-related vestibular effects
+  modality: gene_therapy.in_vivo_aav
+- name: rebisufligene etisparvovec
+  target: AAV9 SGSH
+  watch_for: Liver enzyme rise
+  modality: gene_therapy.in_vivo_aav
+- name: pariglasgene brecaparvovec
+  target: AAV8 G6PC
+  watch_for: Liver enzyme rise
+  modality: gene_therapy.in_vivo_aav
+- name: betibeglogene autotemcel
+  target: Lentiviral beta-globin HSC therapy
+  watch_for: Busulfan toxicity, delayed platelets
+  modality: gene_therapy.ex_vivo_lv
+- name: lovotibeglogene autotemcel
+  target: Lentiviral anti-sickling globin HSC therapy
+  watch_for: Hematologic malignancy (boxed warning)
+  modality: gene_therapy.ex_vivo_lv
+- name: elivaldogene autotemcel
+  target: Lentiviral ABCD1 HSC therapy
+  watch_for: Hematologic malignancy (boxed warning)
+  modality: gene_therapy.ex_vivo_lv
+- name: atidarsagene autotemcel
+  target: Lentiviral ARSA HSC therapy
+  watch_for: Busulfan toxicity, encephalitis
+  modality: gene_therapy.ex_vivo_lv
+- name: etuvetidigene autotemcel
+  target: Lentiviral WAS HSC therapy
+  watch_for: Conditioning toxicity
+  modality: gene_therapy.ex_vivo_lv
+- name: marnetegragene autotemcel
+  target: Lentiviral ITGB2 HSC therapy
+  watch_for: Conditioning toxicity
+  modality: gene_therapy.ex_vivo_lv
+- name: prademagene zamikeracel
+  target: Gene-corrected autologous keratinocyte sheets (COL7A1)
+  watch_for: Procedure pain, itch
+  modality: gene_therapy.ex_vivo_lv
+- name: exagamglogene autotemcel
+  target: CRISPR-Cas9 BCL11A enhancer editing of HSCs
+  watch_for: Busulfan toxicity, delayed platelets
+  modality: gene_therapy.gene_editing
+- name: nadofaragene firadenovec
+  target: Adenoviral interferon alfa-2b (intravesical)
+  watch_for: Bladder spasm, urgency
+  modality: gene_therapy.local_vectors
+- name: beremagene geperpavec
+  target: HSV-1 COL7A1 topical gel
+  watch_for: Itch, chills
+  modality: gene_therapy.local_vectors
+- name: talimogene laherparepvec
+  target: Oncolytic HSV-1 with GM-CSF
+  watch_for: Flu-like symptoms, herpetic infection
+  modality: gene_therapy.local_vectors
+- name: vusolimogene oderparepvec
+  target: Oncolytic HSV-1 with GM-CSF and GALV-GP R-
+  watch_for: Fever, chills, injection-site reactions
+  modality: gene_therapy.local_vectors
+- name: zopapogene imadenovec
+  target: Gorilla adenovirus HPV 6/11 immunotherapy
+  watch_for: Injection reactions, fatigue
+  modality: gene_therapy.local_vectors
+- name: axicabtagene ciloleucel
+  target: CD19 CAR-T (CD28)
+  watch_for: Cytokine release syndrome, ICANS, cytopenias
+  modality: cell_therapy.immune_cells
+- name: lisocabtagene maraleucel
+  target: CD19 CAR-T (4-1BB, defined CD4:CD8)
+  watch_for: Cytokine release syndrome, ICANS, cytopenias
+  modality: cell_therapy.immune_cells
+- name: tisagenlecleucel
+  target: CD19 CAR-T (4-1BB)
+  watch_for: Cytokine release syndrome, infections
+  modality: cell_therapy.immune_cells
+- name: brexucabtagene autoleucel
+  target: CD19 CAR-T (CD28)
+  watch_for: Cytokine release syndrome, ICANS
+  modality: cell_therapy.immune_cells
+- name: obecabtagene autoleucel
+  target: CD19 CAR-T (fast off-rate binder)
+  watch_for: Cytokine release syndrome, cytopenias
+  modality: cell_therapy.immune_cells
+- name: idecabtagene vicleucel
+  target: BCMA CAR-T
+  watch_for: Cytokine release syndrome, cytopenias
+  modality: cell_therapy.immune_cells
+- name: ciltacabtagene autoleucel
+  target: BCMA CAR-T (dual epitope)
+  watch_for: Cytokine release syndrome, delayed neurotoxicity, enterocolitis
+  modality: cell_therapy.immune_cells
+- name: anitocabtagene autoleucel
+  target: BCMA CAR-T (D-domain binder)
+  watch_for: Cytokine release syndrome, cytopenias
+  modality: cell_therapy.immune_cells
+- name: afamitresgene autoleucel
+  target: MAGE-A4 TCR-T (HLA-A*02)
+  watch_for: Cytokine release syndrome, cytopenias
+  modality: cell_therapy.immune_cells
+- name: lifileucel
+  target: Autologous tumor-infiltrating lymphocytes
+  watch_for: Lymphodepletion and IL-2 toxicity
+  modality: cell_therapy.immune_cells
+- name: sipuleucel-T
+  target: Autologous PAP-loaded antigen-presenting cells
+  watch_for: Infusion reactions
+  modality: cell_therapy.immune_cells
+- name: tregzi
+  target: Allogeneic regulatory T-cell graft product
+  watch_for: Infections, GVHD, graft failure
+  modality: cell_therapy.immune_cells
+- name: remestemcel-L
+  target: Allogeneic bone marrow MSC
+  watch_for: Infections, infusion reactions
+  modality: cell_therapy.msc
+- name: darvadstrocel
+  target: Allogeneic adipose MSC
+  watch_for: Abscess, proctalgia
+  modality: cell_therapy.msc
+- name: raguneprocel
+  target: Allogeneic iPSC-derived dopaminergic progenitors
+  watch_for: Surgical risk, dyskinesia, immunosuppression
+  modality: cell_therapy.ipsc
+- name: donislecel
+  target: Allogeneic pancreatic islets
+  watch_for: Portal procedure risk, immunosuppression
+  modality: cell_therapy.differentiated_encapsulated
+- name: revakinagene taroretcel
+  target: Encapsulated CNTF-secreting cells (eye implant)
+  watch_for: Procedure effects, delayed dark adaptation
+  modality: cell_therapy.differentiated_encapsulated

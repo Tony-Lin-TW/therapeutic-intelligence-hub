@@ -1,0 +1,1558 @@
+area: oncology
+area_label: Oncology
+group: Hematologic malignancies
+diseases:
+  - id: aml
+    name: Acute myeloid leukemia
+    also_known_as:
+      - AML
+      - FLT3
+      - NPM1
+      - IDH
+      - menin inhibitor
+      - venetoclax
+    search_terms:
+      - acute myeloid leukemia
+    overview: An aggressive marrow cancer classified by genetics. The first decision is whether intensive chemotherapy
+      is suitable; the second is which mutation can be targeted; the third is whether transplant is needed in remission.
+    workup:
+      - Rapid FLT3, NPM1, IDH1/2, KMT2A and cytogenetics (results within days)
+      - fibrinogen and smear to exclude APL
+      - HLA typing at diagnosis
+      - MRD by PCR or flow
+    guidelines:
+      - society: ELN
+        topic: AML diagnosis and management (fit); less-fit AML update
+        year: null
+      - society: ESMO
+        topic: Acute myeloid leukaemia
+        year: null
+      - society: NCCN
+        topic: Acute Myeloid Leukemia
+        year: null
+      - society: ASH
+        topic: Older adults with AML
+        year: null
+    where_guidelines_differ: Guidelines converge on genetics-first care. Use of venetoclax-azacitidine in younger
+      fit patients is spreading ahead of formal endorsement in some regions.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: aml-01
+        stage: Newly diagnosed
+        line: Induction
+        population: Fit, no FLT3 mutation
+        first_choice:
+          - Cytarabine + anthracycline (7+3)
+        alternatives:
+          - Add gemtuzumab ozogamicin for core-binding factor AML
+          - CPX-351 for secondary AML
+        evidence:
+          - ALFA-0701
+          - CPX-351 study 301
+        fda_dates: []
+        key_point: Hyperleukocytosis needs urgent cytoreduction.
+      - id: aml-02
+        stage: Newly diagnosed
+        line: Induction
+        population: Fit, FLT3-mutated
+        first_choice:
+          - 7+3 + midostaurin (ITD or TKD) or quizartinib (ITD)
+        alternatives:
+          - Clinical trial
+        evidence:
+          - RATIFY
+          - QuANTUM-First
+        fda_dates: []
+        key_point: Check QTc with quizartinib.
+      - id: aml-03
+        stage: Newly diagnosed
+        line: Induction
+        population: Unfit for intensive therapy
+        first_choice:
+          - Azacitidine + venetoclax
+          - Oral decitabine-cedazuridine + venetoclax
+        alternatives:
+          - Low-dose cytarabine combinations
+          - Best supportive care
+        evidence:
+          - VIALE-A
+          - ASCERTAIN-V
+        fda_dates:
+          - '2026-05-13'
+        key_point: Adjust venetoclax for azole antifungals. Prolonged neutropenia is expected.
+      - id: aml-04
+        stage: Newly diagnosed
+        line: Induction
+        population: Unfit, IDH1-mutated
+        first_choice:
+          - Azacitidine + ivosidenib
+          - Azacitidine + venetoclax
+        alternatives:
+          - Ivosidenib alone
+        evidence:
+          - AGILE
+        fda_dates: []
+        key_point: Recognize differentiation syndrome early.
+      - id: aml-05
+        stage: Remission
+        line: Consolidation
+        population: Favorable genetic risk, MRD-negative
+        first_choice:
+          - Intermediate- or high-dose cytarabine
+        alternatives:
+          - Allogeneic transplant if MRD persists
+        evidence:
+          - ELN risk groups
+        fda_dates: []
+        key_point: NPM1 MRD after cycle 2 is a key decision point.
+      - id: aml-06
+        stage: Remission
+        line: Consolidation
+        population: Intermediate or adverse risk
+        first_choice:
+          - Allogeneic transplantation
+        alternatives:
+          - Oral azacitidine maintenance if transplant not possible
+        evidence:
+          - QUAZAR AML-001
+          - MORPHO
+        fda_dates: []
+        key_point: Continue FLT3 inhibitor after transplant when MRD-positive.
+      - id: aml-07
+        stage: Relapsed or refractory
+        line: Targeted
+        population: FLT3-mutated
+        first_choice:
+          - Gilteritinib
+        alternatives:
+          - Salvage chemotherapy then transplant
+        evidence:
+          - ADMIRAL
+        fda_dates: []
+        key_point: Bridge to transplant.
+      - id: aml-08
+        stage: Relapsed or refractory
+        line: Targeted
+        population: KMT2A rearrangement or NPM1 mutation
+        first_choice:
+          - Revumenib (KMT2A, NPM1)
+          - Ziftomenib (NPM1)
+        alternatives:
+          - Salvage chemotherapy
+          - Clinical trial
+        evidence:
+          - AUGMENT-101
+          - KOMET-001
+        fda_dates:
+          - '2025-10-24'
+          - '2025-11-13'
+        key_point: 'Menin inhibitors: differentiation syndrome and QTc prolongation.'
+      - id: aml-09
+        stage: Relapsed or refractory
+        line: Targeted
+        population: IDH1 or IDH2 mutation
+        first_choice:
+          - Ivosidenib or olutasidenib (IDH1)
+          - Enasidenib (IDH2)
+        alternatives:
+          - Venetoclax-based therapy
+        evidence:
+          - IDHENTIFY
+        fda_dates: []
+        key_point: Slow responses; continue for months if stable.
+  - id: apl
+    name: Acute promyelocytic leukemia
+    also_known_as:
+      - APL
+      - PML-RARA
+      - ATRA
+      - arsenic trioxide
+    search_terms:
+      - acute promyelocytic leukemia
+    overview: A hematologic emergency because of bleeding, yet the most curable adult acute leukemia, usually without
+      chemotherapy.
+    workup:
+      - Start ATRA on suspicion, before genetic confirmation
+      - coagulation tests every 6–12 h
+      - PML-RARA by FISH/PCR
+      - ECG and electrolytes
+    guidelines:
+      - society: ELN
+        topic: Management of acute promyelocytic leukemia
+        year: null
+      - society: NCCN
+        topic: Acute Promyelocytic Leukemia
+        year: null
+      - society: ESMO
+        topic: Acute myeloid leukaemia
+        year: null
+    where_guidelines_differ: Agreement is near-complete for standard risk. High-risk regimens now move toward ATRA-arsenic
+      plus limited chemotherapy.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: apl-01
+        stage: Suspected
+        line: Emergency
+        population: Any
+        first_choice:
+          - Start ATRA immediately with platelets and fibrinogen replacement
+        alternatives:
+          - None
+        evidence:
+          - ELN guidance
+        fda_dates: []
+        key_point: Early hemorrhagic death is the main cause of failure.
+      - id: apl-02
+        stage: Standard risk
+        line: Induction
+        population: White cells 10 x10^9/L or lower
+        first_choice:
+          - ATRA + arsenic trioxide
+        alternatives:
+          - ATRA + chemotherapy if arsenic unavailable
+        evidence:
+          - APL0406
+        fda_dates: []
+        key_point: Watch for differentiation syndrome and QTc.
+      - id: apl-03
+        stage: High risk
+        line: Induction
+        population: White cells above 10 x10^9/L
+        first_choice:
+          - ATRA + arsenic + short idarubicin or gemtuzumab ozogamicin
+        alternatives:
+          - ATRA + anthracycline-based chemotherapy
+        evidence:
+          - APOLLO
+        fda_dates: []
+        key_point: Prophylactic steroids for differentiation syndrome.
+  - id: all
+    name: Acute lymphoblastic leukemia, adult
+    also_known_as:
+      - ALL
+      - Ph-positive
+      - blinatumomab
+      - CAR-T
+    search_terms:
+      - acute lymphoblastic leukemia
+    overview: Immunotherapy has moved into first-line treatment. Measurable residual disease is the most important
+      guide to next steps.
+    workup:
+      - Immunophenotype (CD19, CD20, CD22)
+      - BCR-ABL1 and Ph-like testing
+      - MRD at fixed timepoints
+      - CSF examination
+    guidelines:
+      - society: ELN
+        topic: Adult ALL diagnosis, prognosis and management
+        year: 2024
+      - society: ESMO
+        topic: Acute lymphoblastic leukaemia
+        year: 2024
+      - society: NCCN
+        topic: Acute Lymphoblastic Leukemia
+        year: null
+    where_guidelines_differ: The need for transplant in Ph-positive disease with deep molecular response is now
+      widely questioned.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: all-01
+        stage: Newly diagnosed
+        line: 1st line
+        population: B-ALL, Ph-negative, younger adult
+        first_choice:
+          - Pediatric-inspired chemotherapy, with blinatumomab consolidation
+        alternatives:
+          - Hyper-CVAD-based therapy
+          - Add rituximab if CD20-positive
+        evidence:
+          - E1910
+          - GRAALL-2005/R
+        fda_dates: []
+        key_point: Blinatumomab improved survival even in MRD-negative patients.
+      - id: all-02
+        stage: Newly diagnosed
+        line: 1st line
+        population: Ph-positive
+        first_choice:
+          - Tyrosine kinase inhibitor (ponatinib or dasatinib) + reduced chemotherapy or blinatumomab
+        alternatives:
+          - Allogeneic transplant for persistent MRD or high-risk features
+        evidence:
+          - PhALLCON
+          - D-ALBA
+          - GIMEMA ALL2820
+        fda_dates: []
+        key_point: Cardiovascular risk management with ponatinib.
+      - id: all-03
+        stage: Newly diagnosed
+        line: 1st line
+        population: T-ALL
+        first_choice:
+          - Pediatric-inspired chemotherapy with nelarabine in selected patients
+        alternatives:
+          - Transplant for persistent MRD
+        evidence:
+          - AALL0434
+        fda_dates: []
+        key_point: Neurotoxicity with nelarabine.
+      - id: all-04
+        stage: Relapsed or refractory
+        line: 2nd line
+        population: B-ALL
+        first_choice:
+          - 'CD19 CAR-T: brexucabtagene or obecabtagene autoleucel'
+          - tisagenlecleucel up to age 25
+        alternatives:
+          - Inotuzumab ozogamicin
+          - Blinatumomab
+        evidence:
+          - ZUMA-3
+          - FELIX
+          - ELIANA
+          - INO-VATE
+          - TOWER
+        fda_dates: []
+        key_point: Obe-cel shows low severe CRS/ICANS rates. Sinusoidal obstruction syndrome risk with inotuzumab
+          before transplant.
+  - id: cml
+    name: Chronic myeloid leukemia
+    also_known_as:
+      - CML
+      - BCR-ABL1
+      - asciminib
+    search_terms:
+      - chronic myeloid leukemia
+    overview: BCR-ABL1 inhibitors give most patients a near-normal life expectancy. The long-term goal for many
+      is stopping treatment safely.
+    workup:
+      - BCR-ABL1 on the International Scale every 3 months
+      - ABL1 mutation testing on failure
+      - cardiovascular, lung and metabolic comorbidity
+    guidelines:
+      - society: ELN
+        topic: Treatment of chronic myeloid leukemia
+        year: 2025
+      - society: ESMO
+        topic: Chronic myeloid leukaemia
+        year: null
+      - society: NCCN
+        topic: Chronic Myeloid Leukemia
+        year: null
+    where_guidelines_differ: Generic imatinib remains cost-effective first line; asciminib or second-generation
+      TKIs reach deep responses faster.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: cml-01
+        stage: Chronic phase
+        line: 1st line
+        population: Any risk
+        first_choice:
+          - Imatinib, dasatinib, nilotinib, bosutinib or asciminib chosen by goal and comorbidity
+        alternatives:
+          - Interferon in pregnancy
+        evidence:
+          - ASC4FIRST
+          - ENESTnd
+          - DASISION
+        fda_dates: []
+        key_point: Avoid nilotinib with vascular disease or diabetes, and dasatinib with lung disease.
+      - id: cml-02
+        stage: Chronic phase
+        line: Failure
+        population: BCR-ABL1 above 10% at 6 months or loss of response
+        first_choice:
+          - Switch TKI guided by mutation
+        alternatives:
+          - Allogeneic transplant after multiple failures
+        evidence:
+          - ELN milestones
+        fda_dates: []
+        key_point: Check adherence and interactions first.
+      - id: cml-03
+        stage: Chronic phase
+        line: Resistance
+        population: T315I mutation
+        first_choice:
+          - Asciminib
+          - Ponatinib
+        alternatives:
+          - Transplant evaluation
+        evidence:
+          - ASCEMBL
+          - OPTIC
+        fda_dates: []
+        key_point: Ponatinib with response-based dose reduction.
+      - id: cml-04
+        stage: Chronic phase
+        line: Treatment-free remission
+        population: Sustained deep molecular response for years
+        first_choice:
+          - Supervised discontinuation
+        alternatives:
+          - Dose de-escalation
+        evidence:
+          - EURO-SKI
+        fda_dates: []
+        key_point: About half stay off treatment; monthly PCR at first.
+      - id: cml-05
+        stage: Blast phase
+        line: Any line
+        population: Lymphoid or myeloid blast phase
+        first_choice:
+          - TKI + acute leukemia chemotherapy, then transplant
+        alternatives:
+          - Clinical trial
+        evidence:
+          - Cohort data
+        fda_dates: []
+        key_point: Choose the TKI by mutation profile.
+  - id: cll
+    name: Chronic lymphocytic leukemia
+    also_known_as:
+      - CLL
+      - SLL
+      - BTK inhibitor
+      - venetoclax
+      - del17p
+    search_terms:
+      - chronic lymphocytic leukemia
+    overview: Often an incidental finding that never needs treatment. When it does, the choice is between continuous
+      BTK inhibition and fixed-duration venetoclax combinations.
+    workup:
+      - FISH for del(17p), TP53 sequencing, IGHV status
+      - hepatitis B
+      - cardiac history
+      - tumor lysis risk
+    guidelines:
+      - society: ESMO
+        topic: Chronic lymphocytic leukaemia
+        year: 2024
+      - society: iwCLL
+        topic: Diagnosis, indications for treatment and response
+        year: 2018
+      - society: NCCN
+        topic: CLL/SLL
+        year: null
+    where_guidelines_differ: Fixed-duration treatment is increasingly favored without TP53 aberration. The place
+      of first-line pirtobrutinib is new and not yet reflected in every guideline.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: cll-01
+        stage: Early stage
+        line: Observation
+        population: Asymptomatic
+        first_choice:
+          - Watch and wait
+        alternatives:
+          - None
+        evidence:
+          - CLL12
+        fda_dates: []
+        key_point: Vaccinate and screen for skin cancer.
+      - id: cll-02
+        stage: Symptomatic
+        line: 1st line
+        population: No del(17p)/TP53 mutation
+        first_choice:
+          - Acalabrutinib + venetoclax with or without obinutuzumab (fixed duration)
+          - Venetoclax + obinutuzumab
+          - Continuous acalabrutinib or zanubrutinib
+        alternatives:
+          - Pirtobrutinib
+        evidence:
+          - AMPLIFY
+          - CLL14
+          - SEQUOIA
+          - BRUIN CLL-313
+        fda_dates:
+          - '2026-02-19'
+          - '2026-10-02'
+        key_point: Choose by heart disease, renal function, tumor lysis risk and preference for time-limited therapy.
+      - id: cll-03
+        stage: Symptomatic
+        line: 1st line
+        population: del(17p) or TP53 mutation
+        first_choice:
+          - Continuous acalabrutinib or zanubrutinib
+        alternatives:
+          - Venetoclax + obinutuzumab
+        evidence:
+          - SEQUOIA
+          - ELEVATE-TN
+        fda_dates: []
+        key_point: Avoid chemoimmunotherapy.
+      - id: cll-04
+        stage: Relapsed
+        line: After covalent BTK inhibitor
+        population: Resistant or intolerant
+        first_choice:
+          - Pirtobrutinib
+          - Venetoclax + rituximab
+        alternatives:
+          - Switch covalent BTK inhibitor only for intolerance
+        evidence:
+          - BRUIN CLL-321
+          - MURANO
+        fda_dates:
+          - '2025-12-03'
+        key_point: Test BTK and PLCG2 mutations.
+      - id: cll-05
+        stage: Relapsed
+        line: Double-exposed
+        population: After BTK inhibitor and venetoclax
+        first_choice:
+          - Pirtobrutinib
+          - Lisocabtagene maraleucel
+        alternatives:
+          - Clinical trial
+          - Allogeneic transplant in selected patients
+        evidence:
+          - TRANSCEND CLL 004
+        fda_dates: []
+        key_point: Rebiopsy for Richter transformation when LDH or nodes rise fast.
+  - id: mds
+    name: Myelodysplastic syndromes
+    also_known_as:
+      - MDS
+      - luspatercept
+      - imetelstat
+    search_terms:
+      - myelodysplastic syndromes
+      - myelodysplastic syndrome
+      - myelodysplastic neoplasms
+    overview: Clonal marrow failure with a variable risk of AML. Lower-risk disease is treated for anemia; higher-risk
+      disease is treated to delay leukemia.
+    workup:
+      - IPSS-M score
+      - SF3B1, TP53 and del(5q)
+      - serum erythropoietin
+      - ferritin
+      - transplant eligibility
+    guidelines:
+      - society: ESMO
+        topic: Myelodysplastic syndromes
+        year: null
+      - society: NCCN
+        topic: Myelodysplastic Syndromes
+        year: null
+      - society: ELN
+        topic: MDS recommendations
+        year: null
+    where_guidelines_differ: Luspatercept has replaced ESAs as initial therapy for ring sideroblast disease in many
+      guidelines, and for broader use in some.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: mds-01
+        stage: Lower risk
+        line: Anemia
+        population: EPO-naive, transfusion-dependent
+        first_choice:
+          - Luspatercept
+          - Erythropoiesis-stimulating agent if EPO low
+        alternatives:
+          - Transfusion with chelation as needed
+        evidence:
+          - COMMANDS
+        fda_dates: []
+        key_point: Best results in SF3B1/ring sideroblast disease.
+      - id: mds-02
+        stage: Lower risk
+        line: Anemia
+        population: del(5q)
+        first_choice:
+          - Lenalidomide
+        alternatives:
+          - ESA
+        evidence:
+          - MDS-004
+        fda_dates: []
+        key_point: Check TP53, which predicts progression.
+      - id: mds-03
+        stage: Lower risk
+        line: 2nd line
+        population: ESA failure
+        first_choice:
+          - Imetelstat
+          - Luspatercept if unused
+        alternatives:
+          - Hypomethylating agent
+          - Immunosuppression if hypoplastic
+        evidence:
+          - IMerge
+        fda_dates: []
+        key_point: Cytopenias are common with imetelstat but usually brief.
+      - id: mds-04
+        stage: Higher risk
+        line: 1st line
+        population: Transplant-eligible
+        first_choice:
+          - Allogeneic transplantation, with or without bridging
+        alternatives:
+          - Azacitidine or decitabine as bridge
+        evidence:
+          - BMT CTN 1102
+        fda_dates: []
+        key_point: Transplant is the only curative option.
+      - id: mds-05
+        stage: Higher risk
+        line: 1st line
+        population: Not transplant-eligible
+        first_choice:
+          - Azacitidine or decitabine
+        alternatives:
+          - Clinical trial
+        evidence:
+          - AZA-001
+        fda_dates: []
+        key_point: Adding venetoclax did not improve survival in VERONA.
+  - id: mpn
+    name: Myeloproliferative neoplasms
+    also_known_as:
+      - polycythemia vera
+      - essential thrombocythemia
+      - myelofibrosis
+      - JAK2
+    search_terms:
+      - myeloproliferative neoplasms
+      - polycythemia vera
+      - myelofibrosis
+    overview: Chronic overproduction of blood cells driven by JAK2, CALR or MPL. The aim is preventing thrombosis
+      in PV and ET, and controlling symptoms and spleen size in myelofibrosis.
+    workup:
+      - JAK2, CALR, MPL, BCR-ABL1
+      - marrow biopsy
+      - vascular risk
+      - MIPSS70 for myelofibrosis
+    guidelines:
+      - society: ELN
+        topic: PV, ET and myelofibrosis recommendations
+        year: null
+      - society: ESMO
+        topic: Philadelphia-negative MPN
+        year: null
+      - society: NCCN
+        topic: Myeloproliferative Neoplasms
+        year: null
+    where_guidelines_differ: ELN supports earlier interferon in younger PV patients. How to place the hepcidin mimetic
+      rusfertide relative to cytoreduction is a new question.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: mpn-01
+        stage: Polycythemia vera
+        line: 1st line
+        population: All
+        first_choice:
+          - Phlebotomy to hematocrit below 45% + low-dose aspirin
+        alternatives:
+          - Add cytoreduction if age 60 or older or prior thrombosis
+        evidence:
+          - CYTO-PV
+          - ECLAP
+        fda_dates: []
+        key_point: Tight hematocrit control prevents cardiovascular death.
+      - id: mpn-02
+        stage: Polycythemia vera
+        line: Cytoreduction
+        population: High risk or poorly controlled
+        first_choice:
+          - Hydroxyurea or ropeginterferon alfa-2b
+        alternatives:
+          - Ruxolitinib after hydroxyurea
+          - Rusfertide for persistent erythrocytosis
+        evidence:
+          - PROUD-PV
+          - RESPONSE
+          - VERIFY
+        fda_dates:
+          - '2026-08-28'
+        key_point: Rusfertide restricts iron supply and reduces phlebotomy need.
+      - id: mpn-03
+        stage: Essential thrombocythemia
+        line: 1st line
+        population: By risk
+        first_choice:
+          - Aspirin
+          - add hydroxyurea in high risk
+        alternatives:
+          - Interferon
+          - Anagrelide
+        evidence:
+          - PT-1
+        fda_dates: []
+        key_point: Avoid aspirin in very high platelet counts with acquired von Willebrand syndrome.
+      - id: mpn-04
+        stage: Myelofibrosis
+        line: 1st line
+        population: Symptomatic or splenomegaly
+        first_choice:
+          - Ruxolitinib
+        alternatives:
+          - Fedratinib
+          - Pacritinib (platelets below 50)
+          - Momelotinib (anemia)
+        evidence:
+          - COMFORT-I
+          - PERSIST-2
+          - MOMENTUM
+        fda_dates: []
+        key_point: Taper ruxolitinib slowly to avoid withdrawal.
+      - id: mpn-05
+        stage: Myelofibrosis
+        line: Curative
+        population: Intermediate-2 or high risk, fit
+        first_choice:
+          - Allogeneic transplantation
+        alternatives:
+          - JAK inhibitor to optimize spleen before transplant
+        evidence:
+          - EBMT/ELN guidance
+        fda_dates: []
+        key_point: Refer before blast progression.
+  - id: hodgkin
+    name: Classic Hodgkin lymphoma
+    also_known_as:
+      - cHL
+      - brentuximab
+      - nivolumab
+    search_terms:
+      - Hodgkin lymphoma
+    overview: Highly curable, often in young adults. PD-1 blockade has become part of first-line therapy for advanced
+      disease.
+    workup:
+      - PET-CT staging and interim PET
+      - lung function and echocardiography
+      - fertility preservation
+      - HIV
+    guidelines:
+      - society: ESMO
+        topic: Hodgkin lymphoma
+        year: null
+      - society: NCCN
+        topic: Hodgkin Lymphoma
+        year: null
+      - society: GHSG
+        topic: HD trials and recommendations
+        year: null
+    where_guidelines_differ: Germany favors BrECADD, North America nivolumab-AVD. No direct comparison exists.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: hodgkin-01
+        stage: Early favorable
+        line: 1st line
+        population: Stage I–II without risk factors
+        first_choice:
+          - ABVD x2 + 20 Gy radiotherapy
+        alternatives:
+          - ABVD alone if PET-negative
+        evidence:
+          - HD16
+          - RAPID
+        fda_dates: []
+        key_point: Balance relapse against late effects.
+      - id: hodgkin-02
+        stage: Early unfavorable
+        line: 1st line
+        population: Stage I–II with risk factors
+        first_choice:
+          - ABVD x4, or escalated BEACOPP x2 + ABVD x2, PET-guided
+        alternatives:
+          - Radiotherapy only if PET-positive
+        evidence:
+          - HD17
+        fda_dates: []
+        key_point: Radiotherapy can be omitted when PET-negative after 2+2.
+      - id: hodgkin-03
+        stage: Advanced
+        line: 1st line
+        population: Stage III–IV
+        first_choice:
+          - Nivolumab + AVD
+          - BrECADD
+        alternatives:
+          - Brentuximab vedotin + AVD
+          - PET-adapted ABVD
+        evidence:
+          - SWOG S1826
+          - HD21
+          - ECHELON-1
+        fda_dates:
+          - '2026-03-20'
+        key_point: Nivolumab-AVD is better tolerated than brentuximab-AVD, also in older patients.
+      - id: hodgkin-04
+        stage: Relapsed
+        line: 2nd line
+        population: Transplant-eligible
+        first_choice:
+          - Salvage with PD-1 inhibitor or brentuximab + chemotherapy, then autologous transplant
+        alternatives:
+          - Brentuximab maintenance in high risk
+        evidence:
+          - AETHERA
+        fda_dates: []
+        key_point: PET-negative status before transplant matters most.
+      - id: hodgkin-05
+        stage: Relapsed
+        line: Later line
+        population: After transplant or ineligible
+        first_choice:
+          - Pembrolizumab or nivolumab
+          - Brentuximab vedotin
+        alternatives:
+          - Allogeneic transplant
+        evidence:
+          - KEYNOTE-204
+        fda_dates: []
+        key_point: PD-1 before allogeneic transplant raises GVHD risk.
+  - id: dlbcl
+    name: Diffuse large B-cell lymphoma
+    also_known_as:
+      - DLBCL
+      - CAR-T
+      - bispecific antibody
+    search_terms:
+      - diffuse large B-cell lymphoma
+      - large B-cell lymphoma
+    overview: The most common aggressive lymphoma. About two thirds are cured first line; CAR-T and bispecific antibodies
+      now rescue a sizable share of the rest.
+    workup:
+      - MYC, BCL2, BCL6 FISH
+      - cell of origin
+      - IPI and CNS-IPI
+      - hepatitis B
+      - LVEF
+      - PET-CT
+    guidelines:
+      - society: ESMO
+        topic: Diffuse large B-cell lymphoma
+        year: null
+      - society: NCCN
+        topic: B-Cell Lymphomas
+        year: null
+      - society: EHA
+        topic: CAR-T cell management (EBMT-EHA)
+        year: null
+    where_guidelines_differ: Approval of CD20 x CD3 bispecific combinations in second line differs between the US,
+      EU and Asia.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: dlbcl-01
+        stage: Newly diagnosed
+        line: 1st line
+        population: IPI 0–1
+        first_choice:
+          - R-CHOP
+        alternatives:
+          - Fewer cycles for limited stage
+        evidence:
+          - FLYER
+          - POLARIX
+        fda_dates: []
+        key_point: Consider radiotherapy for bulky or extranodal sites.
+      - id: dlbcl-02
+        stage: Newly diagnosed
+        line: 1st line
+        population: IPI 2 or higher
+        first_choice:
+          - Polatuzumab vedotin + R-CHP
+        alternatives:
+          - R-CHOP
+          - DA-EPOCH-R for double-hit
+        evidence:
+          - POLARIX
+        fda_dates: []
+        key_point: PFS gain, similar overall survival.
+      - id: dlbcl-03
+        stage: Refractory or relapse within 12 months
+        line: 2nd line
+        population: CAR-T-eligible
+        first_choice:
+          - Axicabtagene ciloleucel or lisocabtagene maraleucel
+        alternatives:
+          - Clinical trial
+        evidence:
+          - ZUMA-7
+          - TRANSFORM
+        fda_dates: []
+        key_point: Superior to transplant. Refer immediately and plan bridging.
+      - id: dlbcl-04
+        stage: Relapse after 12 months
+        line: 2nd line
+        population: Transplant-eligible
+        first_choice:
+          - Platinum-based salvage then autologous transplant
+        alternatives:
+          - CAR-T if chemorefractory
+        evidence:
+          - CORAL
+        fda_dates: []
+        key_point: Chemosensitivity is required.
+      - id: dlbcl-05
+        stage: Relapsed
+        line: 2nd line
+        population: Not eligible for transplant or CAR-T
+        first_choice:
+          - Bispecific antibody + GemOx where approved
+          - Tafasitamab + lenalidomide
+          - Polatuzumab + BR
+        alternatives:
+          - Lisocabtagene maraleucel
+        evidence:
+          - STARGLO
+          - L-MIND
+          - PILOT
+        fda_dates: []
+        key_point: Prevent infections with immunoglobulin and antivirals as needed.
+      - id: dlbcl-06
+        stage: Relapsed
+        line: 3rd line or later
+        population: After two lines
+        first_choice:
+          - CAR-T if not used
+          - Epcoritamab
+          - Glofitamab
+        alternatives:
+          - Loncastuximab tesirine
+          - Brentuximab + lenalidomide-rituximab
+        evidence:
+          - EPCORE NHL-1
+          - NP30179
+          - LOTIS-2
+          - ECHELON-3
+        fda_dates: []
+        key_point: Step-up dosing for bispecifics limits CRS.
+  - id: fl-mzl
+    name: Follicular and marginal zone lymphoma
+    also_known_as:
+      - FL
+      - MZL
+      - indolent lymphoma
+    search_terms:
+      - follicular lymphoma
+      - marginal zone lymphoma
+    overview: Slow-growing lymphomas that are treatable for decades. Many patients need no immediate therapy.
+    workup:
+      - GELF criteria
+      - PET-CT
+      - biopsy of the most FDG-avid site
+      - H. pylori and hepatitis C (MZL)
+      - EZH2
+    guidelines:
+      - society: ESMO
+        topic: Follicular lymphoma; marginal zone lymphomas
+        year: null
+      - society: NCCN
+        topic: B-Cell Lymphomas
+        year: null
+    where_guidelines_differ: Chemotherapy-free second-line therapy is now standard in the US and spreading elsewhere.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: fl-mzl-01
+        stage: Follicular, low burden
+        line: Observation
+        population: Asymptomatic
+        first_choice:
+          - Watch and wait
+        alternatives:
+          - Rituximab alone
+        evidence:
+          - GELF
+          - UK Watch and Wait
+        fda_dates: []
+        key_point: No survival loss from waiting.
+      - id: fl-mzl-02
+        stage: Follicular, high burden
+        line: 1st line
+        population: Symptomatic
+        first_choice:
+          - Rituximab or obinutuzumab + bendamustine or CHOP
+        alternatives:
+          - Lenalidomide-rituximab
+        evidence:
+          - GALLIUM
+          - RELEVANCE
+        fda_dates: []
+        key_point: Infection risk with bendamustine.
+      - id: fl-mzl-03
+        stage: Follicular
+        line: 2nd line
+        population: Relapsed or refractory
+        first_choice:
+          - Epcoritamab + lenalidomide-rituximab
+          - Tafasitamab + lenalidomide-rituximab
+        alternatives:
+          - Lenalidomide-rituximab
+          - Autologous transplant for early relapse
+        evidence:
+          - EPCORE FL-1
+          - inMIND
+        fda_dates:
+          - '2025-11-18'
+        key_point: Large PFS advantage over lenalidomide-rituximab.
+      - id: fl-mzl-04
+        stage: Follicular
+        line: 3rd line or later
+        population: After two lines
+        first_choice:
+          - Bispecific antibody (mosunetuzumab, epcoritamab)
+          - CAR-T (axi-cel, tisa-cel, liso-cel)
+        alternatives:
+          - Zanubrutinib + obinutuzumab
+        evidence:
+          - ZUMA-5
+          - ELARA
+          - ROSEWOOD
+        fda_dates: []
+        key_point: Fixed-duration mosunetuzumab can be given to outpatients.
+      - id: fl-mzl-05
+        stage: Marginal zone
+        line: 1st line
+        population: Gastric, H. pylori-positive
+        first_choice:
+          - H. pylori eradication
+        alternatives:
+          - Radiotherapy
+        evidence:
+          - Cohort data
+        fda_dates: []
+        key_point: Response may take 12 months.
+      - id: fl-mzl-06
+        stage: Marginal zone
+        line: Relapsed
+        population: After anti-CD20 therapy
+        first_choice:
+          - Zanubrutinib
+          - Lenalidomide-rituximab
+        alternatives:
+          - Lisocabtagene maraleucel after two or more lines
+        evidence:
+          - MAGNOLIA
+          - AUGMENT
+          - TRANSCEND FL
+        fda_dates:
+          - '2025-12-04'
+        key_point: First CAR-T approved for marginal zone lymphoma.
+  - id: mcl
+    name: Mantle cell lymphoma
+    also_known_as:
+      - MCL
+      - BTK inhibitor
+      - sonrotoclax
+    search_terms:
+      - mantle cell lymphoma
+    overview: Behavior ranges from indolent to very aggressive. BTK inhibitors have moved to first line and are
+      displacing transplant.
+    workup:
+      - TP53 mutation, Ki-67, blastoid morphology
+      - MIPI
+      - GI involvement
+      - cardiac history
+    guidelines:
+      - society: ESMO
+        topic: Mantle cell lymphoma (EHA-EU MCL Network)
+        year: null
+      - society: NCCN
+        topic: B-Cell Lymphomas
+        year: null
+    where_guidelines_differ: After TRIANGLE most European centers dropped autologous transplant when a BTK inhibitor
+      is given first line.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: mcl-01
+        stage: Newly diagnosed
+        line: 1st line
+        population: Young and fit
+        first_choice:
+          - BTK inhibitor + alternating R-CHOP/R-DHAP, then BTK inhibitor-rituximab maintenance
+        alternatives:
+          - Autologous transplant if no BTK inhibitor
+        evidence:
+          - TRIANGLE
+        fda_dates: []
+        key_point: TP53-mutated disease needs non-chemotherapy trials.
+      - id: mcl-02
+        stage: Newly diagnosed
+        line: 1st line
+        population: Older or unfit
+        first_choice:
+          - Acalabrutinib + bendamustine-rituximab
+        alternatives:
+          - Bendamustine-rituximab with rituximab maintenance
+        evidence:
+          - ECHO
+        fda_dates: []
+        key_point: Watch for infections and atrial fibrillation.
+      - id: mcl-03
+        stage: Relapsed
+        line: 2nd line
+        population: BTK inhibitor-naive
+        first_choice:
+          - Covalent BTK inhibitor
+        alternatives:
+          - Lenalidomide-rituximab
+        evidence:
+          - ACE-LY-004
+          - BGB-3111-206
+        fda_dates: []
+        key_point: Plan CAR-T early in high-risk disease.
+      - id: mcl-04
+        stage: Relapsed
+        line: After BTK inhibitor
+        population: Two or more lines
+        first_choice:
+          - Brexucabtagene or lisocabtagene autoleucel
+          - Pirtobrutinib
+          - Sonrotoclax
+        alternatives:
+          - Bispecific antibodies in trials
+        evidence:
+          - ZUMA-2
+          - BRUIN
+          - BGB-11417-201
+        fda_dates:
+          - '2026-05-13'
+        key_point: Sonrotoclax is a next-generation BCL2 inhibitor under accelerated approval.
+  - id: ptcl
+    name: Peripheral T-cell and NK/T-cell lymphoma
+    also_known_as:
+      - PTCL
+      - ALCL
+      - ENKTL
+    search_terms:
+      - peripheral T-cell lymphoma
+      - NK/T-cell lymphoma
+    overview: Rare, heterogeneous and generally harder to cure than B-cell lymphoma. CD30 expression and subtype
+      guide therapy.
+    workup:
+      - CD30 IHC
+      - ALK
+      - TFH phenotype
+      - EBV DNA (ENKTL)
+      - expert pathology review
+    guidelines:
+      - society: ESMO
+        topic: Peripheral T-cell lymphomas (with EHA)
+        year: 2025
+      - society: NCCN
+        topic: T-Cell Lymphomas
+        year: null
+    where_guidelines_differ: Asian guidelines have the most mature approach to extranodal NK/T-cell lymphoma.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: ptcl-01
+        stage: Newly diagnosed
+        line: 1st line
+        population: CD30-positive, especially ALCL
+        first_choice:
+          - Brentuximab vedotin + CHP
+        alternatives:
+          - CHOP or CHOEP
+        evidence:
+          - ECHELON-2
+        fda_dates: []
+        key_point: Clear survival benefit in ALCL.
+      - id: ptcl-02
+        stage: Newly diagnosed
+        line: 1st line
+        population: CD30-negative
+        first_choice:
+          - CHOP or CHOEP, consider autologous transplant in remission
+        alternatives:
+          - Clinical trial
+        evidence:
+          - LYSA cohort
+        fda_dates: []
+        key_point: Outcomes remain unsatisfactory.
+      - id: ptcl-03
+        stage: Extranodal NK/T
+        line: 1st line
+        population: Localized
+        first_choice:
+          - Asparaginase-based chemotherapy + radiotherapy
+        alternatives:
+          - Sequential or sandwich approach
+        evidence:
+          - Asia Lymphoma Study Group
+        fda_dates: []
+        key_point: Avoid anthracycline-based regimens.
+      - id: ptcl-04
+        stage: Relapsed
+        line: 2nd line
+        population: Any
+        first_choice:
+          - Brentuximab vedotin (CD30-positive)
+          - HDAC inhibitor or pralatrexate
+        alternatives:
+          - Duvelisib
+          - Golidocitinib where available
+          - Allogeneic transplant
+        evidence:
+          - PRIMO
+          - JACKPOT8
+        fda_dates: []
+        key_point: Allogeneic transplant is the main curative option.
+  - id: myeloma
+    name: Multiple myeloma
+    also_known_as:
+      - MM
+      - CAR-T
+      - bispecific
+      - BCMA
+      - GPRC5D
+    search_terms:
+      - multiple myeloma
+    overview: A plasma cell cancer with rapidly improving survival. Anti-CD38 quadruplets are first line, and T-cell
+      redirecting therapies have moved to first relapse.
+    workup:
+      - SLiM-CRAB criteria
+      - cytogenetics (del17p, t(4;14), 1q)
+      - whole-body low-dose CT or PET
+      - frailty score
+      - MRD
+      - exposure and refractoriness to lenalidomide and anti-CD38
+    guidelines:
+      - society: EHA
+        topic: Multiple myeloma (EHA-EMN / EHA-ESMO)
+        year: 2025
+      - society: IMWG
+        topic: Diagnostic, response and treatment recommendations
+        year: null
+      - society: NCCN
+        topic: Multiple Myeloma
+        year: null
+      - society: ASCO
+        topic: Treatment of multiple myeloma
+        year: null
+    where_guidelines_differ: Access to CAR-T and bispecifics drives real-world differences more than guideline text.
+      Whether to defer transplant in MRD-negative patients is unresolved.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: myeloma-01
+        stage: Smoldering
+        line: Early treatment
+        population: High risk
+        first_choice:
+          - Daratumumab for up to 3 years
+        alternatives:
+          - Active monitoring
+        evidence:
+          - AQUILA
+        fda_dates:
+          - '2025-11-06'
+        key_point: Exclude active myeloma first with modern imaging.
+      - id: myeloma-02
+        stage: Newly diagnosed
+        line: 1st line
+        population: Transplant-eligible
+        first_choice:
+          - Anti-CD38 antibody + VRd, autologous transplant, then lenalidomide-based maintenance
+        alternatives:
+          - Deferred transplant in selected patients
+        evidence:
+          - PERSEUS
+          - GMMG-HD7
+          - MIDAS
+        fda_dates: []
+        key_point: VTE, zoster and infection prophylaxis.
+      - id: myeloma-03
+        stage: Newly diagnosed
+        line: 1st line
+        population: Transplant-ineligible
+        first_choice:
+          - Daratumumab or isatuximab + VRd (fit)
+          - Daratumumab + lenalidomide-dexamethasone (frail)
+        alternatives:
+          - Lower-intensity VRd
+        evidence:
+          - CEPHEUS
+          - IMROZ
+          - MAIA
+        fda_dates:
+          - '2026-01-27'
+        key_point: Stop dexamethasone early in frail patients (IFM2017-03).
+      - id: myeloma-04
+        stage: Early relapse
+        line: 2nd to 3rd line
+        population: After proteasome inhibitor and lenalidomide
+        first_choice:
+          - Teclistamab + daratumumab
+          - Ciltacabtagene autoleucel
+          - Talquetamab + daratumumab with or without pomalidomide
+        alternatives:
+          - Iberdomide + daratumumab + dexamethasone
+          - Anti-CD38 + carfilzomib-dexamethasone
+          - Teclistamab alone
+        evidence:
+          - MajesTEC-3
+          - CARTITUDE-4
+          - MonumenTAL-3
+          - EXCALIBER-RRMM
+          - MajesTEC-9
+        fda_dates:
+          - '2026-03-05'
+          - '2026-08-13'
+          - '2026-12-10'
+        key_point: Check exact line and exposure requirements on each label. Infection prevention with immunoglobulin
+          replacement is essential.
+      - id: myeloma-05
+        stage: Relapse
+        line: 3rd line
+        population: Belantamab-eligible
+        first_choice:
+          - Belantamab mafodotin + bortezomib-dexamethasone
+        alternatives:
+          - Pomalidomide-based triplets
+          - Selinexor combinations
+        evidence:
+          - DREAMM-7
+        fda_dates:
+          - '2025-10-23'
+        key_point: US label requires at least 2 prior lines. Ophthalmic monitoring.
+      - id: myeloma-06
+        stage: Triple-class exposed
+        line: Later line
+        population: After proteasome inhibitor, IMiD and anti-CD38
+        first_choice:
+          - 'BCMA CAR-T: ciltacabtagene, idecabtagene or anitocabtagene autoleucel'
+          - 'BCMA bispecific: teclistamab, elranatamab or linvoseltamab'
+          - 'GPRC5D: talquetamab'
+        alternatives:
+          - Clinical trial
+        evidence:
+          - iMMagine-1
+          - MagnetisMM-3
+          - LINKER-MM1
+          - MonumenTAL-1
+        fda_dates:
+          - '2025-07-02'
+          - '2026-12-21'
+        key_point: 'Prefer CAR-T before a BCMA bispecific when possible. Talquetamab: taste, skin and nail effects.'
+  - id: rare-heme
+    name: AL amyloidosis, Waldenström macroglobulinemia and BPDCN
+    also_known_as:
+      - plasma cell disorders
+      - CD123
+    search_terms:
+      - AL amyloidosis
+      - Waldenstrom macroglobulinemia
+      - blastic plasmacytoid dendritic cell neoplasm
+    overview: Three uncommon blood disorders where early recognition changes outcome.
+    workup:
+      - 'AL: free light chains, tissue Congo red with typing, NT-proBNP and troponin'
+      - 'WM: MYD88/CXCR4, serum viscosity'
+      - 'BPDCN: CD123, CD4, CD56'
+    guidelines:
+      - society: NCCN
+        topic: Systemic Light Chain Amyloidosis; Waldenström Macroglobulinemia
+        year: null
+      - society: EHA
+        topic: AL amyloidosis (EHA-ISA)
+        year: null
+      - society: IWWM
+        topic: Waldenström consensus
+        year: null
+    where_guidelines_differ: Few randomized trials exist, so guidelines overlap closely.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: rare-heme-01
+        stage: AL amyloidosis
+        line: 1st line
+        population: Newly diagnosed
+        first_choice:
+          - Daratumumab + cyclophosphamide-bortezomib-dexamethasone
+        alternatives:
+          - Autologous transplant in selected patients
+        evidence:
+          - ANDROMEDA
+        fda_dates:
+          - '2025-11-19'
+        key_point: Cardiac stage determines survival; act fast.
+      - id: rare-heme-02
+        stage: Waldenström
+        line: 1st line
+        population: Symptomatic
+        first_choice:
+          - Zanubrutinib
+          - Bendamustine-rituximab
+        alternatives:
+          - Ibrutinib-rituximab
+          - Dexamethasone-rituximab-cyclophosphamide
+        evidence:
+          - ASPEN
+        fda_dates: []
+        key_point: Plasmapheresis for hyperviscosity before rituximab.
+      - id: rare-heme-03
+        stage: BPDCN
+        line: 1st line
+        population: CD123-positive
+        first_choice:
+          - Pivekimab sunirine
+          - Tagraxofusp
+        alternatives:
+          - ALL-type chemotherapy
+          - Transplant in first remission
+        evidence:
+          - CADENZA
+        fda_dates:
+          - '2026-05-27'
+        key_point: Capillary leak syndrome with tagraxofusp.
+  - id: hct-gvhd
+    name: Allogeneic transplant and graft-versus-host disease
+    also_known_as:
+      - GVHD
+      - HSCT
+      - MSC
+      - Treg
+      - TA-TMA
+    search_terms:
+      - graft-versus-host disease
+      - allogeneic hematopoietic
+    overview: Donor immune cells can cure leukemia but also attack the recipient. Prevention has improved with post-transplant
+      cyclophosphamide and engineered grafts.
+    workup:
+      - HLA matching and donor choice
+      - CMV status
+      - acute GVHD grading (MAGIC)
+      - chronic GVHD scoring (NIH 2014)
+      - complement and TMA markers
+    guidelines:
+      - society: EBMT
+        topic: Prophylaxis and management of GVHD
+        year: 2024
+      - society: ASTCT
+        topic: Transplant and cellular therapy guidelines
+        year: null
+      - society: NCCN
+        topic: Hematopoietic Cell Transplantation
+        year: null
+    where_guidelines_differ: 'Post-transplant cyclophosphamide is spreading from haploidentical to matched transplants.
+      MSC products are approved for different ages: children in the US, and adults and children in Japan.'
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: hct-gvhd-01
+        stage: Prophylaxis
+        line: Before transplant
+        population: Reduced-intensity, matched donor
+        first_choice:
+          - Post-transplant cyclophosphamide + tacrolimus + mycophenolate
+        alternatives:
+          - Calcineurin inhibitor + methotrexate with or without ATG or abatacept
+        evidence:
+          - BMT CTN 1703
+        fda_dates: []
+        key_point: Better GVHD-free, relapse-free survival.
+      - id: hct-gvhd-02
+        stage: Prophylaxis
+        line: Engineered graft
+        population: Matched donor, myeloablative conditioning, adult
+        first_choice:
+          - Tregzi (allogeneic regulatory T-cell immunotherapy) with single-agent prophylaxis
+        alternatives:
+          - Standard prophylaxis
+        evidence:
+          - Precision-T
+        fda_dates:
+          - '2026-06-30'
+        key_point: First regulatory T-cell product approved by FDA.
+      - id: hct-gvhd-03
+        stage: Acute GVHD
+        line: 1st line
+        population: Grade II–IV
+        first_choice:
+          - Systemic corticosteroids
+        alternatives:
+          - Topical therapy for grade I
+        evidence:
+          - EBMT guidance
+        fda_dates: []
+        key_point: Reassess at day 5–7.
+      - id: hct-gvhd-04
+        stage: Acute GVHD
+        line: Steroid-refractory
+        population: Age 12 or older; children
+        first_choice:
+          - Ruxolitinib
+          - Remestemcel-L (MSC) in children
+        alternatives:
+          - Extracorporeal photopheresis
+          - Clinical trial
+        evidence:
+          - REACH2
+          - MSB-GVHD001
+        fda_dates: []
+        key_point: Remestemcel-L is the first MSC therapy approved by FDA (December 2024).
+      - id: hct-gvhd-05
+        stage: Chronic GVHD
+        line: 2nd line
+        population: After steroids
+        first_choice:
+          - Ruxolitinib
+          - Belumosudil
+          - Axatilimab
+        alternatives:
+          - Ibrutinib
+          - Photopheresis
+        evidence:
+          - REACH3
+          - ROCKstar
+          - AGAVE-201
+        fda_dates: []
+        key_point: Axatilimab blocks CSF-1R and targets fibrosis-driving macrophages.
+      - id: hct-gvhd-06
+        stage: Complication
+        line: Transplant-associated TMA
+        population: High risk
+        first_choice:
+          - Narsoplimab
+        alternatives:
+          - Eculizumab
+          - Withdraw calcineurin inhibitor
+        evidence: []
+        fda_dates:
+          - '2025-12-23'
+        key_point: MASP-2 inhibitor. Look for hypertension, proteinuria and schistocytes.

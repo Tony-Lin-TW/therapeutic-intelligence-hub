@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.env
+.streamlit/secrets.toml
+# Built from the YAML and JSON on demand
+data_curated/knowledge.db
+data_curated/knowledge.jsonl
+data_curated/*.tmp
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.streamlit/

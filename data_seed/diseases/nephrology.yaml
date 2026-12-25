@@ -1,0 +1,427 @@
+area: nephrology
+area_label: Nephrology
+group: Nephrology
+diseases:
+  - id: ckd
+    name: Chronic kidney disease
+    also_known_as:
+      - SGLT2
+      - finerenone
+      - albuminuria
+      - anemia
+    search_terms:
+      - chronic kidney disease
+    overview: 'Often silent until late. Four drug groups now slow progression: RAS inhibitors, SGLT2 inhibitors,
+      non-steroidal MRA and GLP-1 agonists.'
+    workup:
+      - eGFR (creatinine and cystatin C) and urine albumin-creatinine ratio
+      - KFRE risk
+      - ultrasound
+      - hemoglobin, iron, phosphate, PTH, bicarbonate
+    guidelines:
+      - society: KDIGO
+        topic: CKD evaluation and management
+        year: 2024
+      - society: KDIGO
+        topic: Anemia in CKD
+        year: 2026
+      - society: KDIGO
+        topic: Diabetes in CKD
+        year: 2022
+      - society: ESC/ERA
+        topic: Cardiovascular disease and CKD
+        year: 2026
+    where_guidelines_differ: KDIGO has a CKD drug-therapy update in public review (October 2026), so expect stronger
+      advice on combination treatment.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: ckd-01
+        stage: Any CKD
+        line: Foundation
+        population: Albuminuria or eGFR below 45
+        first_choice:
+          - ACE inhibitor or ARB at maximal tolerated dose + SGLT2 inhibitor + statin
+        alternatives:
+          - Blood pressure target near 120 systolic if tolerated
+        evidence:
+          - DAPA-CKD
+          - EMPA-KIDNEY
+          - SPRINT
+        fda_dates: []
+        key_point: Continue SGLT2 inhibitor until dialysis.
+      - id: ckd-02
+        stage: Diabetic CKD
+        line: Add-on
+        population: Albuminuria despite foundation
+        first_choice:
+          - Finerenone
+          - Semaglutide
+        alternatives:
+          - Start finerenone and SGLT2 inhibitor together
+        evidence:
+          - FIDELIO-DKD
+          - FLOW
+          - CONFIDENCE
+        fda_dates: []
+        key_point: Monitor potassium.
+      - id: ckd-03
+        stage: Anemia
+        line: Treatment
+        population: Hemoglobin low, iron replete
+        first_choice:
+          - Erythropoiesis-stimulating agent
+        alternatives:
+          - HIF prolyl hydroxylase inhibitor by region
+        evidence:
+          - TREAT
+          - ASCEND-D
+        fda_dates: []
+        key_point: Correct iron first (IV in dialysis). Avoid normalizing hemoglobin.
+      - id: ckd-04
+        stage: Hyperkalemia
+        line: Treatment
+        population: Limits RAS inhibition
+        first_choice:
+          - Patiromer
+          - Sodium zirconium cyclosilicate
+        alternatives:
+          - Diuretic
+          - Diet review
+        evidence:
+          - DIAMOND
+        fda_dates: []
+        key_point: Keep, rather than stop, the RAS inhibitor.
+      - id: ckd-05
+        stage: Kidney failure
+        line: Replacement
+        population: eGFR below 15 with symptoms
+        first_choice:
+          - Preemptive transplant
+          - Home or in-center dialysis
+        alternatives:
+          - Conservative care
+        evidence:
+          - IDEAL
+        fda_dates: []
+        key_point: Refer for transplant at eGFR near 20.
+  - id: igan
+    name: IgA nephropathy
+    also_known_as:
+      - APRIL
+      - sibeprenlimab
+      - atacicept
+      - sparsentan
+    search_terms:
+      - IgA nephropathy
+    overview: The most common primary glomerular disease, with a high lifetime risk of kidney failure. Treatment
+      now targets the production of abnormal IgA as well as its consequences.
+    workup:
+      - Kidney biopsy with MEST-C score
+      - proteinuria (goal below 0.5 g/day)
+      - blood pressure
+      - exclude secondary causes
+    guidelines:
+      - society: KDIGO
+        topic: IgA nephropathy and IgA vasculitis
+        year: 2025
+    where_guidelines_differ: KDIGO 2025 lowered the proteinuria target and recommends treating nephron loss and
+      immune drivers at the same time. APRIL pathway inhibitors came after its text was finalized.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: igan-01
+        stage: At risk of progression
+        line: Supportive
+        population: Proteinuria 0.5 g/day or more
+        first_choice:
+          - RAS inhibitor or sparsentan + SGLT2 inhibitor
+        alternatives:
+          - Atrasentan
+        evidence:
+          - PROTECT
+          - ALIGN
+          - DAPA-CKD
+        fda_dates:
+          - '2025-04-02'
+        key_point: Endothelin blockade is teratogenic; watch for fluid retention.
+      - id: igan-02
+        stage: At risk of progression
+        line: Immune-directed
+        population: Persistent proteinuria
+        first_choice:
+          - Sibeprenlimab
+          - Atacicept
+          - Targeted-release budesonide
+        alternatives:
+          - Iptacopan
+          - Systemic steroids at reduced dose
+        evidence:
+          - VISIONARY
+          - ORIGIN 3
+          - NefIgArd
+          - APPLAUSE-IgAN
+          - TESTING
+        fda_dates:
+          - '2025-11-25'
+          - '2026-07-07'
+        key_point: APRIL or BAFF/APRIL inhibition lowers galactose-deficient IgA1. Approvals rest on proteinuria.
+      - id: igan-03
+        stage: Rapidly progressive
+        line: Rescue
+        population: Crescentic
+        first_choice:
+          - Glucocorticoid + cyclophosphamide
+        alternatives:
+          - Supportive if chronic scarring
+        evidence:
+          - KDIGO 2025
+        fda_dates: []
+        key_point: Biopsy guides decision.
+  - id: nephrotic
+    name: Membranous nephropathy, minimal change disease and FSGS
+    also_known_as:
+      - rituximab
+      - obinutuzumab
+      - anti-PLA2R
+      - nephrotic syndrome
+    search_terms:
+      - membranous nephropathy
+      - minimal change disease
+      - focal segmental glomerulosclerosis
+      - nephrotic syndrome
+    overview: Podocyte diseases that cause heavy proteinuria. Autoantibodies (PLA2R, nephrin) are redefining diagnosis
+      and treatment.
+    workup:
+      - Anti-PLA2R
+      - kidney biopsy
+      - hepatitis B/C, HIV, cancer screening
+      - genetic testing in steroid-resistant disease
+      - albumin and VTE risk
+    guidelines:
+      - society: KDIGO
+        topic: Glomerular diseases
+        year: 2021
+      - society: KDIGO
+        topic: Nephrotic syndrome in children
+        year: 2025
+    where_guidelines_differ: Obinutuzumab gained an FDA indication for relapsing childhood nephrotic syndrome in
+      September 2026, after current KDIGO texts were written.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: nephrotic-01
+        stage: Membranous
+        line: Risk-based
+        population: Moderate to high risk
+        first_choice:
+          - Rituximab
+        alternatives:
+          - Tacrolimus
+          - Cyclophosphamide + steroids if very high risk
+        evidence:
+          - MENTOR
+          - GEMRITUX
+        fda_dates: []
+        key_point: Follow anti-PLA2R titers.
+      - id: nephrotic-02
+        stage: Minimal change
+        line: 1st line
+        population: Adult or child
+        first_choice:
+          - Prednisolone
+        alternatives:
+          - Calcineurin inhibitor
+          - Rituximab if relapsing
+        evidence:
+          - RIFIREINS
+        fda_dates: []
+        key_point: Adults respond more slowly.
+      - id: nephrotic-03
+        stage: Childhood nephrotic syndrome
+        line: Relapsing
+        population: Frequently relapsing or steroid-dependent, age 2 or older
+        first_choice:
+          - Obinutuzumab
+        alternatives:
+          - Rituximab
+          - Mycophenolate
+          - Levamisole
+        evidence:
+          - INShore
+        fda_dates:
+          - '2026-09-25'
+        key_point: Hepatitis B screen and immunoglobulin monitoring.
+      - id: nephrotic-04
+        stage: FSGS
+        line: Primary
+        population: Nephrotic
+        first_choice:
+          - Prednisolone, then calcineurin inhibitor
+        alternatives:
+          - Sparsentan (check label)
+          - Inaxaplin for APOL1 disease in trials
+        evidence:
+          - DUPLEX
+        fda_dates: []
+        key_point: Exclude genetic and secondary forms before immunosuppression.
+  - id: complement-kidney
+    name: C3 glomerulopathy, atypical HUS and TTP
+    also_known_as:
+      - iptacopan
+      - pegcetacoplan
+      - complement
+    search_terms:
+      - C3 glomerulopathy
+      - atypical hemolytic uremic syndrome
+      - thrombotic thrombocytopenic purpura
+    overview: Diseases of uncontrolled complement activation. Oral and subcutaneous complement drugs have replaced
+      empirical immunosuppression.
+    workup:
+      - C3, C4, complement functional and genetic tests
+      - monoclonal protein in older adults
+      - ADAMTS13 to exclude TTP
+      - Shiga toxin
+    guidelines:
+      - society: KDIGO
+        topic: Glomerular diseases; complement controversies conference
+        year: null
+      - society: ERKNet
+        topic: Atypical HUS
+        year: null
+    where_guidelines_differ: Duration of complement inhibition in atypical HUS is increasingly individualized.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: complement-kidney-01
+        stage: C3 glomerulopathy
+        line: Treatment
+        population: Proteinuric
+        first_choice:
+          - Iptacopan
+          - Pegcetacoplan
+        alternatives:
+          - Mycophenolate + steroids
+        evidence:
+          - APPEAR-C3G
+          - VALIANT
+        fda_dates: []
+        key_point: Vaccinate against encapsulated bacteria.
+      - id: complement-kidney-02
+        stage: Atypical HUS
+        line: Treatment
+        population: Suspected, TTP excluded
+        first_choice:
+          - Eculizumab or ravulizumab promptly
+        alternatives:
+          - Plasma exchange until diagnosis
+        evidence:
+          - Eculizumab aHUS trials
+        fda_dates: []
+        key_point: Supervised stopping is possible in some genotypes.
+      - id: complement-kidney-03
+        stage: TTP
+        line: Emergency
+        population: ADAMTS13 below 10%
+        first_choice:
+          - Plasma exchange + steroid + caplacizumab + rituximab
+        alternatives:
+          - Recombinant ADAMTS13 for congenital TTP
+        evidence:
+          - HERCULES
+        fda_dates: []
+        key_point: Do not wait for ADAMTS13 result.
+  - id: adpkd-transplant
+    name: Polycystic kidney disease and kidney transplantation
+    also_known_as:
+      - tolvaptan
+      - rejection
+      - belatacept
+    search_terms:
+      - polycystic kidney disease
+      - kidney transplantation
+    overview: The commonest inherited kidney disease, and the best treatment for kidney failure from any cause.
+    workup:
+      - Total kidney volume (Mayo class)
+      - family history and genetics
+      - donor-specific antibodies
+      - BK and CMV surveillance
+    guidelines:
+      - society: KDIGO
+        topic: ADPKD
+        year: 2025
+      - society: KDIGO
+        topic: Transplant candidate and recipient care
+        year: null
+      - society: Transplantation Society
+        topic: Antibody-mediated rejection consensus
+        year: null
+    where_guidelines_differ: CD38-directed treatment of antibody-mediated rejection is promising and not yet in
+      formal guidance.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: adpkd-transplant-01
+        stage: ADPKD
+        line: Disease-modifying
+        population: Rapid progression risk
+        first_choice:
+          - Tolvaptan
+        alternatives:
+          - Blood pressure below 110/75 in young patients
+        evidence:
+          - TEMPO 3:4
+          - REPRISE
+          - HALT-PKD
+        fda_dates: []
+        key_point: Monthly liver tests; high water intake.
+      - id: adpkd-transplant-02
+        stage: Transplant
+        line: Maintenance
+        population: Standard risk
+        first_choice:
+          - Tacrolimus + mycophenolate with or without steroid
+        alternatives:
+          - Belatacept (EBV-positive)
+          - mTOR inhibitor
+        evidence:
+          - SYMPHONY
+          - BENEFIT
+        fda_dates: []
+        key_point: Monitor levels and interactions.
+      - id: adpkd-transplant-03
+        stage: Transplant
+        line: Rejection
+        population: T-cell mediated
+        first_choice:
+          - Steroid pulse
+          - antithymocyte globulin if severe
+        alternatives:
+          - Optimize baseline drugs
+        evidence:
+          - Standard practice
+        fda_dates: []
+        key_point: Biopsy first.
+      - id: adpkd-transplant-04
+        stage: Transplant
+        line: Rejection
+        population: Antibody-mediated
+        first_choice:
+          - Optimize immunosuppression
+          - IVIG with plasma exchange if early
+        alternatives:
+          - Anti-CD38 antibody (felzartamab) in trials
+        evidence:
+          - Felzartamab phase 2
+        fda_dates: []
+        key_point: Evidence is limited.

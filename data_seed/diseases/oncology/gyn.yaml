@@ -1,0 +1,499 @@
+area: oncology
+area_label: Oncology
+group: Gynecologic oncology
+diseases:
+  - id: ovarian
+    name: Ovarian, fallopian tube and primary peritoneal cancer
+    also_known_as:
+      - HRD
+      - BRCA
+      - folate receptor alpha
+      - platinum-resistant
+    search_terms:
+      - ovarian cancer
+    overview: Usually diagnosed at stage III–IV. Outcome depends on complete surgical removal, platinum sensitivity,
+      and BRCA/HRD status, which predicts PARP inhibitor benefit.
+    workup:
+      - CA-125, CT and expert review of resectability
+      - germline and somatic BRCA1/2 with HRD score at diagnosis
+      - folate receptor alpha, PD-L1 and HER2 IHC at relapse
+      - histologic subtype
+    guidelines:
+      - society: ESMO
+        topic: Epithelial ovarian cancer (with ESGO)
+        year: null
+      - society: NCCN
+        topic: Ovarian Cancer
+        year: null
+      - society: ASCO
+        topic: Neoadjuvant chemotherapy and PARP inhibitors
+        year: 2025
+      - society: JSGO
+        topic: Ovarian cancer guidelines
+        year: 2025
+    where_guidelines_differ: PARP inhibitor indications have been narrowed after survival updates; agencies differ
+      on niraparib use in HRD-negative disease.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: ovarian-01
+        stage: Early
+        line: Surgery
+        population: Stage I
+        first_choice:
+          - Complete surgical staging, with carboplatin-paclitaxel for high grade or stage IC and above
+        alternatives:
+          - Observation for stage IA–IB low grade
+          - Fertility-sparing surgery
+        evidence:
+          - ICON1/ACTION
+        fda_dates: []
+        key_point: Avoid tumor rupture.
+      - id: ovarian-02
+        stage: Advanced
+        line: 1st line
+        population: Stage III–IV
+        first_choice:
+          - Primary cytoreduction then carboplatin-paclitaxel, with or without bevacizumab
+        alternatives:
+          - Neoadjuvant chemotherapy with interval surgery (HIPEC in selected cases)
+        evidence:
+          - TRUST
+          - CHORUS
+          - GOG-218
+          - ICON7
+        fda_dates: []
+        key_point: The goal is no visible residual disease.
+      - id: ovarian-03
+        stage: Advanced
+        line: Maintenance
+        population: BRCA1/2-mutated
+        first_choice:
+          - Olaparib for 2 years, with or without bevacizumab
+        alternatives:
+          - Niraparib
+        evidence:
+          - SOLO1
+          - PAOLA-1
+        fda_dates: []
+        key_point: Seven-year survival data support possible cure in some patients.
+      - id: ovarian-04
+        stage: Advanced
+        line: Maintenance
+        population: HRD-positive, BRCA wild-type
+        first_choice:
+          - Olaparib + bevacizumab
+          - Niraparib
+        alternatives:
+          - Bevacizumab
+        evidence:
+          - PAOLA-1
+          - PRIMA
+        fda_dates: []
+        key_point: Monitor blood counts and blood pressure. Small MDS/AML risk.
+      - id: ovarian-05
+        stage: Advanced
+        line: Maintenance
+        population: HRD-negative
+        first_choice:
+          - Bevacizumab
+        alternatives:
+          - Observation
+          - Niraparib in selected patients
+        evidence:
+          - GOG-218
+          - PRIMA
+        fda_dates: []
+        key_point: PARP inhibitor benefit is small here.
+      - id: ovarian-06
+        stage: Recurrent
+        line: Platinum-sensitive
+        population: Relapse more than 6 months after platinum
+        first_choice:
+          - Platinum doublet, with or without bevacizumab
+        alternatives:
+          - Secondary cytoreduction if likely complete
+          - PARP inhibitor maintenance if BRCA-mutated and not used
+        evidence:
+          - DESKTOP III
+          - OCEANS
+          - SOLO2
+        fda_dates: []
+        key_point: Consider time since last PARP inhibitor.
+      - id: ovarian-07
+        stage: Recurrent
+        line: Platinum-resistant
+        population: Folate receptor alpha high
+        first_choice:
+          - Mirvetuximab soravtansine
+        alternatives:
+          - Chemotherapy with or without bevacizumab
+        evidence:
+          - MIRASOL
+        fda_dates: []
+        key_point: Eye examinations and steroid eye drops are required.
+      - id: ovarian-08
+        stage: Recurrent
+        line: Platinum-resistant
+        population: After bevacizumab, 1–3 prior regimens
+        first_choice:
+          - Relacorilant + nab-paclitaxel
+        alternatives:
+          - Weekly paclitaxel, liposomal doxorubicin, topotecan or gemcitabine
+        evidence:
+          - ROSELLA
+        fda_dates:
+          - '2026-03-25'
+        key_point: Selective glucocorticoid receptor antagonist; contraindicated when steroids are essential.
+      - id: ovarian-09
+        stage: Recurrent
+        line: Platinum-resistant
+        population: PD-L1 CPS 1 or higher, 1–2 prior regimens
+        first_choice:
+          - Pembrolizumab + weekly paclitaxel, with or without bevacizumab
+        alternatives:
+          - Weekly paclitaxel + bevacizumab
+        evidence:
+          - KEYNOTE-B96
+          - AURELIA
+        fda_dates:
+          - '2026-02-10'
+        key_point: First immunotherapy regimen with a survival advantage in this setting.
+      - id: ovarian-10
+        stage: Recurrent
+        line: Low-grade serous
+        population: KRAS-mutated
+        first_choice:
+          - Avutometinib + defactinib
+        alternatives:
+          - Letrozole
+          - Trametinib
+        evidence:
+          - RAMP 201
+        fda_dates:
+          - '2025-05-08'
+        key_point: Poorly responsive to chemotherapy.
+  - id: endometrial
+    name: Endometrial cancer
+    also_known_as:
+      - uterine cancer
+      - POLE
+      - dMMR
+      - p53
+    search_terms:
+      - endometrial cancer
+      - endometrial carcinoma
+    overview: Four molecular classes (POLE-mutated, MMR-deficient, p53-abnormal, no specific profile) now guide
+      adjuvant therapy and advanced treatment.
+    workup:
+      - POLE sequencing, MMR and p53 IHC for all
+      - HER2 in p53-abnormal
+      - ER/PR
+      - Lynch testing
+      - sentinel node mapping
+    guidelines:
+      - society: ESGO
+        topic: Endometrial carcinoma (with ESTRO and ESP)
+        year: 2025
+      - society: ESMO
+        topic: Endometrial cancer
+        year: null
+      - society: NCCN
+        topic: Uterine Neoplasms
+        year: null
+      - society: ASCO
+        topic: Systemic therapy for endometrial cancer
+        year: null
+    where_guidelines_differ: FIGO 2023 staging includes molecular class, but some US centers still use FIGO 2009,
+      so check which staging a paper uses.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: endometrial-01
+        stage: Early
+        line: Surgery
+        population: Low risk
+        first_choice:
+          - Hysterectomy, bilateral salpingo-oophorectomy, sentinel nodes
+          - no adjuvant therapy
+        alternatives:
+          - Progestin therapy for fertility preservation
+        evidence:
+          - LAP2
+        fda_dates: []
+        key_point: Minimally invasive surgery is preferred.
+      - id: endometrial-02
+        stage: Early
+        line: Adjuvant
+        population: Intermediate and high-intermediate risk
+        first_choice:
+          - Vaginal brachytherapy
+        alternatives:
+          - Pelvic radiotherapy if substantial LVSI or node-positive
+        evidence:
+          - PORTEC-2
+        fda_dates: []
+        key_point: Omit adjuvant therapy for POLE-mutated stage I–II.
+      - id: endometrial-03
+        stage: Early
+        line: Adjuvant
+        population: High risk or p53-abnormal
+        first_choice:
+          - Chemotherapy with radiotherapy
+        alternatives:
+          - Sequential chemotherapy and brachytherapy
+        evidence:
+          - PORTEC-3
+        fda_dates: []
+        key_point: Largest chemotherapy benefit is in p53-abnormal tumors.
+      - id: endometrial-04
+        stage: Advanced
+        line: 1st line
+        population: dMMR/MSI-H
+        first_choice:
+          - Carboplatin-paclitaxel + dostarlimab, pembrolizumab or durvalumab, then maintenance
+        alternatives:
+          - PD-1 inhibitor alone where approved
+        evidence:
+          - RUBY
+          - NRG-GY018
+          - DUO-E
+        fda_dates: []
+        key_point: One of the largest immunotherapy effects in solid tumors.
+      - id: endometrial-05
+        stage: Advanced
+        line: 1st line
+        population: pMMR
+        first_choice:
+          - Carboplatin-paclitaxel + dostarlimab or pembrolizumab
+        alternatives:
+          - Durvalumab with olaparib maintenance (region-specific)
+          - Add trastuzumab for HER2-positive serous
+        evidence:
+          - RUBY
+          - NRG-GY018
+          - DUO-E
+        fda_dates: []
+        key_point: Benefit is smaller than in dMMR.
+      - id: endometrial-06
+        stage: Advanced
+        line: 2nd line
+        population: pMMR, no prior immunotherapy
+        first_choice:
+          - Lenvatinib + pembrolizumab
+        alternatives:
+          - Doxorubicin or weekly paclitaxel
+        evidence:
+          - KEYNOTE-775
+        fda_dates: []
+        key_point: Hypertension and fatigue often need dose reduction.
+      - id: endometrial-07
+        stage: Advanced
+        line: 2nd line
+        population: HER2 IHC 3+
+        first_choice:
+          - Trastuzumab deruxtecan
+        alternatives:
+          - Chemotherapy
+        evidence:
+          - DESTINY-PanTumor02
+        fda_dates: []
+        key_point: High response rate in endometrial cancer.
+      - id: endometrial-08
+        stage: Advanced
+        line: Any line
+        population: Low grade, ER/PR-positive, slow growing
+        first_choice:
+          - Progestin or letrozole + everolimus
+        alternatives:
+          - Aromatase inhibitor + CDK4/6 inhibitor (off label)
+        evidence:
+          - GOG-3007
+        fda_dates: []
+        key_point: Useful where chemotherapy should be avoided.
+  - id: cervical
+    name: Cervical cancer
+    also_known_as:
+      - HPV
+      - tisotumab vedotin
+    search_terms:
+      - cervical cancer
+    overview: Almost entirely preventable by HPV vaccination and screening. Locally advanced disease is cured with
+      chemoradiotherapy, now combined with immunotherapy.
+    workup:
+      - Pelvic MRI
+      - PET-CT
+      - PD-L1 CPS
+      - HIV test
+      - renal function and hydronephrosis
+      - FIGO 2018 stage
+    guidelines:
+      - society: ESGO
+        topic: Cervical cancer (with ESTRO and ESP)
+        year: null
+      - society: ESMO
+        topic: Cervical cancer
+        year: null
+      - society: NCCN
+        topic: Cervical Cancer
+        year: null
+      - society: WHO
+        topic: Screening and treatment of cervical pre-cancer
+        year: null
+    where_guidelines_differ: High-income guidelines include pembrolizumab with chemoradiotherapy for higher stages;
+      induction chemotherapy (INTERLACE) offers an affordable alternative and is weighted differently by region.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: cervical-01
+        stage: Prevention
+        line: Screening
+        population: General population
+        first_choice:
+          - HPV vaccination
+          - HPV-based screening
+        alternatives:
+          - Self-collected HPV sampling
+        evidence:
+          - WHO elimination strategy
+        fda_dates: []
+        key_point: Treat high-grade lesions by excision or ablation.
+      - id: cervical-02
+        stage: Early
+        line: Surgery
+        population: Low-risk, up to 2 cm, limited invasion
+        first_choice:
+          - Simple hysterectomy or conization with nodal assessment
+        alternatives:
+          - Radical trachelectomy for fertility
+        evidence:
+          - SHAPE
+        fda_dates: []
+        key_point: Lower urinary morbidity than radical hysterectomy.
+      - id: cervical-03
+        stage: Early
+        line: Surgery
+        population: IB1–IB2, IIA1
+        first_choice:
+          - Open radical hysterectomy with nodal assessment
+        alternatives:
+          - Chemoradiotherapy
+        evidence:
+          - LACC
+        fda_dates: []
+        key_point: Minimally invasive radical surgery had worse survival.
+      - id: cervical-04
+        stage: Locally advanced
+        line: Definitive
+        population: IB3–IVA
+        first_choice:
+          - Cisplatin chemoradiotherapy + brachytherapy, with pembrolizumab for FIGO III–IVA
+        alternatives:
+          - Induction carboplatin-paclitaxel then chemoradiotherapy
+        evidence:
+          - KEYNOTE-A18
+          - INTERLACE
+        fda_dates: []
+        key_point: Finish within 8 weeks. Brachytherapy is essential.
+      - id: cervical-05
+        stage: Metastatic
+        line: 1st line
+        population: PD-L1 CPS 1 or higher
+        first_choice:
+          - Platinum-paclitaxel + pembrolizumab, with or without bevacizumab
+        alternatives:
+          - Atezolizumab-bevacizumab-chemotherapy
+        evidence:
+          - KEYNOTE-826
+          - BEATcc
+        fda_dates: []
+        key_point: Bevacizumab raises fistula risk after pelvic radiotherapy.
+      - id: cervical-06
+        stage: Metastatic
+        line: 2nd line
+        population: After platinum
+        first_choice:
+          - Tisotumab vedotin
+        alternatives:
+          - Cemiplimab if no prior immunotherapy
+          - Trastuzumab deruxtecan if HER2 IHC 3+
+        evidence:
+          - innovaTV 301
+          - EMPOWER-Cervical 1
+        fda_dates: []
+        key_point: Ocular toxicity needs eye care before each dose.
+  - id: gtn
+    name: Gestational trophoblastic neoplasia
+    also_known_as:
+      - molar pregnancy
+      - choriocarcinoma
+      - hCG
+    search_terms:
+      - gestational trophoblastic
+    overview: A rare tumor of placental tissue that is almost always curable, monitored entirely by hCG.
+    workup:
+      - Serial hCG
+      - chest imaging
+      - FIGO/WHO score
+      - pelvic ultrasound
+      - brain MRI if lung metastases
+    guidelines:
+      - society: ESMO
+        topic: Gestational trophoblastic disease
+        year: null
+      - society: NCCN
+        topic: Gestational Trophoblastic Neoplasia
+        year: null
+      - society: EOTTD
+        topic: Practical guidelines
+        year: null
+    where_guidelines_differ: Little disagreement. Outcomes are best in specialized national centers.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: gtn-01
+        stage: Low risk
+        line: 1st line
+        population: WHO score 0–6
+        first_choice:
+          - Methotrexate with folinic acid
+          - Actinomycin D
+        alternatives:
+          - Hysterectomy if childbearing complete
+        evidence:
+          - GOG-174
+        fda_dates: []
+        key_point: Continue for about 3 cycles after hCG normalizes.
+      - id: gtn-02
+        stage: High risk
+        line: 1st line
+        population: WHO score 7 or higher
+        first_choice:
+          - EMA-CO
+        alternatives:
+          - Low-dose etoposide-cisplatin induction for very high burden
+        evidence:
+          - Cohort data
+        fda_dates: []
+        key_point: Avoid biopsy of vascular lesions.
+      - id: gtn-03
+        stage: Resistant
+        line: Salvage
+        population: Chemotherapy-resistant
+        first_choice:
+          - Pembrolizumab
+          - Avelumab for low-risk resistant disease
+        alternatives:
+          - Platinum-etoposide combinations
+        evidence:
+          - TROPHIMMUN
+        fda_dates: []
+        key_point: PD-L1 is strongly expressed.

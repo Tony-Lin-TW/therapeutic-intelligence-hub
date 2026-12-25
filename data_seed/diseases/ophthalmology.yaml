@@ -1,0 +1,372 @@
+area: ophthalmology
+area_label: Ophthalmology
+group: Ophthalmology
+diseases:
+  - id: amd
+    name: Age-related macular degeneration
+    also_known_as:
+      - anti-VEGF
+      - geographic atrophy
+      - complement
+    search_terms:
+      - macular degeneration
+    overview: The leading cause of irreversible vision loss in older adults of European ancestry. Wet disease responds
+      to anti-VEGF injections; dry disease with geographic atrophy can now be slowed but not reversed.
+    workup:
+      - OCT and OCT angiography
+      - fluorescein angiography in selected cases
+      - fundus autofluorescence
+      - exclude polypoidal vasculopathy in Asian patients
+    guidelines:
+      - society: AAO
+        topic: Age-related macular degeneration Preferred Practice Pattern
+        year: 2024
+      - society: EURETINA
+        topic: Neovascular AMD
+        year: null
+      - society: NICE
+        topic: AMD (NG82)
+        year: null
+    where_guidelines_differ: Neither complement inhibitor for geographic atrophy is authorized in the EU, while
+      FDA approved both. Bevacizumab is used off label widely; an ophthalmic formulation is now FDA approved.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: amd-01
+        stage: Neovascular
+        line: 1st line
+        population: Active
+        first_choice:
+          - Faricimab
+          - High-dose or standard aflibercept
+          - Ranibizumab
+          - Bevacizumab
+        alternatives:
+          - Bevacizumab-vikg
+          - Port delivery ranibizumab
+        evidence:
+          - TENAYA/LUCERNE
+          - PULSAR
+          - CATT
+        fda_dates:
+          - '2026-07-24'
+        key_point: Treat-and-extend lowers injection burden.
+      - id: amd-02
+        stage: Geographic atrophy
+        line: Slowing
+        population: Threatening the fovea
+        first_choice:
+          - Pegcetacoplan
+          - Avacincaptad pegol
+        alternatives:
+          - Observation
+        evidence:
+          - OAKS/DERBY
+          - GATHER2
+        fda_dates: []
+        key_point: No vision gain. Risk of new exudative disease and rare vasculitis.
+      - id: amd-03
+        stage: Intermediate dry
+        line: Prevention
+        population: Large drusen
+        first_choice:
+          - AREDS2 supplement
+          - stop smoking
+        alternatives:
+          - Photobiomodulation
+        evidence:
+          - AREDS2
+        fda_dates: []
+        key_point: No beta-carotene in smokers.
+  - id: dr-dme
+    name: Diabetic retinopathy, macular edema and retinal vein occlusion
+    also_known_as:
+      - DME
+      - PDR
+      - RVO
+    search_terms:
+      - diabetic retinopathy
+      - diabetic macular edema
+      - retinal vein occlusion
+    overview: A preventable cause of blindness in working-age adults. Systemic control and screening matter as much
+      as injections.
+    workup:
+      - Annual dilated or photographic screening
+      - OCT
+      - wide-field imaging
+      - HbA1c, blood pressure and kidney status
+    guidelines:
+      - society: AAO
+        topic: Diabetic retinopathy; retinal vein occlusions
+        year: 2024
+      - society: ICO
+        topic: Diabetic eye care
+        year: null
+      - society: ADA
+        topic: 'Standards of Care: retinopathy'
+        year: 2026
+    where_guidelines_differ: Low-resource guidelines favor laser and bevacizumab; high-income settings use longer-acting
+      drugs.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: dr-dme-01
+        stage: Diabetic macular edema
+        line: 1st line
+        population: Center-involving with vision loss
+        first_choice:
+          - Faricimab
+          - Aflibercept
+          - Ranibizumab
+          - Bevacizumab if vision is good
+        alternatives:
+          - Dexamethasone implant
+        evidence:
+          - YOSEMITE/RHINE
+          - PHOTON
+          - Protocol T
+        fda_dates: []
+        key_point: Observe if vision is 20/25 or better (Protocol V).
+      - id: dr-dme-02
+        stage: Proliferative retinopathy
+        line: Treatment
+        population: High-risk
+        first_choice:
+          - Panretinal photocoagulation
+          - Anti-VEGF if follow-up is reliable
+        alternatives:
+          - Vitrectomy
+        evidence:
+          - Protocol S
+        fda_dates: []
+        key_point: Loss to follow-up on anti-VEGF alone is dangerous.
+      - id: dr-dme-03
+        stage: Retinal vein occlusion
+        line: 1st line
+        population: Macular edema
+        first_choice:
+          - Anti-VEGF
+        alternatives:
+          - Dexamethasone implant
+        evidence:
+          - BALATON/COMINO
+          - LEAVO
+        fda_dates: []
+        key_point: Check blood pressure and glaucoma.
+  - id: glaucoma
+    name: Glaucoma
+    also_known_as:
+      - SLT
+      - prostaglandin
+      - MIGS
+    search_terms:
+      - glaucoma
+    overview: Progressive optic nerve damage. Lowering eye pressure is the only proven treatment.
+    workup:
+      - Pressure, gonioscopy, corneal thickness, OCT of nerve fiber layer, visual fields
+    guidelines:
+      - society: EGS
+        topic: Terminology and guidelines for glaucoma (6th edition)
+        year: 2025
+      - society: AAO
+        topic: Primary open-angle glaucoma
+        year: null
+      - society: NICE
+        topic: Glaucoma (NG81)
+        year: 2022
+    where_guidelines_differ: NICE and EGS offer selective laser trabeculoplasty as a first treatment; US practice
+      more often begins with drops.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: glaucoma-01
+        stage: Open-angle
+        line: 1st line
+        population: New diagnosis
+        first_choice:
+          - Selective laser trabeculoplasty
+          - Prostaglandin analog
+        alternatives:
+          - Beta-blocker, alpha agonist or carbonic anhydrase inhibitor
+        evidence:
+          - LiGHT
+        fda_dates: []
+        key_point: Set a target pressure.
+      - id: glaucoma-02
+        stage: Open-angle
+        line: Escalation
+        population: Progressing
+        first_choice:
+          - Combination drops
+          - Netarsudil
+          - Sustained-release implant
+        alternatives:
+          - Minimally invasive surgery with cataract surgery
+          - Trabeculectomy or tube
+        evidence:
+          - TAGS
+          - PTVT
+        fda_dates: []
+        key_point: Earlier surgery if advanced at diagnosis.
+      - id: glaucoma-03
+        stage: Acute angle closure
+        line: Emergency
+        population: Painful red eye
+        first_choice:
+          - Lower pressure medically, then laser iridotomy
+        alternatives:
+          - Lens extraction
+        evidence:
+          - EAGLE
+        fda_dates: []
+        key_point: Treat the other eye.
+  - id: dry-eye-ted
+    name: Dry eye disease and thyroid eye disease
+    also_known_as:
+      - IGF-1R
+      - veligrotug
+      - acoltremon
+    search_terms:
+      - dry eye
+      - thyroid eye disease
+      - Graves orbitopathy
+    overview: Two ocular surface and orbital diseases with new targeted drugs. IGF-1 receptor blockade reduces proptosis
+      without surgery.
+    workup:
+      - Tear osmolarity, meibomian imaging
+      - 'TED: clinical activity score, orbit imaging, color vision, thyroid status, hearing test'
+    guidelines:
+      - society: TFOS
+        topic: DEWS III dry eye report
+        year: 2025
+      - society: ETA/EUGOGO
+        topic: Graves orbitopathy
+        year: 2021
+      - society: ATA/ETA
+        topic: Thyroid eye disease consensus
+        year: 2022
+    where_guidelines_differ: European guidance keeps IV methylprednisolone with mycophenolate first; US practice
+      uses IGF-1R antibodies earlier.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: dry-eye-ted-01
+        stage: Dry eye
+        line: Stepwise
+        population: Mild to moderate
+        first_choice:
+          - Lubricants, lid care
+          - Topical cyclosporine or lifitegrast
+        alternatives:
+          - Perfluorohexyloctane
+          - Acoltremon
+        evidence:
+          - COMET acoltremon
+        fda_dates:
+          - '2025-05-28'
+        key_point: Match therapy to evaporative or aqueous-deficient type.
+      - id: dry-eye-ted-02
+        stage: Thyroid eye disease
+        line: Active moderate to severe
+        population: Inflammation or proptosis
+        first_choice:
+          - Teprotumumab
+          - Veligrotug
+          - IV methylprednisolone
+        alternatives:
+          - Tocilizumab
+          - Orbital radiotherapy
+        evidence:
+          - OPTIC
+          - THRIVE
+        fda_dates:
+          - '2026-06-26'
+        key_point: Hearing loss and hyperglycemia with IGF-1R blockers.
+      - id: dry-eye-ted-03
+        stage: Thyroid eye disease
+        line: Sight-threatening
+        population: Optic neuropathy
+        first_choice:
+          - High-dose IV steroid, urgent decompression if no response
+        alternatives:
+          - None
+        evidence:
+          - EUGOGO
+        fda_dates: []
+        key_point: Emergency.
+  - id: retinal-gene
+    name: Inherited retinal disease and macular telangiectasia
+    also_known_as:
+      - RPE65
+      - gene therapy
+      - encapsulated cell therapy
+    search_terms:
+      - inherited retinal
+      - retinitis pigmentosa
+      - macular telangiectasia
+      - limbal stem cell deficiency
+    overview: A showcase for cell and gene therapy. The eye is small, accessible and relatively immune-privileged.
+    workup:
+      - Genetic panel
+      - ERG
+      - OCT
+      - visual fields
+      - confirm biallelic RPE65 and viable retina
+    guidelines:
+      - society: AAO
+        topic: Inherited retinal degenerations recommendations
+        year: 2022
+      - society: EURETINA
+        topic: Gene therapy guidance
+        year: null
+    where_guidelines_differ: Access depends on national funding rather than differences of opinion.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: retinal-gene-01
+        stage: RPE65 retinopathy
+        line: Gene therapy
+        population: Biallelic, viable cells
+        first_choice:
+          - Voretigene neparvovec (subretinal AAV2)
+        alternatives:
+          - Low-vision support
+        evidence:
+          - Voretigene phase 3
+        fda_dates: []
+        key_point: Chorioretinal atrophy can develop later.
+      - id: retinal-gene-02
+        stage: Macular telangiectasia type 2
+        line: Cell-based
+        population: Idiopathic
+        first_choice:
+          - Revakinagene taroretcel implant (encapsulated cells secreting CNTF)
+        alternatives:
+          - Observation
+        evidence:
+          - NTMT-03
+        fda_dates: []
+        key_point: First treatment for this disease, approved in March 2025.
+      - id: retinal-gene-03
+        stage: Limbal stem cell deficiency
+        line: Cell therapy
+        population: Unilateral burns
+        first_choice:
+          - Cultured autologous limbal cells (Holoclar in the EU; products in Japan)
+        alternatives:
+          - Keratolimbal graft
+          - Simple limbal epithelial transplant
+        evidence:
+          - HOLOCORE
+        fda_dates: []
+        key_point: Needs healthy cells from the other eye.

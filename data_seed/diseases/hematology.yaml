@@ -1,0 +1,500 @@
+area: hematology
+area_label: Hematology (non-malignant)
+group: Hematology (non-malignant)
+diseases:
+  - id: scd-thal
+    name: Sickle cell disease and beta-thalassemia
+    also_known_as:
+      - exa-cel
+      - CRISPR
+      - luspatercept
+      - mitapivat
+    search_terms:
+      - sickle cell disease
+      - thalassemia
+    overview: The most common inherited blood disorders, and the first to have an approved CRISPR therapy. Most
+      patients worldwide still depend on hydroxyurea or transfusion.
+    workup:
+      - Hemoglobin analysis
+      - transcranial Doppler from age 2
+      - iron load by MRI
+      - HLA typing of siblings
+      - fertility counseling
+    guidelines:
+      - society: ASH
+        topic: Sickle cell disease guideline series
+        year: 2021
+      - society: TIF
+        topic: Transfusion-dependent thalassaemia
+        year: 2025
+      - society: NHLBI
+        topic: Sickle cell disease expert report
+        year: 2014
+    where_guidelines_differ: Voxelotor was withdrawn worldwide in 2024. Crizanlizumab lost EU approval but remains
+      in the US.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: scd-thal-01
+        stage: Sickle cell
+        line: Foundation
+        population: Children from 9 months and adults
+        first_choice:
+          - Hydroxyurea
+          - penicillin prophylaxis in children
+          - vaccination
+        alternatives:
+          - L-glutamine
+          - Crizanlizumab by region
+        evidence:
+          - MSH
+          - BABY HUG
+          - REACH
+        fda_dates: []
+        key_point: Do not stop for mild cytopenia.
+      - id: scd-thal-02
+        stage: Sickle cell
+        line: Acute pain
+        population: Vaso-occlusive crisis
+        first_choice:
+          - Analgesia within 60 minutes, individualized opioid plan
+        alternatives:
+          - Transfusion for acute chest syndrome or stroke
+        evidence:
+          - ASH guidance
+        fda_dates: []
+        key_point: Look for acute chest syndrome.
+      - id: scd-thal-03
+        stage: Sickle cell
+        line: Curative
+        population: Severe, recurrent crises
+        first_choice:
+          - Matched sibling transplant
+        alternatives:
+          - Exagamglogene autotemcel (CRISPR)
+          - Lovotibeglogene autotemcel (lentiviral)
+          - Haploidentical transplant
+        evidence:
+          - CLIMB SCD-121
+          - HGB-206
+        fda_dates: []
+        key_point: Myeloablative busulfan. Lovo-cel carries a hematologic malignancy warning.
+      - id: scd-thal-04
+        stage: Thalassemia, transfusion-dependent
+        line: Chronic care
+        population: Any
+        first_choice:
+          - Transfusion to 9.5–10.5 g/dL + iron chelation
+        alternatives:
+          - Luspatercept
+          - Mitapivat
+        evidence:
+          - BELIEVE
+          - ENERGIZE-T
+        fda_dates: []
+        key_point: Chelate early and monitor heart iron. Liver monitoring with mitapivat.
+      - id: scd-thal-05
+        stage: Thalassemia, transfusion-dependent
+        line: Curative
+        population: Eligible
+        first_choice:
+          - Matched sibling transplant
+        alternatives:
+          - Betibeglogene autotemcel
+          - Exagamglogene autotemcel
+        evidence:
+          - HGB-207
+          - CLIMB THAL-111
+        fda_dates: []
+        key_point: About 90% become transfusion independent.
+  - id: hemophilia
+    name: Hemophilia A and B
+    also_known_as:
+      - emicizumab
+      - fitusiran
+      - gene therapy
+    search_terms:
+      - hemophilia
+    overview: Prophylaxis has moved from frequent factor infusions to weekly or monthly injections, and one-time
+      gene therapy exists for selected adults.
+    workup:
+      - Factor level
+      - inhibitor testing
+      - joint ultrasound
+      - AAV antibodies and liver health before gene therapy
+    guidelines:
+      - society: WFH
+        topic: Management of hemophilia
+        year: 2020
+      - society: ISTH
+        topic: Hemophilia treatment
+        year: 2024
+    where_guidelines_differ: ISTH and WFH disagree on the strength of evidence for primary factor prophylaxis versus
+      emicizumab. Gene therapy uptake has been low.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: hemophilia-01
+        stage: Hemophilia A
+        line: Prophylaxis
+        population: Severe, with or without inhibitor
+        first_choice:
+          - Emicizumab
+          - Efanesoctocog alfa (no inhibitor)
+        alternatives:
+          - Concizumab
+          - Marstacimab
+          - Fitusiran
+        evidence:
+          - HAVEN
+          - XTEND-1
+          - ATLAS
+        fda_dates:
+          - '2025-03-28'
+        key_point: Avoid activated prothrombin complex with emicizumab. Antithrombin monitoring with fitusiran.
+      - id: hemophilia-02
+        stage: Hemophilia B
+        line: Prophylaxis
+        population: Severe
+        first_choice:
+          - Extended half-life factor IX
+        alternatives:
+          - Concizumab
+          - Marstacimab
+          - Fitusiran
+        evidence:
+          - BASIS
+          - explorer8
+        fda_dates: []
+        key_point: Anaphylaxis risk with factor IX inhibitors.
+      - id: hemophilia-03
+        stage: Adult severe
+        line: Gene therapy
+        population: No inhibitor, healthy liver
+        first_choice:
+          - Etranacogene dezaparvovec (B)
+          - Valoctocogene roxaparvovec (A)
+        alternatives:
+          - Continue prophylaxis
+        evidence:
+          - HOPE-B
+          - GENEr8-1
+        fda_dates: []
+        key_point: Factor IX expression lasts better than factor VIII. Fidanacogene remains on FDA's list, but availability
+          should be checked.
+      - id: hemophilia-04
+        stage: Bleed
+        line: On demand
+        population: Any
+        first_choice:
+          - Factor replacement
+          - bypassing agents with inhibitors
+        alternatives:
+          - Tranexamic acid
+        evidence:
+          - WFH guidance
+        fda_dates: []
+        key_point: Treat first, image later in head injury.
+  - id: itp
+    name: Immune thrombocytopenia
+    also_known_as:
+      - TPO agonist
+      - rilzabrutinib
+    search_terms:
+      - immune thrombocytopenia
+    overview: An autoimmune low platelet count. Treat bleeding and quality of life, not the number alone.
+    workup:
+      - Smear
+      - HIV, hepatitis C, H. pylori
+      - exclude drug causes
+      - marrow only if atypical
+    guidelines:
+      - society: ASH
+        topic: ITP focused update
+        year: 2026
+      - society: International Consensus Report
+        topic: ITP
+        year: 2019
+    where_guidelines_differ: ASH advises short steroid courses and early second-line therapy. The 2026 focused update
+      brings newer agents into view.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: itp-01
+        stage: New diagnosis
+        line: 1st line
+        population: Platelets below 20–30 or bleeding
+        first_choice:
+          - Short course of dexamethasone or prednisone
+        alternatives:
+          - IVIG if urgent
+          - Observation if no bleeding
+        evidence:
+          - ASH guidance
+        fda_dates: []
+        key_point: No more than 6 weeks of steroids.
+      - id: itp-02
+        stage: Persistent or chronic
+        line: 2nd line
+        population: Steroid-dependent or refractory
+        first_choice:
+          - Eltrombopag, romiplostim or avatrombopag
+          - Rituximab
+        alternatives:
+          - Rilzabrutinib
+          - Fostamatinib
+          - Splenectomy after 12 months
+        evidence:
+          - LUNA 3
+          - RAISE ITP
+        fda_dates:
+          - '2025-08-29'
+        key_point: Some stay in remission after TPO agonist tapering.
+      - id: itp-03
+        stage: Emergency
+        line: Severe bleeding
+        population: Intracranial or GI
+        first_choice:
+          - Platelets + IVIG + high-dose steroid
+        alternatives:
+          - TPO agonist
+          - Emergency splenectomy
+        evidence:
+          - ASH guidance
+        fda_dates: []
+        key_point: Combine treatments.
+  - id: vte
+    name: Venous thromboembolism and pulmonary embolism
+    also_known_as:
+      - DOAC
+      - DVT
+      - PE
+    search_terms:
+      - venous thromboembolism
+      - pulmonary embolism
+      - deep vein thrombosis
+    overview: Direct oral anticoagulants are standard. The 2026 US guideline introduced five clinical severity categories
+      for pulmonary embolism.
+    workup:
+      - Wells or YEARS with D-dimer
+      - CT pulmonary angiography
+      - troponin and RV imaging
+      - cancer screening limited to age-appropriate tests
+    guidelines:
+      - society: AHA/ACC
+        topic: Acute pulmonary embolism
+        year: 2026
+      - society: CHEST
+        topic: Antithrombotic therapy for VTE
+        year: 2021
+      - society: ASH
+        topic: VTE guideline series
+        year: 2020
+      - society: ESC
+        topic: Acute pulmonary embolism
+        year: 2019
+    where_guidelines_differ: ESC and AHA/ACC risk classes are not identical, so state which system you use.
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: vte-01
+        stage: Acute
+        line: 1st line
+        population: DVT or low-risk PE
+        first_choice:
+          - Apixaban or rivaroxaban as outpatient where safe
+        alternatives:
+          - Edoxaban or dabigatran after parenteral lead-in
+        evidence:
+          - AMPLIFY
+          - EINSTEIN
+          - HoT-PE
+        fda_dates: []
+        key_point: Follow up within a week.
+      - id: vte-02
+        stage: Acute PE
+        line: High risk
+        population: Shock
+        first_choice:
+          - Systemic thrombolysis
+        alternatives:
+          - Catheter-based therapy
+          - Surgical embolectomy
+          - ECMO
+        evidence:
+          - PEITHO
+          - HI-PEITHO
+        fda_dates: []
+        key_point: Activate a PE response team.
+      - id: vte-03
+        stage: Cancer-associated
+        line: Treatment
+        population: Active cancer
+        first_choice:
+          - Apixaban, edoxaban or rivaroxaban
+        alternatives:
+          - Low molecular weight heparin for GI/GU luminal tumors or interactions
+        evidence:
+          - Caravaggio
+          - Hokusai VTE Cancer
+          - API-CAT
+        fda_dates: []
+        key_point: Continue while cancer is active; reduced dose after 6 months is an option.
+      - id: vte-04
+        stage: Extended
+        line: Secondary prevention
+        population: Unprovoked or persistent risk
+        first_choice:
+          - Low-dose apixaban or rivaroxaban
+        alternatives:
+          - Stop after 3 months if major transient risk
+        evidence:
+          - AMPLIFY-EXT
+          - EINSTEIN CHOICE
+          - RENOVE
+        fda_dates: []
+        key_point: Warfarin for triple-positive antiphospholipid syndrome.
+  - id: aa-pnh
+    name: Aplastic anemia and paroxysmal nocturnal hemoglobinuria
+    also_known_as:
+      - complement
+      - eltrombopag
+    search_terms:
+      - aplastic anemia
+      - paroxysmal nocturnal hemoglobinuria
+    overview: Related marrow failure diseases. PNH drugs now control both intravascular and extravascular hemolysis.
+    workup:
+      - Marrow biopsy
+      - PNH flow cytometry
+      - telomere length and inherited panel in young patients
+      - LDH and reticulocytes
+    guidelines:
+      - society: BSH
+        topic: Adult aplastic anaemia
+        year: 2024
+      - society: International PNH Interest Group
+        topic: Diagnosis and treatment
+        year: null
+    where_guidelines_differ: Age limit for upfront transplant keeps rising (to around 40–50 with a matched sibling).
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: aa-pnh-01
+        stage: Severe aplastic anemia
+        line: 1st line
+        population: Young with matched sibling
+        first_choice:
+          - Allogeneic transplantation
+        alternatives:
+          - Matched unrelated donor in children
+        evidence:
+          - EBMT data
+        fda_dates: []
+        key_point: Irradiated blood products.
+      - id: aa-pnh-02
+        stage: Severe aplastic anemia
+        line: 1st line
+        population: No sibling donor or older
+        first_choice:
+          - Horse ATG + cyclosporine + eltrombopag
+        alternatives:
+          - Haploidentical transplant
+        evidence:
+          - RACE
+        fda_dates: []
+        key_point: Response takes 3–6 months.
+      - id: aa-pnh-03
+        stage: PNH
+        line: 1st line
+        population: Hemolytic, symptomatic
+        first_choice:
+          - Ravulizumab or other C5 inhibitor
+          - Iptacopan (oral)
+        alternatives:
+          - Eculizumab biosimilar
+          - Crovalimab
+        evidence:
+          - APPOINT-PNH
+          - COMMODORE 2
+        fda_dates: []
+        key_point: Meningococcal vaccination.
+      - id: aa-pnh-04
+        stage: PNH
+        line: Persistent anemia
+        population: On C5 inhibitor
+        first_choice:
+          - Iptacopan
+          - Pegcetacoplan
+          - Add danicopan
+        alternatives:
+          - Transfusion
+        evidence:
+          - APPLY-PNH
+          - PEGASUS
+          - ALPHA
+        fda_dates: []
+        key_point: Breakthrough hemolysis if doses are missed.
+  - id: ida
+    name: Iron deficiency anemia
+    also_known_as:
+      - oral iron
+      - IV iron
+    search_terms:
+      - iron deficiency anemia
+      - iron deficiency
+    overview: The most common nutritional deficiency worldwide. Finding the cause matters as much as replacing iron.
+    workup:
+      - Ferritin, transferrin saturation, CRP
+      - celiac serology
+      - GI endoscopy in men and postmenopausal women
+    guidelines:
+      - society: AGA
+        topic: Gastrointestinal evaluation; management of iron deficiency anemia
+        year: 2024
+      - society: BSG
+        topic: Iron deficiency anaemia
+        year: 2021
+      - society: WHO
+        topic: Ferritin thresholds
+        year: 2020
+    where_guidelines_differ: Ferritin cut-offs differ (WHO below 15, many societies below 30–45 µg/L).
+    review:
+      status: draft
+      last_checked: '2026-12-25'
+      reviewer: null
+    scenarios:
+      - id: ida-01
+        stage: Uncomplicated
+        line: 1st line
+        population: Mild to moderate
+        first_choice:
+          - Oral iron once daily or on alternate days
+        alternatives:
+          - Take with vitamin C source, away from calcium
+        evidence:
+          - Stoffel trials
+        fda_dates: []
+        key_point: Continue 3 months after hemoglobin normalizes.
+      - id: ida-02
+        stage: Intolerance or malabsorption
+        line: 2nd line
+        population: IBD, bariatric surgery, late pregnancy, heart failure
+        first_choice:
+          - Intravenous iron
+        alternatives:
+          - Change oral preparation
+        evidence:
+          - PIVOTAL
+          - IRONMAN
+        fda_dates: []
+        key_point: Hypophosphatemia with ferric carboxymaltose.
