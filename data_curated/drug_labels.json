@@ -1,0 +1,2567 @@
+{
+ "generated_at": "2026-12-25 16:18 UTC",
+ "labels": {
+  "pembrolizumab": {
+   "brand": "KEYTRUDA",
+   "label_date": "2026-10-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9333c79b-d487-4538-a9f0-71b91a02b287"
+  },
+  "nivolumab": {
+   "brand": "OPDIVO",
+   "label_date": "2026-08-12",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f570b9c4-6846-4de2-abfa-4d0a4ae4e394"
+  },
+  "cemiplimab": {
+   "brand": "LIBTAYO",
+   "label_date": "2026-08-31",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4347ae1f-d397-4f18-8b70-03897e1c054a"
+  },
+  "dostarlimab": {
+   "brand": "Jemperli",
+   "label_date": "2026-10-19",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=095eab9f-545a-4f12-bfb7-19477fb901a5"
+  },
+  "toripalimab": {
+   "brand": "LOQTORZI",
+   "label_date": "2026-07-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82e7921a-1e84-4988-9799-0ad7d19b2a75"
+  },
+  "tislelizumab": {
+   "brand": "TEVIMBRA",
+   "label_date": "2026-09-01",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08ef1e3e-496f-4b0b-94ee-fbba3cc1985a"
+  },
+  "penpulimab": {
+   "brand": "Penpulimab kcqx",
+   "label_date": "2026-09-08",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=830004e8-31af-4cc6-ab16-e870cab1c5ca"
+  },
+  "retifanlimab": {
+   "brand": "ZYNYZ",
+   "label_date": "2026-05-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=109648d0-d30a-42fc-8273-39cb1540a751"
+  },
+  "atezolizumab": {
+   "brand": "TECENTRIQ",
+   "label_date": "2026-11-13",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee"
+  },
+  "durvalumab": {
+   "brand": "IMFINZI",
+   "label_date": "2026-11-13",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8baba4ea-2855-42fa-9bd9-5a7548d4cec3"
+  },
+  "avelumab": {
+   "brand": "BAVENCIO",
+   "label_date": "2026-09-22",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5cd725a1-2fa4-408a-a651-57a7b84b2118"
+  },
+  "cosibelimab": {
+   "brand": "UNLOXCYT",
+   "label_date": "2026-09-21",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06bdadd5-d2db-406f-a3f8-de47f48a52e3"
+  },
+  "ipilimumab": {
+   "brand": "YERVOY",
+   "label_date": "2026-08-20",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2265ef30-253e-11df-8a39-0800200c9a66"
+  },
+  "tremelimumab": {
+   "brand": "IMJUDO",
+   "label_date": "2026-08-31",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6690679c-be2f-4588-a2e4-89fff74dd6be"
+  },
+  "trastuzumab": {
+   "brand": "HERZUMA",
+   "label_date": "2026-12-10",
+   "boxed_warning": "WARNING: CARDIOMYOPATHY, INFUSION REACTIONS, EMBRYO-FETAL TOXICITY, and PULMONARY TOXICITY WARNING: CARDIOMYOPATHY, INFUSION REACTIONS, EMBRYO-FETAL TOXICITY, and PULMONARY TOXICITY See full prescribing information for complete boxed warning Cardiomyopathy: Trastuzumab products can result in subclinical and clinical cardiac failure manifesting as CHF, and decreased LVEF, with greatest risk when ad",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ae71c003-883a-4cd8-ad50-e8cc9a54e971"
+  },
+  "pertuzumab": {
+   "brand": "PERJETA",
+   "label_date": "2026-04-30",
+   "boxed_warning": "WARNING: LEFT VENTRICULAR DYSFUNCTION and EMBRYO-FETAL TOXICITY Left Ventricular Dysfunction: PERJETA can cause subclinical and clinical cardiac failure manifesting as decreased LVEF and CHF. Evaluate cardiac function prior to and during treatment. Discontinue PERJETA treatment for a confirmed clinically significant decrease in left ventricular function [see Dosage and Administration (2.3) , Warni",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=17f85d17-ab71-4f5b-9fe3-0b8c822f69ff"
+  },
+  "margetuximab": {
+   "brand": "MARGENZA",
+   "label_date": "2026-12-03",
+   "boxed_warning": "WARNING: LEFT VENTRICULAR DYSFUNCTION AND EMBRYO-FETAL TOXICITY WARNING: LEFT VENTRICULAR DYSFUNCTION AND EMBRYO-FETAL TOXICITY See full prescribing information for complete boxed warning. Left Ventricular Dysfunction: MARGENZA may lead to reductions in left ventricular ejection fraction (LVEF). Evaluate cardiac function prior to and during treatment. Discontinue MARGENZA treatment for a confirmed",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e97a5872-eabf-463b-8f4c-5b5aed9c7bf0"
+  },
+  "bevacizumab": {
+   "brand": "LYTENAVA",
+   "label_date": "2026-12-10",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f9a3014-b3d4-4943-a83a-92a77d8f947c"
+  },
+  "ramucirumab": {
+   "brand": "CYRAMZA",
+   "label_date": "2026-06-09",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c6080942-dee6-423e-b688-1272c2ae90d4"
+  },
+  "cetuximab": {
+   "brand": "ERBITUX",
+   "label_date": "2026-04-16",
+   "boxed_warning": "WARNING: INFUSION REACTIONS and CARDIOPULMONARY ARREST Infusion Reactions: ERBITUX can cause serious and fatal infusion reactions [see Warnings and Precautions ( 5.1 ), Adverse Reactions ( 6 )] . Immediately interrupt and permanently discontinue ERBITUX for serious infusion reactions [see Dosage and Administration ( 2.5 )] . Cardiopulmonary Arrest: Cardiopulmonary arrest or sudden death occurred i",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8bc6397e-4bd8-4d37-a007-a327e4da34d9"
+  },
+  "panitumumab": {
+   "brand": "Vectibix",
+   "label_date": "2026-06-23",
+   "boxed_warning": "WARNING: DERMATOLOGIC TOXICITY Dermatologic Toxicity: Dermatologic toxicities occurred in 90% of patients and were severe (NCI-CTC Grade 3 and higher) in 15% of patients receiving Vectibix monotherapy [see Dosage and Administration (2.3) , Warnings and Precautions (5.1) and Adverse Reactions (6.1) ] . WARNING: DERMATOLOGIC TOXICITY See full prescribing information for complete boxed warning . Derm",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e0fa4bca-f245-4d92-ae29-b0c630a315c2"
+  },
+  "zolbetuximab": {
+   "brand": "VYLOY",
+   "label_date": "2026-08-11",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e7695a21-abb6-47ac-93f8-0ece5a9c4409"
+  },
+  "rituximab": {
+   "brand": "Truxima",
+   "label_date": "2026-11-24",
+   "boxed_warning": "WARNING: FATAL INFUSION-RELATED REACTIONS, SEVERE MUCOCUTANEOUS REACTIONS, HEPATITIS B VIRUS REACTIVATION and PROGRESSIVE MULTIFOCAL LEUKOENCEPHALOPATHY (PML) WARNING: FATAL INFUSION-RELATED REACTIONS, SEVERE MUCOCUTANEOUS REACTIONS, HEPATITIS B VIRUS REACTIVATION and PROGRESSIVE MULTIFOCAL LEUKOENCEPHALOPATHY See full prescribing information for complete boxed warning. Fatal infusion-related reac",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9af3ddc7-4217-417a-ac89-8704edc5bc44"
+  },
+  "obinutuzumab": {
+   "brand": "Gazyva",
+   "label_date": "2026-12-11",
+   "boxed_warning": "WARNING: HEPATITIS B VIRUS REACTIVATION and PROGRESSIVE MULTIFOCAL LEUKOENCEPHALOPATHY Hepatitis B Virus (HBV) reactivation, in some cases resulting in fulminant hepatitis, hepatic failure, and death, can occur in patients receiving CD20-directed cytolytic antibodies, including GAZYVA. Screen all patients for HBV infection before treatment initiation. Monitor HBV-positive patients during and after",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=df12ceb2-5b4b-4ab5-a317-2a36bf2a3cda"
+  },
+  "ocrelizumab": {
+   "brand": "OCREVUS",
+   "label_date": "2026-11-13",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9da42362-3bb5-4b83-b4bb-b59fd4e55f0d"
+  },
+  "ofatumumab": {
+   "brand": "KESIMPTA",
+   "label_date": "2026-04-01",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3"
+  },
+  "ublituximab": {
+   "brand": "BRIUMVI",
+   "label_date": "2026-02-19",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a77cd8c-811b-407c-9140-d0c5c26435c2"
+  },
+  "tafasitamab": {
+   "brand": "MONJUVI",
+   "label_date": "2026-02-02",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ec13ac6b-bfde-4e84-907a-83bd69584d95"
+  },
+  "inebilizumab": {
+   "brand": "UPLIZNA",
+   "label_date": "2026-09-21",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=834db232-afb0-4dcf-93e0-009ce8245c20"
+  },
+  "daratumumab": {
+   "brand": "DARZALEX, Darzalex IV",
+   "label_date": "2026-11-10",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4d0efe9-5e54-467e-9eb4-56fa7d53b60b"
+  },
+  "isatuximab": {
+   "brand": "Sarclisa Escena",
+   "label_date": "2026-07-10",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07730e8c-1340-4d30-8d71-e20f850db8da"
+  },
+  "dinutuximab": {
+   "brand": "Unituxin",
+   "label_date": "2026-07-06",
+   "boxed_warning": "WARNING: SERIOUS INFUSION REACTIONS AND NEUROTOXICITY WARNING: SERIOUS INFUSION REACTIONS AND NEUROTOXICITY See full prescribing information for complete boxed warning. Infusion Reactions: Life-threatening infusion adverse reactions occur with Unituxin. Administer required prehydration and premedication. Immediately interrupt for severe infusion reactions and permanently discontinue for anaphylaxi",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d66bdf0d-9d65-45de-ae5b-a58617c27492"
+  },
+  "naxitamab": {
+   "brand": "DANYELZA",
+   "label_date": "2026-08-07",
+   "boxed_warning": "WARNING: SERIOUS INFUSION-RELATED REACTIONS and NEUROTOXICITY WARNING: SERIOUS INFUSION-RELATED REACTIONS and NEUROTOXICITY See full prescribing information for complete boxed warning Serious Infusion-Related Reactions: DANYELZA can cause serious infusion reactions, including cardiac arrest, anaphylaxis, hypotension, bronchospasm, and stridor. Premedicate prior to each DANYELZA infusion as recomme",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0f5ee96-369f-4cb9-a783-3bfa70fe8f90"
+  },
+  "denosumab": {
+   "brand": "Boncresa",
+   "label_date": "2026-12-21",
+   "boxed_warning": "WARNING: SEVERE HYPOCALCEMIA IN PATIENTS WITH ADVANCED KIDNEY DISEASE Patients with advanced chronic kidney disease (eGFR <30 mL/min/1.73 m 2 ), including dialysis-dependent patients, are at greater risk of severe hypocalcemia following denosumab products administration. Severe hypocalcemia resulting in hospitalization, life-threatening events and fatal cases have been reported [see Warnings and P",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29140df2-24a3-4a6f-a8e3-065521448d61"
+  },
+  "romosozumab": {
+   "brand": "Evenity",
+   "label_date": "2026-07-16",
+   "boxed_warning": "WARNING: POTENTIAL RISK OF MYOCARDIAL INFARCTION, STROKE AND CARDIOVASCULAR DEATH EVENITY may increase the risk of myocardial infarction, stroke, and cardiovascular death [see Warnings and Precautions (5.1) ] . EVENITY should not be initiated in patients who have had a myocardial infarction or stroke within the preceding year. Consider whether the benefits outweigh the risks in patients with other",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=471baba2-7154-4488-9891-0db2f46791e7"
+  },
+  "burosumab": {
+   "brand": "CRYSVITA",
+   "label_date": "2026-04-22",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=102f96a0-6e3a-4fc1-b204-34d604683af6"
+  },
+  "adalimumab": {
+   "brand": "ABRILADA",
+   "label_date": "2026-12-18",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS AND MALIGNANCY SERIOUS INFECTIONS Patients treated with adalimumab products, including ABRILADA are at increased risk for developing serious infections that may lead to hospitalization or death [see Warnings and Precautions (5.1) ] . Most patients who developed these infections were taking concomitant immunosuppressants such as methotrexate or corticosteroids. Discontin",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ef1c7cf-466f-495e-8d13-82e2ddfa7a4f"
+  },
+  "infliximab": {
+   "brand": "INFLECTRA",
+   "label_date": "2026-10-29",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS and MALIGNANCY WARNING: SERIOUS INFECTIONS and MALIGNANCY See full prescribing information for complete boxed warning • Increased risk of serious infections leading to hospitalization or death, including tuberculosis (TB), bacterial sepsis, invasive fungal infections (such as histoplasmosis) and infections due to other opportunistic pathogens. ( 5.1 ) • Discontinue INFL",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=37eaca10-d812-48bc-8b8e-b836bfa9968f"
+  },
+  "golimumab": {
+   "brand": "Simponi",
+   "label_date": "2026-11-02",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS AND MALIGNANCY WARNING: SERIOUS INFECTIONS AND MALIGNANCY See full prescribing information for complete boxed warning. Serious infections leading to hospitalization or death including tuberculosis (TB), bacterial sepsis, invasive fungal (such as histoplasmosis), and other opportunistic infections have occurred in patients receiving SIMPONI ( 5.1 ) Discontinue SIMPONI if",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f86cb4a7-c358-4136-ae57-b32bda9bba00"
+  },
+  "certolizumab": {
+   "brand": "Cimzia",
+   "label_date": "2026-10-29",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS and MALIGNANCY SERIOUS INFECTIONS Patients treated with CIMZIA are at increased risk for developing serious infections that may lead to hospitalization or death [see Warnings and Precautions (5.1) and Adverse Reactions (6.1) ] . Most patients who developed these infections were taking concomitant immunosuppressants such as methotrexate or corticosteroids. CIMZIA should ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b4c2c9dc-a0bb-4d64-a667-a67ebe88392d"
+  },
+  "secukinumab": {
+   "brand": "COSENTYX",
+   "label_date": "2026-11-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77c4b13e-7df3-42d4-81db-3d0cddb7f67a"
+  },
+  "ixekizumab": {
+   "brand": "TALTZ",
+   "label_date": "2026-01-22",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac96658a-d7dc-4c7c-8928-2adcdf4318b2"
+  },
+  "bimekizumab": {
+   "brand": "Bimzelx",
+   "label_date": "2026-11-05",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26b88358-871f-4c80-9d80-b2fb16477f81"
+  },
+  "guselkumab": {
+   "brand": "TREMFYA",
+   "label_date": "2026-10-20",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e6dc9ae-1c4c-42d9-87aa-c315ecc51b56"
+  },
+  "risankizumab": {
+   "brand": "Skyrizi",
+   "label_date": "2026-10-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7148c8eb-b39e-e20a-6494-a6df82392858"
+  },
+  "tildrakizumab": {
+   "brand": "ILUMYA",
+   "label_date": "2026-11-02",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c6a322bb-51b9-4f0e-8642-62a9682ffcde"
+  },
+  "mirikizumab": {
+   "brand": "Omvoh",
+   "label_date": "2026-06-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472cbe04-263e-433d-9a0f-58c1b50b715a"
+  },
+  "ustekinumab": {
+   "brand": "STEQEYMA",
+   "label_date": "2026-12-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=66085e17-e3f2-4196-8c81-87448e804b0c"
+  },
+  "vedolizumab": {
+   "brand": "ENTYVIO, ENTYVIO Pen, Entyvio",
+   "label_date": "2026-04-29",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e94621c-1a95-4af9-98d1-52b9e6f1949c"
+  },
+  "natalizumab": {
+   "brand": "TYRUKO",
+   "label_date": "2026-12-11",
+   "boxed_warning": "WARNING: PROGRESSIVE MULTIFOCAL LEUKOENCEPHALOPATHY Natalizumab products increase the risk of progressive multifocal leukoencephalopathy (PML), an opportunistic viral infection of the brain that usually leads to death or severe disability. Risk factors for the development of PML include the presence of anti-JCV antibodies, duration of therapy, and prior use of immunosuppressants. These factors sho",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef653c36-dd4b-4e71-9d2d-40b8fea24b67"
+  },
+  "tocilizumab": {
+   "brand": "ACTEMRA, Actemra, Actemra ACTPen",
+   "label_date": "2026-11-09",
+   "boxed_warning": "WARNING: RISK OF SERIOUS INFECTIONS Patients treated with ACTEMRA are at increased risk for developing serious infections that may lead to hospitalization or death [see Warnings and Precautions (5.1) , Adverse Reactions (6.1) ] . Most patients who developed these infections were taking concomitant immunosuppressants such as methotrexate or corticosteroids. If a serious infection develops, interrup",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2e5365ff-cb2a-4b16-b2c7-e35c6bf2de13"
+  },
+  "sarilumab": {
+   "brand": "KEVZARA",
+   "label_date": "2026-02-27",
+   "boxed_warning": "WARNING: RISK OF SERIOUS INFECTIONS Patients treated with KEVZARA are at increased risk for developing serious infections that may lead to hospitalization or death [see Warnings and Precautions (5.1) , Adverse Reactions (6.1) ]. Opportunistic infections have also been reported in patients receiving KEVZARA. Most patients who developed infections were taking concomitant immunosuppressants such as m",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=827bc01c-d379-4266-a18c-c7f904b76af3"
+  },
+  "satralizumab": {
+   "brand": "Enspryng",
+   "label_date": "2026-10-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=64c156a4-9bad-4d45-a294-0733c141f47b"
+  },
+  "dupilumab": {
+   "brand": "Dupixent",
+   "label_date": "2026-04-22",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=595f437d-2729-40bb-9c62-c8ece1f82780"
+  },
+  "tralokinumab": {
+   "brand": "Adbry",
+   "label_date": "2025-12-17",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d8020b69-3001-44e2-9b5d-5f93d9aaf6e1"
+  },
+  "lebrikizumab": {
+   "brand": "EBGLYSS",
+   "label_date": "2026-09-30",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7a774ea2-acde-4aaa-9a8f-ccba5a5b1d5f"
+  },
+  "nemolizumab": {
+   "brand": "NEMLUVIO",
+   "label_date": "2025-06-26",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9229ef1-ac60-4c24-afb6-009d3c781687"
+  },
+  "mepolizumab": {
+   "brand": "Nucala",
+   "label_date": "2025-08-06",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fefb887c-e4ac-431e-8893-e9d1a5a63fea"
+  },
+  "benralizumab": {
+   "brand": "FASENRA",
+   "label_date": "2026-05-13",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=da6aca1a-19ed-44a4-abb7-696c7d58b784"
+  },
+  "depemokimab": {
+   "brand": "Exdensur",
+   "label_date": "2026-06-10",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=30332b20-2ac0-42ad-a775-d3ca7f5fe29f"
+  },
+  "tezepelumab": {
+   "brand": "TEZSPIRE",
+   "label_date": "2025-10-17",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60f0aa03-ad25-4d48-80ce-7fcfa76f325f"
+  },
+  "omalizumab": {
+   "brand": "XOLAIR, Xolair PFS, Xolair",
+   "label_date": "2026-11-13",
+   "boxed_warning": "WARNING: ANAPHYLAXIS Anaphylaxis presenting as bronchospasm, hypotension, syncope, urticaria, and/or angioedema of the throat or tongue, has been reported to occur after administration of XOLAIR. Anaphylaxis has occurred as early as after the first dose of XOLAIR, but also has occurred beyond 1 year after beginning regularly administered treatment. Because of the risk of anaphylaxis, initiate XOLA",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7f6a2191-adfb-48b9-9bfa-0d9920479f0d"
+  },
+  "spesolimab": {
+   "brand": "SPEVIGO",
+   "label_date": "2026-04-08",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=41a481ee-3062-45d1-aed5-17e8b105634d"
+  },
+  "belimumab": {
+   "brand": "BENLYSTA",
+   "label_date": "2026-10-30",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2fa3c528-1777-4628-8a55-a69dae2381a3"
+  },
+  "ianalumab": {
+   "brand": "KHONDAYA",
+   "label_date": "2026-12-14",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b91656b2-3cbd-4b69-a716-80afd2095495"
+  },
+  "anifrolumab": {
+   "brand": "SAPHNELO",
+   "label_date": "2026-09-25",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6203302-2128-41a7-b0b4-0e6c0704d4dc"
+  },
+  "sibeprenlimab": {
+   "brand": "VOYXACT",
+   "label_date": "2026-03-17",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8a93b32-0676-4704-86dc-cb65f425c6e5"
+  },
+  "canakinumab": {
+   "brand": "Ilaris",
+   "label_date": "2026-06-08",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d271f3b-e4f9-4d80-8dcf-28d49123f80e"
+  },
+  "eculizumab": {
+   "brand": "SOLIRIS",
+   "label_date": "2026-07-08",
+   "boxed_warning": "WARNING: SERIOUS MENINGOCOCCAL INFECTIONS SOLIRIS, a complement inhibitor, increases the risk of serious infections caused by Neisseria meningitidis [see Warnings and Precautions (5.1) ] . Life-threatening and fatal meningococcal infections have occurred in patients treated with complement inhibitors. These infections may become rapidly life-threatening or fatal if not recognized and treated early",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722"
+  },
+  "ravulizumab": {
+   "brand": "Ultomiris",
+   "label_date": "2026-10-29",
+   "boxed_warning": "WARNING: SERIOUS MENINGOCOCCAL INFECTIONS ULTOMIRIS, a complement inhibitor, increases the risk of serious infections caused by Neisseria meningitidis [see Warnings and Precautions (5.1) ] . Life-threatening and fatal meningococcal infections have occurred in patients treated with complement inhibitors. These infections may become rapidly life-threatening or fatal if not recognized and treated ear",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a9a590d9-0217-43c7-908d-e62a71279791"
+  },
+  "gefurulimab": {
+   "brand": "Klygefa",
+   "label_date": "2026-11-18",
+   "boxed_warning": "WARNING: SERIOUS MENINGOCOCCAL INFECTIONS KLYGEFA, a complement inhibitor, increases the risk of serious infections caused by Neisseria meningitidis [see Warnings and Precautions (5.1) ] . Life-threatening and fatal meningococcal infections have occurred in patients treated with complement inhibitors. These infections may become rapidly life-threatening or fatal if not recognized and treated early",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97c5f200-b851-4d03-ad33-1ecd15089f0f"
+  },
+  "crovalimab": {
+   "brand": "Piasky",
+   "label_date": "2025-11-11",
+   "boxed_warning": "WARNING: SERIOUS MENINGOCOCCAL INFECTIONS PIASKY, a complement inhibitor, increases the risk of serious infections caused by Neisseria meningitidis [see Warnings and Precautions (5.1) ] . Life-threatening and fatal meningococcal infections have occurred in patients treated with complement inhibitors. These infections may become rapidly life-threatening or fatal if not recognized and treated early.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2597efc2-a97b-487c-b500-a67fd282a73b"
+  },
+  "narsoplimab": {
+   "brand": "YARTEMLEA",
+   "label_date": "2026-01-20",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f8ff990a-0d2e-433f-9615-b9b097448991"
+  },
+  "rozanolixizumab": {
+   "brand": "RYSTIGGO",
+   "label_date": "2026-10-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3c0eb8c2-c042-4954-b451-3baa77f5e6d1"
+  },
+  "nipocalimab": {
+   "brand": "IMAAVY",
+   "label_date": "2026-08-21",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8886274c-f2b2-48af-85c1-2f90bfe304b8"
+  },
+  "evolocumab": {
+   "brand": "REPATHA",
+   "label_date": "2026-10-12",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e"
+  },
+  "alirocumab": {
+   "brand": "Praluent",
+   "label_date": "2026-07-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7bcfbac2-e8ac-4569-8edc-bcde3b1fd172"
+  },
+  "crizanlizumab": {
+   "brand": "ADAKVEO",
+   "label_date": "2026-06-04",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b2b7f8b4-fe9a-4a86-8129-9e43f99a20c6"
+  },
+  "emicizumab": {
+   "brand": "Hemlibra",
+   "label_date": "2026-11-13",
+   "boxed_warning": "WARNING: THROMBOTIC MICROANGIOPATHY AND THROMBOEMBOLISM Cases of thrombotic microangiopathy and thrombotic events were reported when on average a cumulative amount of >100 U/kg/24 hours of activated prothrombin complex concentrate was administered for 24 hours or more to patients receiving HEMLIBRA prophylaxis. Monitor for the development of thrombotic microangiopathy and thrombotic events if aPCC",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2483adba-fab6-4d1b-96c5-c195577ed071"
+  },
+  "concizumab": {
+   "brand": "Alhemo",
+   "label_date": "2025-07-01",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=156f6404-1f6f-417f-bcf8-f07a27a82cc1"
+  },
+  "marstacimab": {
+   "brand": "HYMPAVZI",
+   "label_date": "2026-11-26",
+   "boxed_warning": "WARNING: THROMBOEMBOLIC EVENTS • Venous and arterial thromboembolic events were reported in patients treated with HYMPAVZI with thrombotic risk factors [see Warnings and Precautions (5.1) ] . • Monitor patients for signs or symptoms of thromboembolism and interrupt use of HYMPAVZI if these occur and manage as clinically indicated [see Warnings and Precautions (5.1) ] . WARNING: THROMBOEMBOLIC EVEN",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2cc631e-13a6-40c2-acf9-065ccedfb90a"
+  },
+  "lanadelumab": {
+   "brand": "TAKHZYRO",
+   "label_date": "2026-09-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=15f99d8c-efe7-4f7d-aa20-0d0f1e30c6e8"
+  },
+  "garadacimab": {
+   "brand": "ANDEMBRY",
+   "label_date": "2025-06-30",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07b0b671-db81-49f0-a402-0c0219db7fa2"
+  },
+  "lecanemab": {
+   "brand": "LEQEMBI, LECANEMAB AUTOINJECTOR",
+   "label_date": "2026-07-21",
+   "boxed_warning": "WARNING: AMYLOID RELATED IMAGING ABNORMALITIES Monoclonal antibodies directed against aggregated forms of beta amyloid, including LEQEMBI, can cause amyloid related imaging abnormalities (ARIA), characterized as ARIA with edema (ARIA-E) and ARIA with hemosiderin deposition (ARIA-H). Incidence and timing of ARIA vary among treatments. ARIA usually occurs early in treatment and is usually asymptomat",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975"
+  },
+  "donanemab": {
+   "brand": "Kisunla",
+   "label_date": "2026-10-13",
+   "boxed_warning": "WARNING: AMYLOID RELATED IMAGING ABNORMALITIES Monoclonal antibodies directed against aggregated forms of beta amyloid, including KISUNLA, can cause amyloid related imaging abnormalities (ARIA), characterized as ARIA with edema (ARIA-E) and ARIA with hemosiderin deposition (ARIA-H). Incidence and timing of ARIA vary among treatments. ARIA usually occurs early in treatment and is usually asymptomat",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=190352d4-ef62-4679-b4fa-e846e2766afa"
+  },
+  "teprotumumab": {
+   "brand": "TEPEZZA",
+   "label_date": "2026-09-28",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e6c54a1-cefd-4a5b-a855-ab9f268b6cce"
+  },
+  "veligrotug": {
+   "brand": "Lumvoa",
+   "label_date": "2026-12-08",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11bc286a-5411-45af-af3f-69ad38efb610"
+  },
+  "teplizumab": {
+   "brand": "TZIELD",
+   "label_date": "2026-11-06",
+   "boxed_warning": "WARNING: Viral Reactivation Serious, life-threatening cases of viral reactivation, including Epstein-Barr virus (EBV) and cytomegalovirus (CMV) reactivation have been reported with TZIELD. Patients who are immunocompromised are at increased risk. Serious cases have also been reported in adults with higher body surface area or comorbid conditions, such as adrenal insufficiency or cardiovascular dis",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e8a39a5f-139c-4510-9777-71cbb00138fa"
+  },
+  "axatilimab": {
+   "brand": "NIKTIMVO",
+   "label_date": "2026-09-25",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb6dba23-e7a6-4765-a1e6-b9e277ce0381"
+  },
+  "apitegromab": {
+   "brand": "ISEMBYLD",
+   "label_date": "2026-09-14",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1cd8ab8-8a10-48ed-9806-75a44f22b963"
+  },
+  "garetosmab": {
+   "brand": "Pasatru",
+   "label_date": "2026-08-14",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d5cec96-b02b-4f1d-bc66-51e62ce04e3c"
+  },
+  "nirsevimab": {
+   "brand": "BEYFORTUS",
+   "label_date": "2026-11-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f08fa60-f674-432d-801b-1f9514bd9b39"
+  },
+  "clesrovimab": {
+   "brand": "ENFLONSIA",
+   "label_date": "2026-10-14",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9004a92-40e8-4cdb-b22d-d07929f8fc3b"
+  },
+  "faricimab": {
+   "brand": "VABYSMO",
+   "label_date": "2026-11-13",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04cc9ef7-c02a-4e92-a655-0062674e8487"
+  },
+  "ranibizumab": {
+   "brand": "Byooviz",
+   "label_date": "2026-12-10",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=77b53b2c-da0e-44b2-ade4-b08ff75a7584"
+  },
+  "trastuzumab deruxtecan": {
+   "brand": "Enhertu",
+   "label_date": "2026-05-15",
+   "boxed_warning": "WARNING: INTERSTITIAL LUNG DISEASE and EMBRYO-FETAL TOXICITY Interstitial Lung Disease (ILD) and pneumonitis, including severe, life-threatening, and fatal cases, have been reported with ENHERTU. Monitor for and promptly investigate signs and symptoms including cough, dyspnea, fever, and other new or worsening respiratory symptoms. Permanently discontinue ENHERTU in all patients with Grade 2 or hi",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e67e73e-ddf4-4e4d-8b50-09d7514910b6"
+  },
+  "trastuzumab emtansine": {
+   "brand": "KADCYLA",
+   "label_date": "2026-10-15",
+   "boxed_warning": "WARNING: HEPATOTOXICITY, CARDIAC TOXICITY, EMBRYO-FETAL TOXICITY Hepatotoxicity: Serious hepatotoxicity has been reported, including liver failure and death in patients treated with KADCYLA. Monitor serum transaminases and bilirubin prior to initiation of KADCYLA treatment and prior to each KADCYLA dose. Reduce dose or discontinue KADCYLA as appropriate in cases of increased serum transaminases or",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23f3c1f4-0fc8-4804-a9e3-04cf25dd302e"
+  },
+  "sacituzumab govitecan": {
+   "brand": "TRODELVY",
+   "label_date": "2026-12-09",
+   "boxed_warning": "WARNING: NEUTROPENIA AND DIARRHEA TRODELVY can cause severe, life-threatening, or fatal neutropenia. Withhold TRODELVY for absolute neutrophil count below 1500/mm 3 or neutropenic fever. Monitor blood cell counts periodically during treatment. Primary prophylaxis with G-CSF is recommended for all patients at increased risk of febrile neutropenia [see Dosage and Administration (2.4) ] . Initiate an",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=57a597d2-03f0-472e-b148-016d7169169d"
+  },
+  "datopotamab deruxtecan": {
+   "brand": "DATROWAY",
+   "label_date": "2026-12-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2950227c-6230-4ca4-a135-46e44d9424a0"
+  },
+  "enfortumab vedotin": {
+   "brand": "PADCEV EJFV",
+   "label_date": "2026-08-04",
+   "boxed_warning": "WARNING: SERIOUS SKIN REACTIONS • PADCEV can cause severe and fatal cutaneous adverse reactions including Stevens-Johnson syndrome (SJS) and Toxic Epidermal Necrolysis (TEN), which occurred predominantly during the first cycle of treatment, but may occur later. • Closely monitor patients for skin reactions. • Immediately withhold PADCEV and consider referral for specialized care for suspected SJS ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5631d3e-4604-4363-8f20-11dfc5a4a8ed"
+  },
+  "tisotumab vedotin": {
+   "brand": "TIVDAK",
+   "label_date": "2026-10-16",
+   "boxed_warning": "WARNING: OCULAR TOXICITY • TIVDAK can cause severe ocular toxicities resulting in changes in vision, including severe vision loss, and corneal ulceration. [see Warnings and Precautions (5.1) ]. • Conduct an ophthalmic exam, including an assessment of ocular symptoms, visual acuity, and slit lamp exam of the anterior segment of the eye prior to initiation of TIVDAK, prior to every cycle for the fir",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9fe3f32-4219-466e-acb9-3f609b4f4df1"
+  },
+  "mirvetuximab soravtansine": {
+   "brand": "ELAHERE",
+   "label_date": "2026-11-24",
+   "boxed_warning": "WARNING: OCULAR TOXICITY ELAHERE can cause severe ocular toxicities, including visual impairment, keratopathy, dry eye, photophobia, eye pain, and uveitis [see Warnings and Precautions ( 5.1 ) and Adverse Reactions ( 6.1 )] . Conduct an ophthalmic exam including visual acuity and slit lamp exam prior to initiation of ELAHERE, every other cycle for the first 8 cycles, and as clinically indicated [s",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00c424b5-6ccd-48ab-9e88-1986451120e2"
+  },
+  "telisotuzumab vedotin": {
+   "brand": "EMRELIS",
+   "label_date": "2025-05-25",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bc04f980-3957-4e35-ab81-8ec2ffe87215"
+  },
+  "brentuximab vedotin": {
+   "brand": "ADCETRIS",
+   "label_date": "2025-11-11",
+   "boxed_warning": "WARNING: PROGRESSIVE MULTIFOCAL LEUKOENCEPHALOPATHY (PML) JC virus infection resulting in PML and death can occur in patients receiving ADCETRIS [see Warnings and Precautions (5.9) , Adverse Reactions (6.1) ] . WARNING: PROGRESSIVE MULTIFOCAL LEUKOENCEPHALOPATHY (PML) See full prescribing information for complete boxed warning. JC virus infection resulting in PML and death can occur in patients re",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3904f8dd-1aef-3490-e48f-bd55f32ed67f"
+  },
+  "polatuzumab vedotin": {
+   "brand": "POLIVY",
+   "label_date": "2026-08-24",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20a16ab2-f338-4abb-9dcd-254bd949a2bc"
+  },
+  "loncastuximab tesirine": {
+   "brand": "ZYNLONTA",
+   "label_date": "2026-11-11",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af54af12-3edf-4301-8bc5-0446bc813c1d"
+  },
+  "inotuzumab ozogamicin": {
+   "brand": "Besponsa",
+   "label_date": "2026-02-06",
+   "boxed_warning": "WARNING: HEPATOTOXICITY, INCLUDING HEPATIC VENO-OCCLUSIVE DISEASE (VOD) (ALSO KNOWN AS SINUSOIDAL OBSTRUCTION SYNDROME) and INCREASED RISK OF POST-HEMATOPOIETIC STEM CELL TRANSPLANT (HSCT) NON-RELAPSE MORTALITY WARNING: HEPATOTOXICITY, INCLUDING HEPATIC VENO-OCCLUSIVE DISEASE (VOD) (ALSO KNOWN AS SINUSOIDAL OBSTRUCTION SYNDROME) and INCREASED RISK OF POST- HEMATOPOIETIC STEM CELL TRANSPLANT (HSCT)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cc7014b1-c775-411d-b374-8113248b4077"
+  },
+  "gemtuzumab ozogamicin": {
+   "brand": "Mylotarg",
+   "label_date": "2025-12-19",
+   "boxed_warning": "WARNING: HEPATOTOXICITY Hepatotoxicity, including severe or fatal hepatic veno-occlusive disease (VOD), also known as sinusoidal obstruction syndrome (SOS), has been reported in association with the use of MYLOTARG as a single agent, and as part of a combination chemotherapy regimen. Monitor frequently for signs and symptoms of VOD after treatment with MYLOTARG. ( 5.1 and 6.1 ) WARNING: HEPATOTOXI",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32fd2bb2-1cfa-4250-feb8-d7956c794e05"
+  },
+  "belantamab mafodotin": {
+   "brand": "Blenrep",
+   "label_date": "2025-10-23",
+   "boxed_warning": "WARNING: OCULAR TOXICITY • BLENREP causes changes in the corneal epithelium resulting in changes in vision, including severe visual impairment, and symptoms such as blurred vision and dry eyes. In the clinical study, corneal ulcers, including cases with infection, also occurred [see Warnings and Precautions ( 5.1 )] . • Conduct ophthalmic exams at baseline, before each dose, promptly for new or wo",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aef7c34c-fef8-407c-99c0-a68aded53c60"
+  },
+  "pivekimab sunirine": {
+   "brand": "DECNUPAZ",
+   "label_date": "2026-05-27",
+   "boxed_warning": "WARNING: HEPATOTOXICITY, INCLUDING HEPATIC VENO-OCCLUSIVE DISEASE (VOD) (ALSO KNOWN AS SINUSOIDAL OBSTRUCTION SYNDROME) DECNUPAZ can cause hepatotoxicity, including severe or fatal hepatic VOD (also known as sinusoidal obstruction syndrome) [see Warnings and Precautions ( 5.1 )] . Closely monitor patients for signs and symptoms of VOD including elevations in liver tests, hepatomegaly (which may be",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=508b6ff8-601d-4901-a7a5-816141134054"
+  },
+  "amivantamab": {
+   "brand": "Rybrevant",
+   "label_date": "2025-11-11",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1466c070-9f97-4fa4-a955-6a6b59981fb8"
+  },
+  "zenocutuzumab": {
+   "brand": "BIZENGRI",
+   "label_date": "2026-05-19",
+   "boxed_warning": "WARNING: EMBRYO-FETAL TOXICITY Embryo-Fetal Toxicity: Exposure to BIZENGRI during pregnancy can cause embryo-fetal harm. Advise patients of this risk and the need for effective contraception [see Warnings and Precautions (5.4) , Use in Specific Populations (8.1 , 8.3) ]. WARNING: EMBRYO-FETAL TOXICITY See full prescribing information for complete boxed warning. Embryo-Fetal Toxicity: Exposure to B",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=203daea4-fc87-40a4-a92f-ba2351b16de1"
+  },
+  "zanidatamab": {
+   "brand": "ZIIHERA",
+   "label_date": "2026-08-24",
+   "boxed_warning": "WARNING: DIARRHEA AND EMBRYO-FETAL TOXICITY ZIIHERA, in combination with fluoropyrimidine- and platinum-containing chemotherapy, with or without tislelizumab-jsgr, can cause severe diarrhea, including life threatening and fatal cases. Use antidiarrheal prophylaxis during the first cycle when ZIIHERA is given in combination with these drugs. Manage with antidiarrheals and supportive measures as cli",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ae5d9425-fae5-4541-a158-150998343348"
+  },
+  "tarlatamab": {
+   "brand": "IMDELLTRA (AMG757)",
+   "label_date": "2026-09-11",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME and NEUROLOGIC TOXICITY including IMMUNE EFFECTOR CELL-ASSOCIATED NEUROTOXICITY SYNDROME Cytokine release syndrome (CRS), including life-threatening or fatal reactions, can occur in patients receiving IMDELLTRA. Initiate IMDELLTRA using the step-up dosing schedule to reduce the incidence and severity of CRS. Withhold IMDELLTRA until CRS resolves or permanently di",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e7b6163-5d83-42ea-82c9-cf7620cdc782"
+  },
+  "blinatumomab": {
+   "brand": "BLINCYTO",
+   "label_date": "2026-04-14",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME and NEUROLOGICAL TOXICITIES including IMMUNE EFFECTOR CELL-ASSOCIATED NEUROTOXICITY SYNDROME Cytokine Release Syndrome (CRS), which may be life-threatening or fatal, occurred in patients receiving BLINCYTO. Interrupt or discontinue BLINCYTO and treat with corticosteroids as recommended [see Dosage and Administration (2.4) , Warnings and Precautions (5.1) ] . Neur",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38b482a8-960b-4591-9857-5031ecb830aa"
+  },
+  "teclistamab": {
+   "brand": "TECVAYLI",
+   "label_date": "2026-12-14",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME and NEUROLOGIC TOXICITY, including IMMUNE EFFECTOR CELL-ASSOCIATED NEUROTOXICITY SYNDROME Cytokine release syndrome (CRS), including life-threatening or fatal reactions, can occur in patients receiving TECVAYLI. Initiate treatment with TECVAYLI step-up dosing schedule to reduce risk of CRS. Withhold TECVAYLI until CRS resolves or permanently discontinue based on ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54e0f974-ccee-44ea-9254-40e9883cee1e"
+  },
+  "elranatamab": {
+   "brand": "Elrexfio",
+   "label_date": "2026-09-14",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME and NEUROLOGIC TOXICITY including IMMUNE EFFECTOR CELL-ASSOCIATED NEUROTOXICITY SYNDROME • Cytokine Release Syndrome (CRS), including life-threatening or fatal reactions, can occur in patients receiving ELREXFIO. Initiate treatment with ELREXFIO step-up dosing schedule to reduce the risk of CRS. Withhold ELREXFIO until CRS resolves or permanently discontinue base",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6fea598-ff58-4a20-b5e8-8a51f37d8beb"
+  },
+  "talquetamab": {
+   "brand": "TALVEY",
+   "label_date": "2026-12-15",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME and NEUROLOGIC TOXICITY, including IMMUNE EFFECTOR CELL-ASSOCIATED NEUROTOXICITY SYNDROME Cytokine release syndrome (CRS), including life-threatening or fatal reactions, can occur in patients receiving TALVEY. Initiate TALVEY treatment with step-up dosing to reduce the risk of CRS. Withhold TALVEY until CRS resolves or permanently discontinue based on severity [s",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9001355e-003d-4d4e-b4ce-337e0fd14952"
+  },
+  "epcoritamab": {
+   "brand": "EPKINLY",
+   "label_date": "2026-06-22",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME AND IMMUNE EFFECTOR CELL-ASSOCIATED NEUROTOXICITY SYNDROME Cytokine release syndrome (CRS), including serious or fatal reactions, can occur in patients receiving EPKINLY. Initiate treatment with the EPKINLY step-up dosage schedule to reduce the incidence and severity of CRS. Withhold EPKINLY until CRS resolves or permanently discontinue based on severity [see Dos",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7836711-b677-412d-bf2d-0f7c8444103a"
+  },
+  "glofitamab": {
+   "brand": "Columvi",
+   "label_date": "2026-11-30",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME Cytokine Release Syndrome (CRS), including serious or fatal reactions, can occur in patients receiving COLUMVI. Premedicate before each dose, and initiate treatment with the COLUMVI step-up dosing schedule to reduce the risk of CRS. Withhold COLUMVI until CRS resolves or permanently discontinue based on severity [see Dosage and Administration (2.1 , 2.2 , 2.3 , a",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3516e753-f064-4d30-9bd5-e3f2e143f75d"
+  },
+  "mosunetuzumab": {
+   "brand": "Lunsumio Velo",
+   "label_date": "2026-12-14",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME Cytokine release syndrome (CRS), including serious or life-threatening reactions, can occur in patients receiving LUNSUMIO VELO. Initiate treatment with the LUNSUMIO VELO step-up dosing schedule to reduce the risk of CRS. Withhold LUNSUMIO VELO until CRS resolves or permanently discontinue based on severity [see Dosage and Administration (2.1 and 2.4) and Warning",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a2b6dc2-48bd-4da7-a611-bc6bae2893c8"
+  },
+  "tebentafusp": {
+   "brand": "KIMMTRAK",
+   "label_date": "2026-08-20",
+   "boxed_warning": "BOXED WARNING: CYTOKINE RELEASE SYNDROME Cytokine Release Syndrome (CRS), which may be serious or life-threatening, occurred in patients receiving KIMMTRAK. Monitor for at least 16 hours following first three infusions and then as clinically indicated [(see Dosage and Administration (2.2) , see Warnings and Precautions (5.1) ] . WARNING: CYTOKINE RELEASE SYNDROME Cytokine Release Syndrome (CRS), w",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24a49f57-d2fc-4ffe-9eb1-fe0460c6b067"
+  },
+  "efgartigimod": {
+   "brand": "VYVGART",
+   "label_date": "2026-11-17",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8aefc8e3-26d6-4ff6-aab9-a7542927e084"
+  },
+  "sotatercept": {
+   "brand": "WINREVAIR",
+   "label_date": "2026-09-21",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21693ee2-cd23-4137-ac67-066bb3a4a9b7"
+  },
+  "luspatercept": {
+   "brand": "Reblozyl",
+   "label_date": "2026-10-20",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=82f4d266-3f52-41eb-86ba-0abf3cf468e8"
+  },
+  "aflibercept": {
+   "brand": "PAVBLU",
+   "label_date": "2026-10-29",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06"
+  },
+  "atacicept": {
+   "brand": "Trutakna",
+   "label_date": "2026-08-05",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24aa29f6-ccff-45d3-89af-4d26e525cef8"
+  },
+  "abatacept": {
+   "brand": "ORENCIA",
+   "label_date": "2025-11-13",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb"
+  },
+  "belatacept": {
+   "brand": "NULOJIX",
+   "label_date": "2021-07-28",
+   "boxed_warning": "WARNING: POST-TRANSPLANT LYMPHOPROLIFERATIVE DISORDER, OTHER MALIGNANCIES, AND SERIOUS INFECTIONS Increased risk for developing post-transplant lymphoproliferative disorder (PTLD), predominantly involving the central nervous system (CNS). Recipients without immunity to Epstein-Barr virus (EBV) are at a particularly increased risk; therefore, use in EBV seropositive patients only. Do not use NULOJI",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c16ac648-d5d2-9f7d-8637-e2328572754e"
+  },
+  "zilurgisertib": {
+   "brand": "ATEBRIOZ",
+   "label_date": "2026-09-09",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f542e4b0-072a-42c6-80c9-5977054971e0"
+  },
+  "osimertinib": {
+   "brand": "TAGRISSO",
+   "label_date": "2026-09-14",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5e81b4a7-b971-45e1-9c31-29cea8c87ce7"
+  },
+  "lazertinib": {
+   "brand": "LAZCLUZE",
+   "label_date": "2026-11-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c417f9ee-2027-4ed5-92ad-3c19266de16c"
+  },
+  "sunvozertinib": {
+   "brand": "ZEGFROVY",
+   "label_date": "2026-09-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=349fa84e-1fdb-4976-b1bb-689b80eac8ad"
+  },
+  "zongertinib": {
+   "brand": "HERNEXEOS",
+   "label_date": "2026-08-13",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d3fabf12-354e-4e5c-b5de-20fdb579b783"
+  },
+  "sevabertinib": {
+   "brand": "HYRNUO",
+   "label_date": "2026-09-17",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7a11334-6e7a-445b-9a16-bdcd9acbe61f"
+  },
+  "tucatinib": {
+   "brand": "TUKYSA",
+   "label_date": "2026-10-14",
+   "boxed_warning": "WARNING: HEPATOTOXICITY • TUKYSA can cause severe and fatal hepatotoxicity, particularly after rechallenge [see Warnings and Precautions (5.1) ] . • Obtain liver function tests before initiation and during treatment with TUKYSA. Withhold, reduce dose, or permanently discontinue TUKYSA as recommended based on severity of hepatotoxicity [see Dosage and Administration (2.3) and Warnings and Precautio",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f27eb1b9-b7fc-424e-988f-84dd7bb195a3"
+  },
+  "neratinib": {
+   "brand": "Nerlynx",
+   "label_date": "2026-07-02",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1e41dcf-e82a-47c2-a0ad-6c6eef621834"
+  },
+  "lapatinib": {
+   "brand": "TYKERB",
+   "label_date": "2026-01-27",
+   "boxed_warning": "WARNING: HEPATOTOXICITY Hepatotoxicity has been observed in clinical trials and postmarketing experience. The hepatotoxicity may be severe and deaths have been reported. Causality of the deaths is uncertain [see Warnings and Precautions (5.2)] . WARNING: HEPATOTOXICITY See full prescribing information for complete boxed warning. Hepatotoxicity has been observed in clinical trials and postmarketing",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eee37f88-ec6a-4c30-b8aa-e2c71f93088c"
+  },
+  "alectinib": {
+   "brand": "ALECENSA",
+   "label_date": "2026-08-21",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42c49deb-713b-427a-9670-08af08adcffb"
+  },
+  "lorlatinib": {
+   "brand": "Lorbrena",
+   "label_date": "2026-06-26",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2b34d62d-e02a-4af3-bc0d-1571dd4ee76d"
+  },
+  "brigatinib": {
+   "brand": "Alunbrig",
+   "label_date": "2026-01-12",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fe9ff20-d402-41f3-bc1e-7002ea7007db"
+  },
+  "ensartinib": {
+   "brand": "ENSACOVE",
+   "label_date": "2026-02-17",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e1b2f79-678a-472a-b924-66909c8a4b2e"
+  },
+  "neladalkib": {
+   "brand": "NELKARMI",
+   "label_date": "2026-11-17",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbfdd79a-13c5-42f4-b8a2-4586f5b32c7b"
+  },
+  "zidesamtinib": {
+   "brand": "JIDEYTRO",
+   "label_date": "2026-11-01",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3760e421-b523-4d9b-e063-6394a90ab94b"
+  },
+  "crizotinib": {
+   "brand": "Xalkori",
+   "label_date": "2026-10-29",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7"
+  },
+  "repotrectinib": {
+   "brand": "Augtyro",
+   "label_date": "2024-06-13",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fb526827-40ba-4462-94cf-179ae3b0cb8a"
+  },
+  "taletrectinib": {
+   "brand": "IBTROZI",
+   "label_date": "2026-09-21",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51ac8e52-3269-4102-8dc8-dba22d82128c"
+  },
+  "entrectinib": {
+   "brand": "Rozlytrek",
+   "label_date": "2026-11-13",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c7c71b0c-2549-4495-86b6-c2807fa54908"
+  },
+  "larotrectinib": {
+   "brand": "VITRAKVI",
+   "label_date": "2026-05-22",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd"
+  },
+  "selpercatinib": {
+   "brand": "RETEVMO",
+   "label_date": "2026-11-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fa848ba-a59c-4144-9f52-64d090f4d828"
+  },
+  "pralsetinib": {
+   "brand": "Gavreto",
+   "label_date": "2026-11-19",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS, INCLUDING OPPORTUNISTIC INFECTIONS GAVRETO may increase the risk for serious bacterial, fungal, viral and opportunistic infections, including tuberculosis, which can lead to hospitalization or death. Withhold, reduce the dose or permanently discontinue GAVRETO based on severity [see Dosage and Administration (2.3) , Warnings and Precautions (5.1) ] . WARNING: SERIOUS I",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16edd46e-28b8-f06d-e063-6394a90ae31b"
+  },
+  "capmatinib": {
+   "brand": "TABRECTA",
+   "label_date": "2026-10-26",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=455892c3-d144-4ba8-9ab4-79cabff9876d"
+  },
+  "tepotinib": {
+   "brand": "TEPMETKO",
+   "label_date": "2026-12-15",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80a0f1b9-071a-47f5-9e67-32d638a669dc"
+  },
+  "sotorasib": {
+   "brand": "LUMAKRAS",
+   "label_date": "2026-11-03",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c80a362c-7ac3-4894-a076-0691e68ef8c1"
+  },
+  "adagrasib": {
+   "brand": "KRAZATI",
+   "label_date": "2026-08-31",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b8bf078-34c2-4f45-9012-38a8ac082b01"
+  },
+  "daraxonrasib": {
+   "brand": "RASONQUE",
+   "label_date": "2026-11-19",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13a65923-d072-4dac-8620-8eabbf8c3641"
+  },
+  "dabrafenib": {
+   "brand": "Tafinlar",
+   "label_date": "2026-05-20",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fee1e6b1-e1a5-4254-9f2e-a70e0f8dbdea"
+  },
+  "trametinib": {
+   "brand": "Mekinist",
+   "label_date": "2026-05-07",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1"
+  },
+  "encorafenib": {
+   "brand": "BRAFTOVI",
+   "label_date": "2026-02-26",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=235dfc38-0f0b-4037-b501-7a9f4294740c"
+  },
+  "binimetinib": {
+   "brand": "MEKTOVI",
+   "label_date": "2026-12-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6c3408ac-d401-4925-8a03-26591afbc240"
+  },
+  "tovorafenib": {
+   "brand": "OJEMDA",
+   "label_date": "2025-09-02",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ea3a9631-3a66-6a7c-e053-2995a90ae2ad"
+  },
+  "selumetinib": {
+   "brand": "KOSELUGO",
+   "label_date": "2026-05-26",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d042c61-f28f-4ab5-ab10-d7558c0d49ff"
+  },
+  "palbociclib": {
+   "brand": "Ibrance",
+   "label_date": "2026-11-30",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792"
+  },
+  "ribociclib": {
+   "brand": "KISQALI",
+   "label_date": "2026-07-01",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8"
+  },
+  "abemaciclib": {
+   "brand": "Verzenio",
+   "label_date": "2026-09-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=be4bc0de-0fdc-4d46-8d25-be43c79e6a06"
+  },
+  "alpelisib": {
+   "brand": "VIJOICE",
+   "label_date": "2026-12-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=638069a4-aee0-46c9-9e21-54ad449c163c"
+  },
+  "inavolisib": {
+   "brand": "Itovebi",
+   "label_date": "2026-04-21",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5de59f5b-e5db-410f-b692-658686ef4107"
+  },
+  "gedatolisib": {
+   "brand": "REVTORPYK",
+   "label_date": "2026-08-19",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=959d73ef-831f-4005-956c-210702270bda"
+  },
+  "capivasertib": {
+   "brand": "TRUQAP",
+   "label_date": "2026-09-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d698c106-2322-401e-b738-cbd83c843ecf"
+  },
+  "everolimus": {
+   "brand": "everolimus",
+   "label_date": "2026-10-09",
+   "boxed_warning": "WARNING: MALIGNANCIES, SERIOUS INFECTIONS, KIDNEY GRAFT THROMBOSIS, NEPHROTOXICITY and MORTALITY IN HEART TRANSPLANTATION Malignancies and Serious Infections Only physicians experienced in immunosuppressive therapy and management of transplant patients should prescribe everolimus. Patients receiving the drug should be managed in facilities equipped and staffed with adequate laboratory and supporti",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43ef3c29-0e25-4fdd-aea1-06a20af9bbab"
+  },
+  "olaparib": {
+   "brand": "Lynparza",
+   "label_date": "2025-07-10",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=741ff3e3-dc1a-45a6-84e5-2481b27131aa"
+  },
+  "niraparib": {
+   "brand": "ZEJULA",
+   "label_date": "2026-07-28",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b7f675e2-159c-490c-b6f4-3f16d9492b7d"
+  },
+  "talazoparib": {
+   "brand": "Talzenna",
+   "label_date": "2026-11-13",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b653221e-971f-4452-92d4-797924f1ff59"
+  },
+  "rucaparib": {
+   "brand": "Rubraca",
+   "label_date": "2026-10-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0295d202-1cfe-7659-e063-6294a90a476e"
+  },
+  "imatinib": {
+   "brand": "Gleevec",
+   "label_date": "2026-12-08",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b"
+  },
+  "dasatinib": {
+   "brand": "Dasatinib",
+   "label_date": "2026-12-03",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3000fd91-1b09-4d72-8522-1ca5e35ed956"
+  },
+  "nilotinib": {
+   "brand": "Nilotinib",
+   "label_date": "2026-12-14",
+   "boxed_warning": "WARNING: QT PROLONGATION and SUDDEN DEATHS Nilotinib prolongs the QT interval. Prior to nilotinib administration and periodically, monitor for hypokalemia or hypomagnesemia and correct deficiencies [see Warnings and Precautions ( 5.2 )]. Obtain ECGs to monitor the QTc at baseline, seven days after initiation, and periodically thereafter, and following any dose adjustments [see Warnings and Precaut",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8283672c-619f-fe60-3d25-040f95ac1440"
+  },
+  "bosutinib": {
+   "brand": "Bosutinib",
+   "label_date": "2026-11-30",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f3e9739-8ec1-4ea9-b1bc-185fd07d84e4"
+  },
+  "ponatinib": {
+   "brand": "Iclusig",
+   "label_date": "2026-08-14",
+   "boxed_warning": "WARNING: ARTERIAL OCCLUSIVE EVENTS, VENOUS THROMBOEMBOLIC EVENTS, HEART FAILURE, and HEPATOTOXICITY WARNING: ARTERIAL OCCLUSIVE EVENTS, VENOUS THROMBOEMBOLIC EVENTS, HEART FAILURE, and HEPATOTOXICITY See full prescribing information for complete boxed warning. Arterial occlusive events (AOEs), including fatalities, have occurred in ICLUSIG-treated patients. AOEs included fatal myocardial infarctio",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16d804b6-4957-43ee-b18c-3b36ec37c5ac"
+  },
+  "asciminib": {
+   "brand": "SCEMBLIX",
+   "label_date": "2026-09-22",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e33001e7-3650-42b1-ae56-cddb5c43aa2b"
+  },
+  "gilteritinib": {
+   "brand": "Xospata",
+   "label_date": "2026-10-01",
+   "boxed_warning": "WARNING: DIFFERENTIATION SYNDROME Patients treated with XOSPATA have experienced symptoms of differentiation syndrome, which can be fatal or life-threatening if not treated. Symptoms may include fever, dyspnea, hypoxia, pulmonary infiltrates, pleural or pericardial effusions, rapid weight gain or peripheral edema, hypotension, or renal dysfunction. If differentiation syndrome is suspected, initiat",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5ff59aa-9c0d-49a8-9053-1f179b482383"
+  },
+  "quizartinib": {
+   "brand": "VANFLYTA",
+   "label_date": "2026-04-16",
+   "boxed_warning": "WARNING: QT PROLONGATION, TORSADES DE POINTES, and CARDIAC ARREST VANFLYTA prolongs the QT interval in a dose- and concentration-related manner [see Clinical Pharmacology (12.2) ] . Prior to VANFLYTA administration and periodically, monitor for hypokalemia or hypomagnesemia, and correct deficiencies. Perform ECGs to monitor the QTc at baseline, weekly during induction and consolidation therapy, we",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29cdbcfe-497d-4e78-bb7b-2d4acafe8e86"
+  },
+  "ivosidenib": {
+   "brand": "TIBSOVO",
+   "label_date": "2025-12-22",
+   "boxed_warning": "WARNING: DIFFERENTIATION SYNDROME IN AML AND MDS Patients treated with TIBSOVO have experienced symptoms of differentiation syndrome, which can be fatal. Symptoms may include fever, dyspnea, hypoxia, pulmonary infiltrates, pleural or pericardial effusions, rapid weight gain or peripheral edema, hypotension, and hepatic, renal, or multi-organ dysfunction. If differentiation syndrome is suspected, i",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65d254c0-67ad-42c4-b972-ad463b755b2d"
+  },
+  "olutasidenib": {
+   "brand": "REZLIDHIA",
+   "label_date": "2025-11-05",
+   "boxed_warning": "WARNING: DIFFERENTIATION SYNDROME Differentiation syndrome, which can be fatal, can occur with REZLIDHIA treatment. Symptoms may include dyspnea, pulmonary infiltrates/pleuropericardial effusion, kidney injury, hypotension, fever, and weight gain. If differentiation syndrome is suspected, withhold REZLIDHIA and initiate treatment with corticosteroids and hemodynamic monitoring until symptom resolu",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a0c7c8b-b95f-455d-9600-b7351e4397fe"
+  },
+  "enasidenib": {
+   "brand": "Idhifa",
+   "label_date": "2025-01-16",
+   "boxed_warning": "WARNING: DIFFERENTIATION SYNDROME Patients treated with IDHIFA have experienced symptoms of differentiation syndrome, which can be fatal if not treated. Symptoms may include fever, dyspnea, acute respiratory distress, pulmonary infiltrates, pleural or pericardial effusions, rapid weight gain or peripheral edema, lymphadenopathy, bone pain, and hepatic, renal, or multi-organ dysfunction. If differe",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5b4cdf0-3fa8-4c6c-80f6-8d8a00e3a5b6"
+  },
+  "vorasidenib": {
+   "brand": "VORANIGO",
+   "label_date": "2026-06-20",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=31405fee-55b7-4857-987e-2724ee76be84"
+  },
+  "ibrutinib": {
+   "brand": "Imbruvica",
+   "label_date": "2025-10-21",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0dfd0279-ff17-4ea9-89be-9803c71bab44"
+  },
+  "acalabrutinib": {
+   "brand": "CALQUENCE",
+   "label_date": "2026-02-19",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1409184-3267-4d8c-8f17-4e01f69828b1"
+  },
+  "zanubrutinib": {
+   "brand": "BRUKINSA",
+   "label_date": "2026-09-04",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902"
+  },
+  "pirtobrutinib": {
+   "brand": "JAYPIRCA",
+   "label_date": "2026-10-02",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bd551845-0878-49a4-860f-839b83f6b801"
+  },
+  "tirabrutinib": {
+   "brand": "Velexbru",
+   "label_date": "2026-12-04",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=619b658a-c202-48d7-9b4c-0c0891e52cca"
+  },
+  "remibrutinib": {
+   "brand": "RHAPSIDO",
+   "label_date": "2026-11-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5e89bff-6ced-4165-acc5-fb13136b3a3d"
+  },
+  "rilzabrutinib": {
+   "brand": "WAYRILZ",
+   "label_date": "2025-08-26",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=95ffd367-9b0c-4f75-8487-5d8f3c0a5ad0"
+  },
+  "ruxolitinib": {
+   "brand": "OPZELURA",
+   "label_date": "2026-12-18",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY, MAJOR ADVERSE CARDIOVASCULAR EVENTS, AND THROMBOSIS SERIOUS INFECTIONS Patients treated with oral Janus kinase inhibitors for inflammatory conditions are at risk for developing serious infections that may lead to hospitalization or death [see Warnings and Precautions ( 5.1 ) and Adverse Reactions ( 6.1 )] . Reported infections include: Active tub",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24da5509-6631-4795-9d42-273faecd08e7"
+  },
+  "fedratinib": {
+   "brand": "Inrebic",
+   "label_date": "2026-12-17",
+   "boxed_warning": "WARNING: ENCEPHALOPATHY INCLUDING WERNICKE'S Serious and fatal encephalopathy, including Wernicke's, has occurred in patients treated with INREBIC. Wernicke's encephalopathy is a neurologic emergency. Assess thiamine levels in all patients prior to starting INREBIC. Do not start INREBIC in patients with thiamine deficiency; replete thiamine prior to treatment initiation. While on treatment all pat",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0f55a2a-4e0c-4cba-8571-03e1424486d7"
+  },
+  "pacritinib": {
+   "brand": "Vonjo",
+   "label_date": "2026-07-30",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4b5ab444-0e1a-4984-99db-76ad11a298ee"
+  },
+  "momelotinib": {
+   "brand": "Ojjaara",
+   "label_date": "2026-12-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a672fd1-eb7b-4aa9-9b23-845e4b5dc400"
+  },
+  "tofacitinib": {
+   "brand": "Tofacitinib",
+   "label_date": "2026-12-17",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY MAJOR ADVERSE CARDIOVASCULAR EVENTS, and THROMBOSIS SERIOUS INFECTIONS Patients treated with tofacitinib tablets are at increased risk for developing serious bacterial, fungal, viral, and opportunistic infections, including tuberculosis (TB), that may lead to hospitalization or death [see Warnings and Precautions ( 5.1 ) and Adverse Reactions ( 6.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6cd934c-5e00-415d-b681-08a28ee70c8d"
+  },
+  "baricitinib": {
+   "brand": "Olumiant",
+   "label_date": "2026-10-09",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY, MAJOR ADVERSE CARDIOVASCULAR EVENTS (MACE), and THROMBOSIS WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY, MAJOR ADVERSE CARDIOVASCULAR EVENTS (MACE), and THROMBOSIS See full prescribing information for complete boxed warning. Increased risk of serious bacterial, fungal, viral and opportunistic infections leading to hospitalization or death, ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=866e9f35-9035-4581-a4b1-75a621ab55cf"
+  },
+  "upadacitinib": {
+   "brand": "Rinvoq",
+   "label_date": "2026-11-19",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY, MAJOR ADVERSE CARDIOVASCULAR EVENTS, and THROMBOSIS SERIOUS INFECTIONS Patients treated with RINVOQ /RINVOQ LQ are at increased risk for developing serious infections that may lead to hospitalization or death [see Warnings and Precautions ( 5.1 ), Adverse Reactions ( 6.1 )] . Most patients who developed these infections were taking concomitant im",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095"
+  },
+  "abrocitinib": {
+   "brand": "Cibinqo",
+   "label_date": "2026-12-23",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY, MAJOR ADVERSE CARDIOVASCULAR EVENTS, and THROMBOSIS WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY, MAJOR ADVERSE CARDIOVASCULAR EVENTS (MACE), and THROMBOSIS See full prescribing information for complete boxed warning. • Increased risk of serious bacterial, fungal, viral and opportunistic infections leading to hospitalization or death, inclu",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3f6d6fcd-e9f9-42c8-bfa2-bb2cfc9ed258"
+  },
+  "ritlecitinib": {
+   "brand": "Litfulo",
+   "label_date": "2026-12-23",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY, MAJOR ADVERSE CARDIOVASCULAR EVENTS (MACE), and THROMBOSIS WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY, MAJOR ADVERSE CARDIOVASCULAR EVENTS (MACE), and THROMBOSIS See full prescribing information for complete boxed warning. • Increased risk of serious bacterial, fungal, viral, and opportunistic infections that may lead to hospitalization o",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b2f9446-fb23-4741-b73a-5a2f993733c3"
+  },
+  "deuruxolitinib": {
+   "brand": "LEQSELVI",
+   "label_date": "2026-09-28",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY, MAJOR ADVERSE CARDIOVASCULAR EVENTS, AND THROMBOSIS Increased risk of serious bacterial, fungal, viral and opportunistic infections, including tuberculosis (TB), that may lead to hospitalization or death. Interrupt treatment with LEQSELVI if a serious infection occurs until the infection is controlled. LEQSELVI treatment is not recommended in pat",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a603f231-d09e-4bad-ad5e-b55f865da095"
+  },
+  "delgocitinib": {
+   "brand": "Anzupgo",
+   "label_date": "2026-12-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a59bf36e-6f04-4b47-b385-8040c95f040c"
+  },
+  "brepocitinib": {
+   "brand": "LISRAYA",
+   "label_date": "2026-11-05",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS, MORTALITY, MALIGNANCY, MAJOR ADVERSE CARDIOVASCULAR EVENTS, and THROMBOSIS SERIOUS INFECTIONS Patients treated with LISRAYA are at increased risk of developing serious bacterial, fungal, viral, and opportunistic infections that may lead to hospitalization or death. Reported infections with use of Janus kinase (JAK) inhibitors, including LISRAYA: Active tuberculosis (TB",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5023a17b-e96a-67d4-e063-6394a90a14a7"
+  },
+  "deucravacitinib": {
+   "brand": "SOTYKTU",
+   "label_date": "2026-12-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff4d7258-5068-4cdf-9692-8cae04c3198e"
+  },
+  "sunitinib": {
+   "brand": "Sunitinib Malate",
+   "label_date": "2026-11-30",
+   "boxed_warning": "WARNING: HEPATOTOXICITY Hepatotoxicity may be severe, and in some cases, fatal. Monitor hepatic function and interrupt, dose reduce, or discontinue sunitinib malate capsules as recommended [see Warnings and Precautions ( 5.1 )] . WARNING: HEPATOTOXICITY See full prescribing information for complete boxed warning. Hepatotoxicity may be severe, and in some cases fatal. Monitor hepatic function and i",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04d34bce-1296-d2b9-e063-6394a90a7018"
+  },
+  "sorafenib": {
+   "brand": "sorafenib",
+   "label_date": "2026-12-03",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06f442d6-071e-4081-b7f7-40f3b803ab3f"
+  },
+  "lenvatinib": {
+   "brand": "Lenvima",
+   "label_date": "2026-10-14",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e"
+  },
+  "cabozantinib": {
+   "brand": "Omcazio",
+   "label_date": "2026-12-21",
+   "boxed_warning": "WARNING: RISK OF SERIOUS ADVERSE REACTIONS OR REDUCED EFFECTIVENESS DUE TO MEDICATION ERRORS OMCAZIO is not substitutable on a mg-to-mg basis with other cabozantinib products. Inappropriate substitution or incorrect conversion of OMCAZIO capsules for another cabozantinib product can increase the risk of serious adverse reactions. Confirm that the intended cabozantinib product at the intended dosag",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0a58965-24c8-4f4e-ac71-9b36226c7b18"
+  },
+  "axitinib": {
+   "brand": "Axitinib",
+   "label_date": "2026-11-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60937c4a-dda2-a77b-e063-6294a90a929b"
+  },
+  "pazopanib": {
+   "brand": "VOTRIENT",
+   "label_date": "2026-11-20",
+   "boxed_warning": "WARNING: HEPATOTOXICITY Severe and fatal hepatotoxicity has been observed in clinical trials. Monitor hepatic function and interrupt, reduce, or discontinue dosing as recommended [see Warnings and Precautions (5.1)]. WARNING: HEPATOTOXICITY See full prescribing information for complete boxed warning. Severe and fatal hepatotoxicity has been observed in clinical trials. Monitor hepatic function and",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7"
+  },
+  "regorafenib": {
+   "brand": "Stivarga",
+   "label_date": "2026-02-09",
+   "boxed_warning": "WARNING: HEPATOTOXICITY • Severe and sometimes fatal hepatotoxicity has occurred in clinical trials [see Warnings and Precautions ( 5.1 )] . • Monitor hepatic function prior to and during treatment [see Warnings and Precautions ( 5.1 )]. • Interrupt and then reduce or discontinue STIVARGA for hepatotoxicity as manifested by elevated liver function tests or hepatocellular necrosis, depending upon s",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7"
+  },
+  "fruquintinib": {
+   "brand": "Fruzaqla",
+   "label_date": "2026-07-31",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=186d786e-dc8a-45f2-b5e1-01ac0201879f"
+  },
+  "tivozanib": {
+   "brand": "FOTIVDA",
+   "label_date": "2026-11-11",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de77155c-ecf2-4f15-9758-21d271449d83"
+  },
+  "vandetanib": {
+   "brand": "CAPRELSA",
+   "label_date": "2026-10-30",
+   "boxed_warning": "WARNING: QT PROLONGATION, TORSADES DE POINTES, AND SUDDEN DEATH CAPRELSA can prolong the QT interval. Torsades de pointes and sudden death have occurred in patients receiving CAPRELSA. Do not use CAPRELSA in patients with hypocalcemia, hypokalemia, hypomagnesemia, or long QT syndrome. Correct hypocalcemia, hypokalemia and/or hypomagnesemia prior to CAPRELSA administration. Monitor electrolytes per",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5721cb8-4185-47b9-bbb3-1c587e558a03"
+  },
+  "ripretinib": {
+   "brand": "QINLOCK",
+   "label_date": "2025-05-12",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9f18e462-03dd-4296-a02a-a0577e3ee78d"
+  },
+  "avapritinib": {
+   "brand": "Ayvakit",
+   "label_date": "2026-10-20",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=645c887c-8cd4-4623-8da9-ac223d71a8b9"
+  },
+  "bezuclastinib": {
+   "brand": "EKITNA",
+   "label_date": "2026-12-07",
+   "boxed_warning": "WARNING: HEPATOTOXICITY EKITNA, in combination with sunitinib, can cause hepatotoxicity. Monitor AST, ALT, and bilirubin before initiating, and during treatment with, EKITNA. Interrupt, reduce the dose, or discontinue EKITNA based on severity [see Dosage and Administration (2.2) , Warnings and Precautions (5.1) ] . WARNING: HEPATOTOXICITY See full prescribing information for complete boxed warning",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c4298b3-7bf5-41c9-b595-4c01c7e9252b"
+  },
+  "pimicotinib": {
+   "brand": "PIMJETMI",
+   "label_date": "2026-11-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=17b6ec50-69c8-4849-802d-cf0a6e425373"
+  },
+  "vimseltinib": {
+   "brand": "ROMVIMZA",
+   "label_date": "2026-06-26",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f73c7a62-9601-4df0-810f-100f515d79ea"
+  },
+  "erdafitinib": {
+   "brand": "BALVERSA",
+   "label_date": "2025-10-24",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a8aa5c0-6c92-4566-8c45-e8f4d1fc20ee"
+  },
+  "pemigatinib": {
+   "brand": "PEMAZYRE",
+   "label_date": "2026-06-09",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e1f2222-1d89-4e63-989c-ccebe2ab1eb4"
+  },
+  "futibatinib": {
+   "brand": "LYTGOBI",
+   "label_date": "2026-11-04",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b1332a1-0581-4707-9bf6-1eccfa39bef4"
+  },
+  "lirafugratinib": {
+   "brand": "LYRFIGTU",
+   "label_date": "2026-09-29",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c68ab3d3-c6ef-4a73-8021-d80aa1be22a9"
+  },
+  "nirogacestat": {
+   "brand": "OGSIVEO",
+   "label_date": "2026-09-01",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f172e6ff-3190-41b0-b95a-58a7ef9e9e1e"
+  },
+  "belumosudil": {
+   "brand": "Rezurock",
+   "label_date": "2026-04-07",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=102e4ef4-7f84-4e34-8df1-479c24d1575d"
+  },
+  "vismodegib": {
+   "brand": "ERIVEDGE",
+   "label_date": "2026-11-12",
+   "boxed_warning": "WARNING: EMBRYO-FETAL TOXICITY ERIVEDGE can cause embryo-fetal death or severe birth defects when administered to a pregnant woman. ERIVEDGE is embryotoxic, fetotoxic, and teratogenic in animals. Teratogenic effects included severe midline defects, missing digits, and other irreversible malformations [see Warnings and Precautions (5.1) , Use in Specific Populations (8.1) ] . Verify the pregnancy s",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eb368bb6-80e3-4df9-8a85-91df0a2ada6a"
+  },
+  "sonidegib": {
+   "brand": "Odomzo",
+   "label_date": "2024-12-31",
+   "boxed_warning": "WARNING: EMBRYO-FETAL TOXICITY ODOMZO can cause embryo-fetal death or severe birth defects when administered to a pregnant woman. ODOMZO is embryotoxic, fetotoxic, and teratogenic in animals [see Warnings and Precautions (5.1) and Use in Specific Populations (8.1) ] . Verify the pregnancy status of females of reproductive potential prior to initiating therapy. Advise females of reproductive potent",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=028312dc-d155-4fd5-8abd-6bb9f011d3cc"
+  },
+  "letrozole": {
+   "brand": "LETROZOLE",
+   "label_date": "2026-12-14",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63e54b62-a30d-4a56-9215-75e7a0b0bf02"
+  },
+  "anastrozole": {
+   "brand": "Anastrozole",
+   "label_date": "2026-12-14",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d58e6c7-db5b-8aa7-e063-6294a90ae3a2"
+  },
+  "exemestane": {
+   "brand": "EXEMESTANE",
+   "label_date": "2026-10-19",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=392b5b4f-3fb4-4ba7-a15a-6022298db719"
+  },
+  "abiraterone": {
+   "brand": "Abiraterone",
+   "label_date": "2026-12-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ef857ee-2bfc-4d27-a417-ad58fc3a6ff6"
+  },
+  "bortezomib": {
+   "brand": "VELCADE",
+   "label_date": "2026-12-14",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1521d321-e724-4ffc-adad-34bf4f44fac7"
+  },
+  "carfilzomib": {
+   "brand": "KYPROLIS",
+   "label_date": "2025-06-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ea66eb30-e665-4693-99a1-a9d3b4bbe2d6"
+  },
+  "eflornithine": {
+   "brand": "iwilfin",
+   "label_date": "2026-03-26",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6716d8cc-66e6-4cee-935c-ccb85ed984f5"
+  },
+  "empagliflozin": {
+   "brand": "Jardiance",
+   "label_date": "2026-12-01",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5777b8a8-ada6-4950-8548-43a1de11f075"
+  },
+  "dapagliflozin": {
+   "brand": "dapagliflozin",
+   "label_date": "2026-12-11",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91373924-66dc-4277-aaf2-8536e81a0e4d"
+  },
+  "bempedoic acid": {
+   "brand": "Nexletol",
+   "label_date": "2026-06-25",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88d06d89-a3da-40b4-b273-8f4f7d56c4c9"
+  },
+  "rosuvastatin": {
+   "brand": "Rosuvastatin Calcium",
+   "label_date": "2026-12-21",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c97c9da-687b-47c1-9b9e-61f9a37bb9c4"
+  },
+  "atorvastatin": {
+   "brand": "ATORVASTATIN CALCIUM",
+   "label_date": "2026-12-21",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=632834e7-fe29-7a26-e063-6294a90a0484"
+  },
+  "baxdrostat": {
+   "brand": "BAXFENDY",
+   "label_date": "2026-08-07",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1fc1ee7-facc-4099-b3db-a4c1daeaa4be"
+  },
+  "apixaban": {
+   "brand": "ELIQUIS",
+   "label_date": "2026-12-04",
+   "boxed_warning": "WARNING: (A) PREMATURE DISCONTINUATION OF ELIQUIS INCREASES THE RISK OF THROMBOTIC EVENTS (B) SPINAL/EPIDURAL HEMATOMA (A) PREMATURE DISCONTINUATION OF ELIQUIS INCREASES THE RISK OF THROMBOTIC EVENTS Premature discontinuation of any oral anticoagulant, including ELIQUIS, increases the risk of thrombotic events. If anticoagulation with ELIQUIS is discontinued for a reason other than pathological bl",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7be1f4c1-bb2f-4ded-ae9a-515d2a22f93e"
+  },
+  "rivaroxaban": {
+   "brand": "Xarelto",
+   "label_date": "2026-12-04",
+   "boxed_warning": "WARNING: (A) PREMATURE DISCONTINUATION OF XARELTO INCREASES THE RISK OF THROMBOTIC EVENTS, (B) SPINAL/EPIDURAL HEMATOMA A. Premature discontinuation of XARELTO increases the risk of thrombotic events Premature discontinuation of any oral anticoagulant, including XARELTO, increases the risk of thrombotic events. If anticoagulation with XARELTO is discontinued for a reason other than pathological bl",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d0e105f6-28f3-45ee-83bd-7d458835242b"
+  },
+  "asundexian": {
+   "brand": "Sunharbo",
+   "label_date": "2026-11-09",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f48aee87-69a8-45a6-afa5-0917807efb70"
+  },
+  "sebetralstat": {
+   "brand": "EKTERLY",
+   "label_date": "2026-12-15",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d145e2f-8e7e-2e90-e063-6294a90a4449"
+  },
+  "berotralstat": {
+   "brand": "Orladeyo",
+   "label_date": "2026-10-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3527ece1-e7e0-40b1-b0c5-6baeb0deabeb"
+  },
+  "brensocatib": {
+   "brand": "Brinsupri",
+   "label_date": "2026-03-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b56986ae-e7db-421e-b622-a7f41e321f3d"
+  },
+  "nintedanib": {
+   "brand": "Nintedanib esylate",
+   "label_date": "2026-08-03",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9925b305-c1fb-43b6-a5fd-e03f14f28e6c"
+  },
+  "nerandomilast": {
+   "brand": "JASCAYD",
+   "label_date": "2026-08-14",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa1b14c6-957f-d326-5099-911bfe33e391"
+  },
+  "ensifentrine": {
+   "brand": "Ohtuvayre",
+   "label_date": "2026-10-13",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e6433c98-41a0-4f99-8f7f-d0e9db6e3f40"
+  },
+  "roflumilast": {
+   "brand": "Roflumilast",
+   "label_date": "2026-12-17",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=30dd6eae-6435-cae1-e063-6294a90a003b"
+  },
+  "apremilast": {
+   "brand": "Otezla",
+   "label_date": "2026-09-02",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6b1f516-4972-4d82-bced-113e47b41cc5"
+  },
+  "difamilast": {
+   "brand": "ADQUEY",
+   "label_date": "2026-02-25",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46c95e41-fa29-4e11-9d94-0fd4f0291c34"
+  },
+  "febuxostat": {
+   "brand": "ULORIC",
+   "label_date": "2026-12-15",
+   "boxed_warning": "WARNING: CARDIOVASCULAR DEATH Gout patients with established cardiovascular (CV) disease treated with ULORIC had a higher rate of CV death compared to those treated with allopurinol in a CV outcomes study [see Warnings and Precautions (5.1) ] . Consider the risks and benefits of ULORIC when deciding to prescribe or continue patients on ULORIC. ULORIC should only be used in patients who have an ina",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=54de10ef-fe5f-4930-b91d-6bbb04c664bd"
+  },
+  "allopurinol": {
+   "brand": "Allopurinol",
+   "label_date": "2026-12-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e3face45-f920-46a0-b707-6a66aa9735bd"
+  },
+  "venglustat": {
+   "brand": "INFILBRAY",
+   "label_date": "2026-11-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46d0c64b-2eb5-4f3c-b7c2-aaff221b5e8e"
+  },
+  "eliglustat": {
+   "brand": "Cerdelga",
+   "label_date": "2024-03-03",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=819f828a-b888-4e46-83fc-94d774a28a83"
+  },
+  "givinostat": {
+   "brand": "DUVYZAT",
+   "label_date": "2026-12-17",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a28a3db-7880-4ac2-a2f2-2b4e362aafb6"
+  },
+  "ensitrelvir": {
+   "brand": "XOCOVA",
+   "label_date": "2026-06-03",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=526acf60-abc3-2cc2-e063-6294a90affa6"
+  },
+  "baloxavir": {
+   "brand": "Xofluza",
+   "label_date": "2026-04-24",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b58b2899-4d22-41e1-8f0c-bdead8917694"
+  },
+  "oseltamivir": {
+   "brand": "Oseltamivir phosphate",
+   "label_date": "2026-12-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=16fcbcb4-609c-4d4e-a134-013823207dc7"
+  },
+  "dolutegravir": {
+   "brand": "Tivicay, Tivicay PD",
+   "label_date": "2026-08-25",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922"
+  },
+  "cabotegravir": {
+   "brand": "Apretude",
+   "label_date": "2026-11-16",
+   "boxed_warning": "WARNING: RISK OF DRUG RESISTANCE WITH USE OF APRETUDE FOR HIV-1 PRE EXPOSURE PROPHYLAXIS (PrEP) IN UNDIAGNOSED HIV-1 INFECTION Individuals must be tested for HIV-1 infection prior to initiating APRETUDE or oral cabotegravir, and with each subsequent injection of APRETUDE, using a test approved or cleared by the FDA for the diagnosis of acute or primary HIV-1 infection. Drug-resistant HIV-1 variant",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4338428e-43d4-4e02-ac9d-bd98e738a7da"
+  },
+  "pritelivir": {
+   "brand": "HOVILPRI",
+   "label_date": "2026-10-09",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c1ab798-3544-48b3-a35f-b99f11ac9c9b"
+  },
+  "letermovir": {
+   "brand": "PREVYMIS",
+   "label_date": "2026-01-14",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b49df80-be4f-47e0-a0b7-123f3e69395b"
+  },
+  "maribavir": {
+   "brand": "Livtencity",
+   "label_date": "2026-01-27",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c94fc2c5-e840-4f18-b7d8-d5eacb26d3a0"
+  },
+  "iptacopan": {
+   "brand": "FABHALTA",
+   "label_date": "2026-12-08",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS CAUSED BY ENCAPSULATED BACTERIA FABHALTA, a complement inhibitor, increases the risk of serious infections, especially those caused by encapsulated bacteria, such as Streptococcus pneumoniae, Neisseria meningitidis, and Haemophilus influenzae type b [see Warnings and Precautions (5.1)] . Life-threatening and fatal infections with encapsulated bacteria have occurred in p",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a76b5845-6e21-4d3b-ad07-cd8df1b60bee"
+  },
+  "danicopan": {
+   "brand": "Voydeya",
+   "label_date": "2026-05-12",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS CAUSED BY ENCAPSULATED BACTERIA VOYDEYA, a complement inhibitor, increases the risk of serious infections, especially those caused by encapsulated bacteria, such as Neisseria meningitidis , Streptococcus pneumoniae , and Haemophilus influenzae type B [ see Warnings and Precautions (5.1) ]. Life-threatening and fatal infections with encapsulated bacteria have occurred in",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab8d1cbd-a28b-4d49-82ab-5c7460719ac7"
+  },
+  "linerixibat": {
+   "brand": "Lynavoy",
+   "label_date": "2026-07-29",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c00317c8-709c-4707-a6d1-632bff123026"
+  },
+  "osilodrostat": {
+   "brand": "Isturisa",
+   "label_date": "2025-11-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f3a5ec24-63c3-4d83-b1c0-6c550fbe7ae2"
+  },
+  "donepezil": {
+   "brand": "donepezil hydrochloride",
+   "label_date": "2026-11-19",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=41c095b6-acd9-4627-a813-bbca7ecafee5"
+  },
+  "tamoxifen": {
+   "brand": "Tamoxifen Citrate",
+   "label_date": "2026-04-30",
+   "boxed_warning": "WARNING - For Women with Ductal Carcinoma in Situ (DCIS) and Women at High Risk for Breast Cancer : Serious and life-threatening events associated with tamoxifen citrate in the risk reduction setting (women at high risk for cancer and women with DCIS) include uterine malignancies, stroke and pulmonary embolism. Incidence rates for these events were estimated from the NSABP P-1 trial (see CLINICAL ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=509f8ba3-214d-aec8-e063-6294a90af498"
+  },
+  "fulvestrant": {
+   "brand": "Fulvestrant",
+   "label_date": "2026-11-22",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46086fe7-190d-4963-97bc-1fe22d36e6d2"
+  },
+  "elacestrant": {
+   "brand": "ORSERDU",
+   "label_date": "2026-11-11",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa66ae5c-2bd2-4444-8178-b55651e054ef"
+  },
+  "imlunestrant": {
+   "brand": "Inluriyo",
+   "label_date": "2026-09-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5bc172e4-e8a2-441a-be52-279a7f890196"
+  },
+  "camizestrant": {
+   "brand": "ETCAMAH",
+   "label_date": "2026-09-04",
+   "boxed_warning": "WARNING: ARRHYTHMIA RISK WITH CONCOMITANT USE OF QTc INTERVAL PROLONGING DRUGS ETCAMAH in combination with ribociclib, a QTc interval prolonging drug and a strong CYP3A inhibitor, or in combination with other QTc interval prolonging drugs, can increase the risk of Torsades de Pointes, other ventricular arrhythmias, and sudden death ( 5.1 , 5.2 , 7.1 ). Avoid concomitant use of ETCAMAH with product",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c54223d3-f3c7-4186-afa0-429d84805826"
+  },
+  "giredestrant": {
+   "brand": "Wilserdly",
+   "label_date": "2026-11-25",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ff7bdd3-dd8b-43e5-b249-15b5483e4658"
+  },
+  "enzalutamide": {
+   "brand": "Xtandi",
+   "label_date": "2026-07-28",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b129fdc9-1d8e-425c-a5a9-8a2ed36dfbdf"
+  },
+  "apalutamide": {
+   "brand": "ERLEADA",
+   "label_date": "2026-07-02",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1cda4f7-cb33-46ea-b9ac-431f6452b1a5"
+  },
+  "darolutamide": {
+   "brand": "NUBEQA",
+   "label_date": "2026-09-28",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1a7cb212-56e4-4b9d-a73d-bfee7fe4735e"
+  },
+  "relacorilant": {
+   "brand": "Lifyorli",
+   "label_date": "2026-11-30",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fcebfb5-19d6-4f63-b852-999d68a13729"
+  },
+  "spironolactone": {
+   "brand": "Spironolactone",
+   "label_date": "2026-12-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b68235bb-0940-4810-bbf4-2a7a0881de68"
+  },
+  "finerenone": {
+   "brand": "Kerendia",
+   "label_date": "2026-12-17",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc726765-5d5a-4d6e-b037-b847bda9fb7c"
+  },
+  "sparsentan": {
+   "brand": "FILSPARI",
+   "label_date": "2026-04-09",
+   "boxed_warning": "WARNING: HEPATOTOXICITY and EMBRYO-FETAL TOXICITY Because of the risk of hepatotoxicity, FILSPARI is available only through a restricted program called the FILSPARI REMS. Under the FILSPARI REMS, prescribers, patients, and pharmacies must enroll in the program [see Warnings and Precautions ( 5.1 , 5.2 )] . Hepatotoxicity Some Endothelin Receptor Antagonists (ERAs) have caused elevations of aminotr",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7354af1-f304-f4d9-e053-2995a90ab219"
+  },
+  "atrasentan": {
+   "brand": "VANRAFIA",
+   "label_date": "2026-06-12",
+   "boxed_warning": "WARNING: EMBRYO-FETAL TOXICITY VANRAFIA is contraindicated for use in pregnant patients; it may cause major birth defects based on animal data [see Contraindications (4.1), Warnings and Precautions (5.1), Use in Specific Populations (8.1)] . Exclude pregnancy prior to initiation of treatment with VANRAFIA. Advise use of effective contraception before the initiation of treatment, during treatment, ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a7e7f85-bfd0-44a0-beda-3bcfa8215c64"
+  },
+  "resmetirom": {
+   "brand": "REZDIFFRA",
+   "label_date": "2026-07-29",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e67ea09f-a840-439c-86c8-f98585f978b2"
+  },
+  "seladelpar": {
+   "brand": "Livdelzi",
+   "label_date": "2026-02-03",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=89f79d98-135c-40b2-a585-6996c04e599c"
+  },
+  "elafibranor": {
+   "brand": "IQIRVO",
+   "label_date": "2026-08-11",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d78aa14f-6ec1-4b1d-a4ae-e48658137a25"
+  },
+  "orforglipron": {
+   "brand": "FOUNDAYO",
+   "label_date": "2026-07-29",
+   "boxed_warning": "WARNING: RISK OF THYROID C-CELL TUMORS In products with glucagon-like peptide-1 (GLP-1) receptor agonist activity that are pharmacologically active in rats and mice, rodent thyroid C-cell tumors (adenomas and carcinomas) have been observed at clinically relevant exposures and are considered GLP-1 receptor-dependent effects in rodents. Orforglipron is not pharmacologically active in rats or mice an",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8ac446c5-feba-474f-a103-23facb9b5c62"
+  },
+  "rimegepant": {
+   "brand": "NURTEC ODT",
+   "label_date": "2026-06-04",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9ef08e09-1098-35cc-e053-2a95a90a3e1d"
+  },
+  "atogepant": {
+   "brand": "Qulipta",
+   "label_date": "2025-09-30",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8c8ab8f4-32bd-497a-befa-70c8a51d8d52"
+  },
+  "elinzanetant": {
+   "brand": "LYNKUET",
+   "label_date": "2026-06-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f42884ff-7dff-419c-8a0c-affe2ed73818"
+  },
+  "fezolinetant": {
+   "brand": "VEOZAH",
+   "label_date": "2026-02-26",
+   "boxed_warning": "WARNING: RISKS OF HEPATOTOXICITY Hepatotoxicity has occurred with the use of VEOZAH in the postmarketing setting ( 5.1 ). • Perform hepatic laboratory tests prior to initiation of treatment to evaluate for hepatic function and injury. Do not start VEOZAH if either aminotransferase is ≥ 2 x the upper limit of normal (ULN) or if the total bilirubin is ≥ 2 x ULN for the evaluating laboratory. • Perfo",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cae9f798-24f9-4580-a4fc-e6c710cbda3c"
+  },
+  "oveporexton": {
+   "brand": "Orzeyful",
+   "label_date": "2026-11-10",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=136fdf62-c925-4b1f-b625-efb71b4bff16"
+  },
+  "tavapadon": {
+   "brand": "JUVMO",
+   "label_date": "2026-10-08",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ae6df6e-6ca0-420f-bec9-effa7acdd085"
+  },
+  "milsaperidone": {
+   "brand": "BYSANTI",
+   "label_date": "2026-02-27",
+   "boxed_warning": "WARNING: INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS Elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death. BYSANTI is not approved for the treatment of patients with dementia-related psychosis [see Warnings and Precautions (5.1) ] . WARNING: INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCH",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=254a1c01-4a4c-4bdd-85d6-1f23f2e4e6f8"
+  },
+  "brexpiprazole": {
+   "brand": "Rexulti",
+   "label_date": "2026-12-08",
+   "boxed_warning": "WARNING: INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS and SUICIDAL THOUGHTS AND BEHAVIORS WARNING: INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS and SUICIDAL THOUGHTS AND BEHAVIORS See full prescribing information for complete boxed warning. Elderly patients with dementia-related psychosis treated with antipsychotic drugs are at increased risk o",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bfc0607a-44d6-410d-bb81-cd5f0f7098e3"
+  },
+  "clozapine": {
+   "brand": "Clozapine",
+   "label_date": "2026-11-23",
+   "boxed_warning": "WARNING: SEVERE NEUTROPENIA; ORTHOSTATIC HYPOTENSION, BRADYCARDIA, AND SYNCOPE; SEIZURE; MYOCARDITIS, PERICARDITIS, AND CARDIOMYOPATHY; INCREASED MORTALITY IN ELDERLY PATIENTS WITH DEMENTIA-RELATED PSYCHOSIS Severe Neutropenia Clozapine has caused severe neutropenia which is associated with an increased risk of serious and potentially fatal infections. Prior to initiating clozapine treatment, obta",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d36c298b-7292-46e0-898f-43d3e11c3cf4"
+  },
+  "paltusotine": {
+   "brand": "PALSONIFY",
+   "label_date": "2026-12-11",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a6d2ce0-a621-4ee7-983c-977cd948ff4d"
+  },
+  "avacopan": {
+   "brand": "TAVNEOS",
+   "label_date": "2026-06-02",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c93cbc0b-29a3-46a5-9c85-41815ea5cf4a"
+  },
+  "ozanimod": {
+   "brand": "ZEPOSIA 7-Day Starter Pack, ZEPOSIA, ZEPOSIA Starter Kit",
+   "label_date": "2026-12-10",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93ce2fab-edfb-4804-8074-963071de51e4"
+  },
+  "etrasimod": {
+   "brand": "Velsipity",
+   "label_date": "2025-08-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65171e4a-d136-4abc-b08c-c40c1b486ff6"
+  },
+  "siponimod": {
+   "brand": "MAYZENT",
+   "label_date": "2026-06-30",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=44492772-5aed-4627-bd85-e8e89f308bb3"
+  },
+  "eltrombopag": {
+   "brand": "PROMACTA",
+   "label_date": "2026-12-18",
+   "boxed_warning": "WARNING: RISK FOR HEPATIC DECOMPENSATION IN PATIENTS WITH CHRONIC HEPATITIS C and RISK OF HEPATOTOXICITY In patients with chronic hepatitis C, PROMACTA in combination with interferon and ribavirin may increase the risk of hepatic decompensation [see Warnings and Precautions (5.1)] . PROMACTA may increase the risk of severe and potentially life-threatening hepatotoxicity. Monitor hepatic function a",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7714a0ed-34bb-46e6-a0a5-b363908b22c2"
+  },
+  "tolvaptan": {
+   "brand": "Tolvaptan",
+   "label_date": "2026-11-16",
+   "boxed_warning": "WARNING: (A) INITIATE AND RE-INITIATE IN A HOSPITAL AND MONITOR SERUM SODIUM (B) NOT FOR USE FOR AUTOSOMAL DOMINANT POLYCYSTIC KIDNEY DISEASE (ADPKD) (A) Initiate and re-initiate in a hospital and monitor serum sodium Tolvaptan tablets should be initiated and re-initiated in patients only in a hospital where serum sodium can be monitored closely. Too rapid correction of hyponatremia (e.g., >12 mEq",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd71ee70-9435-4715-bee5-edbb5a8d7d7b"
+  },
+  "ticagrelor": {
+   "brand": "Ticagrelor",
+   "label_date": "2026-11-13",
+   "boxed_warning": "WARNING: BLEEDING RISK Ticagrelor tablets, like other antiplatelet agents, can cause significant, sometimes fatal bleeding ( 5.1 , 6.1 ). Do not use ticagrelor tablets in patients with active pathological bleeding or a history of intracranial hemorrhage ( 4.1 , 4.2 ). Do not start ticagrelor tablets in patients undergoing urgent coronary artery bypass graft surgery (CABG) ( 5.1 , 6.1 ). If possibl",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3225098b-3138-4aec-a866-de94c3006e8e"
+  },
+  "clopidogrel": {
+   "brand": "Clopidogrel",
+   "label_date": "2026-12-15",
+   "boxed_warning": "WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE See full prescribing information for complete boxed warning. Effectiveness of clopidogrel tablets depends on conversion to an active metabolite by the cytochrome P450 (CYP) system, princip",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=edae8df1-caf9-ff72-1304-5ae8b355f8e7"
+  },
+  "icotrokinra": {
+   "brand": "ICOTYDE",
+   "label_date": "2026-11-19",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aee3c963-edc0-4252-8769-cdf6c7cdc21a"
+  },
+  "tiratricol": {
+   "brand": "EMCITATE",
+   "label_date": "2026-10-01",
+   "boxed_warning": "WARNING: NOT FOR TREATMENT OF OBESITY OR FOR WEIGHT LOSS Thyroid hormones, including EMCITATE, either alone or with other therapeutic agents, should not be used for the treatment of obesity or for weight loss [see Warnings and Precautions ( 5.2 )]. WARNING: NOT FOR TREATMENT OF OBESITY OR FOR WEIGHT LOSS See full prescribing information for complete boxed warning. Thyroid hormones, including EMCIT",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=48d9faab-9c60-4abd-b4b9-97ffa778c944"
+  },
+  "suzetrigine": {
+   "brand": "JOURNAVX",
+   "label_date": "2026-10-02",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0976da4-1d20-4517-945c-b60ed2f41c12"
+  },
+  "mavacamten": {
+   "brand": "CAMZYOS",
+   "label_date": "2026-12-18",
+   "boxed_warning": "WARNING: RISK OF HEART FAILURE CAMZYOS reduces left ventricular ejection fraction (LVEF) and can cause heart failure due to systolic dysfunction [see Warnings and Precautions (5.1) ] . Echocardiogram assessments of LVEF are required prior to and during treatment with CAMZYOS. Initiation of CAMZYOS in patients with LVEF <55% is not recommended. Interrupt CAMZYOS if LVEF is <50% at any visit or if t",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=669c936b-3ee6-4e36-8a22-79dd11b1255b"
+  },
+  "aficamten": {
+   "brand": "MYQORZO",
+   "label_date": "2026-11-17",
+   "boxed_warning": "WARNING: RISK OF HEART FAILURE MYQORZO reduces left ventricular ejection fraction (LVEF) and can cause heart failure due to systolic dysfunction [see Warnings and Precautions (5.1) ]. Echocardiogram assessments are required prior to and during treatment with MYQORZO to monitor for systolic dysfunction. Initiation of MYQORZO in patients with LVEF <55% is not recommended. Decrease the dose of MYQORZ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd778507-1274-4d1a-a659-5431d55c543a"
+  },
+  "ivabradine": {
+   "brand": "IVABRADINE",
+   "label_date": "2026-12-03",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=236cc914-7eef-600c-e063-6394a90a4bd1"
+  },
+  "vericiguat": {
+   "brand": "VERQUVO",
+   "label_date": "2026-01-21",
+   "boxed_warning": "WARNING: EMBRYO-FETAL TOXICITY Females of reproductive potential: Exclude pregnancy before the start of treatment. To prevent pregnancy, females of reproductive potential must use effective forms of contraception during treatment and for one month after stopping treatment. Do not administer VERQUVO to a pregnant female because it may cause fetal harm [see Dosage and Administration (2.2) , Warnings",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=17056d73-1b1b-4bf2-9c07-b7a9367f0d6d"
+  },
+  "lamotrigine": {
+   "brand": "Lamotrigine",
+   "label_date": "2026-12-23",
+   "boxed_warning": "WARNING: SERIOUS SKIN RASHES WARNING: SERIOUS SKIN RASHES See full prescribing information for complete boxed warning. Cases of life-threatening serious rashes, including Stevens-Johnson syndrome and toxic epidermal necrolysis, and/or rash-related death have been caused by lamotrigine. The rate of serious rash is greater in pediatric patients than in adults. Additional factors that may increase th",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=84277e2c-370c-4510-92bc-ef33a4a0f508"
+  },
+  "levetiracetam": {
+   "brand": "Levetiracetam",
+   "label_date": "2026-12-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8c16bc7b-672c-420a-a457-350060533375"
+  },
+  "cenobamate": {
+   "brand": "Xcopri, Xcopri Maintenance Pack, Xcopri Titration Pack",
+   "label_date": "2025-08-25",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=565c2126-57ae-4e29-b443-723bbe7e2072"
+  },
+  "acoltremon": {
+   "brand": "TRYPTYR",
+   "label_date": "2025-12-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2b7715a1-035c-4002-b582-5238efee5d58"
+  },
+  "vonoprazan": {
+   "brand": "VOQUEZNA",
+   "label_date": "2026-07-16",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cc52ac5-77ec-4d66-a770-762a1a960914"
+  },
+  "tafamidis": {
+   "brand": "Vyndaqel, Vyndamax",
+   "label_date": "2026-05-12",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b4121ee-a733-4456-a917-be2603477839"
+  },
+  "acoramidis": {
+   "brand": "Attruby",
+   "label_date": "2026-06-29",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=913552ef-875d-4cb7-bf05-a7d20a394c38"
+  },
+  "mitapivat": {
+   "brand": "AQVESME",
+   "label_date": "2026-08-27",
+   "boxed_warning": "WARNING: HEPATOCELLULAR INJURY AQVESME can cause serious hepatocellular injury. Measure liver laboratory tests (ALT, AST, alkaline phosphatase, and total bilirubin with fractionation) at baseline and every 4 weeks for 24 weeks and then as clinically indicated. Avoid use of AQVESME in patients with cirrhosis. Discontinue AQVESME if hepatic injury is suspected [see Warnings and Precautions ( 5.1 )] ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d4e2654-1636-0d01-e063-6394a90af303"
+  },
+  "venetoclax": {
+   "brand": "Venclexta",
+   "label_date": "2026-12-10",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018"
+  },
+  "sonrotoclax": {
+   "brand": "BEQALZI",
+   "label_date": "2026-09-25",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff684558-e9cb-46de-a8bf-f4d79093df7a"
+  },
+  "revumenib": {
+   "brand": "Revuforj",
+   "label_date": "2026-02-04",
+   "boxed_warning": "WARNING: DIFFERENTIATION SYNDROME, QTc PROLONGATION and TORSADES DE POINTES Differentiation syndrome, which can be fatal, has occurred with REVUFORJ. Signs and symptoms may include fever, dyspnea, hypoxia, pulmonary infiltrates, pleural or pericardial effusions, rapid weight gain or peripheral edema, hypotension, and renal dysfunction. If differentiation syndrome is suspected, immediately initiate",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6eb3cdbc-0e74-477d-82d6-3bb172d3f63f"
+  },
+  "ziftomenib": {
+   "brand": "Komzifti",
+   "label_date": "2025-12-09",
+   "boxed_warning": "WARNING: DIFFERENTIATION SYNDROME Differentiation syndrome, which can be fatal, has occurred with KOMZIFTI. Signs and symptoms may include fever, joint pain, hypotension, hypoxia, dyspnea, rapid weight gain or peripheral edema, pleural or pericardial effusions, pulmonary infiltrates, acute kidney injury, and rashes. If differentiation syndrome is suspected, interrupt KOMZIFTI and initiate oral or ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b650f696-3391-4274-8b55-a5f5e9d04769"
+  },
+  "belzutifan": {
+   "brand": "WELIREG",
+   "label_date": "2026-11-06",
+   "boxed_warning": "WARNING: EMBRYO-FETAL TOXICITY Exposure to WELIREG during pregnancy can cause embryo-fetal harm. Verify pregnancy status prior to the initiation of WELIREG. Advise patients of these risks and the need for effective non-hormonal contraception. WELIREG can render some hormonal contraceptives ineffective [see Warnings and Precautions (5.4) , Drug Interactions (7.2) , Use in Specific Populations (8.1 ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=13e15ee0-d679-4fa9-9430-e2e2170474da"
+  },
+  "lifitegrast": {
+   "brand": "Xiidra",
+   "label_date": "2025-08-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8589d376-ac10-4ddb-9c53-2e0c8d5675c4"
+  },
+  "vepdegestrant": {
+   "brand": "VEPPANU",
+   "label_date": "2026-06-12",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=484e21ba-8fe1-4c6d-b923-8ba4cf5b2f20"
+  },
+  "lenalidomide": {
+   "brand": "Lenalidomide",
+   "label_date": "2026-11-18",
+   "boxed_warning": "WARNING: EMBRYO-FETAL TOXICITY, HEMATOLOGIC TOXICITY, and VENOUS and ARTERIAL THROMBOEMBOLISM WARNING: EMBRYO-FETAL TOXICITY, HEMATOLOGIC TOXICITY, and VENOUS and ARTERIAL THROMBOEMBOLISM See full prescribing information for complete boxed warning. EMBRYO-FETAL TOXICITY Lenalidomide, a thalidomide analogue, caused limb abnormalities in a developmental monkey study similar to birth defects caused b",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c467a460-1801-41b4-b6bb-f8df2cf26dfd"
+  },
+  "pomalidomide": {
+   "brand": "POMALIDOMIDE 1 mg, 2 mg, 3 mg, and 4 mg",
+   "label_date": "2026-11-27",
+   "boxed_warning": "WARNING: EMBRYO-FETAL TOXICITY and VENOUS AND ARTERIAL THROMBOEMBOLISM Embryo-Fetal Toxicity Pomalidomide capsule is contraindicated in pregnancy. Pomalidomide is a thalidomide analogue. Thalidomide is a known human teratogen that causes severe birth defects or embryo-fetal death. In females of reproductive potential, obtain 2 negative pregnancy tests before starting pomalidomide capsule treatment",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=847ec456-e997-4d2c-9a97-2fa5236250d2"
+  },
+  "iberdomide": {
+   "brand": "ZENBEXUS",
+   "label_date": "2026-08-13",
+   "boxed_warning": "WARNING: EMBRYO-FETAL TOXICITY and SERIOUS VENOUS AND ARTERIAL THROMBOEMBOLISM EMBRYO-FETAL TOXICITY ZENBEXUS is contraindicated in pregnancy. ZENBEXUS is embryo-fetal toxic in animals and can cause birth defects or embryo-fetal death in humans. In females of reproductive potential, obtain 2 negative pregnancy tests before starting ZENBEXUS treatment [ Contraindications (4) , see Warnings and Prec",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3663d9cb-3f66-48ae-bf0a-6958bc0888de"
+  },
+  "arsenic trioxide": {
+   "brand": "Arsenic Trioxide",
+   "label_date": "2026-12-09",
+   "boxed_warning": "WARNING: DIFFERENTIATION SYNDROME, CARDIAC CONDUCTION ABNORMALITIES AND ENCEPHALOPATHY INCLUDING WERNICKE’S Differentiation Syndrome: Patients with acute promyelocytic leukemia (APL) treated with arsenic trioxide have experienced differentiation syndrome, which may be life-threatening or fatal. Signs and symptoms may include unexplained fever, dyspnea, hypoxia, acute respiratory distress, pulmonar",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cb52683-1e74-4831-a771-55a78536cfe5"
+  },
+  "risdiplam": {
+   "brand": "EVRYSDI",
+   "label_date": "2026-11-02",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eceb9a99-7191-4be5-87c3-0102707cf98e"
+  },
+  "carboplatin": {
+   "brand": "KYXATA",
+   "label_date": "2026-11-09",
+   "boxed_warning": "WARNING: HYPERSENSITIVITY REACTIONS, INCLUDING ANAPHYLAXIS Serious and life-threatening hypersensitivity reactions, including anaphylaxis, can occur with KYXATA within minutes of administration during any cycle. Immediately discontinue KYXATA for severe hypersensitivity reactions and administer appropriate treatment for management of the hypersensitivity reaction [see Warnings and Precautions (5.1",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f91c48da-68d1-4aa7-89b8-d84a3e8b629b"
+  },
+  "cisplatin": {
+   "brand": "Cisplatin",
+   "label_date": "2026-11-30",
+   "boxed_warning": "WARNING Cisplatin should be administered under the supervision of a qualified physician experienced in the use of cancer chemotherapeutic agents. Appropriate management of therapy and complications is possible only when adequate diagnostic and treatment facilities are readily available. Cumulative renal toxicity associated with cisplatin is severe. Other major dose-related toxicities are myelosupp",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00396546-6a80-4b9f-a5f8-c22c1d1bb173"
+  },
+  "oxaliplatin": {
+   "brand": "oxaliplatin",
+   "label_date": "2026-10-26",
+   "boxed_warning": "WARNING: HYPERSENSITIVITY REACTIONS, INCLUDING ANAPHYLAXIS Serious and fatal hypersensitivity adverse reactions, including anaphylaxis, can occur with Oxaliplatin Injection within minutes of administration and during any cycle. Oxaliplatin Injection is contraindicated in patients with hypersensitivity reactions to oxaliplatin and other platinum-based drugs [see Contraindications ( 4 )] . Immediate",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29a5d098-bfa7-4a65-bb4f-5daa1fef1c2f"
+  },
+  "gemcitabine": {
+   "brand": "Gemcitabine",
+   "label_date": "2026-12-09",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e18ed1cb-7dd0-4001-bfda-17d1f4587fb8"
+  },
+  "pemetrexed": {
+   "brand": "Pemetrexed",
+   "label_date": "2026-12-11",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fa8f1f52-3f05-4ae8-bfec-7f0a029e6825"
+  },
+  "capecitabine": {
+   "brand": "XELODA",
+   "label_date": "2026-11-30",
+   "boxed_warning": "WARNING: SERIOUS ADVERSE REACTIONS OR DEATH IN PATIENTS WITH COMPLETE DPD DEFICIENCY and INCREASED RISK OF BLEEDING WITH CONCOMITANT USE OF VITAMIN K ANTAGONISTS Increased risk of serious adverse reactions or death in patients with complete DPD deficiency • Test patients for genetic variants of DPYD prior to initiating XELODA unless immediate treatment is necessary. Avoid use of XELODA in patients",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5"
+  },
+  "docetaxel": {
+   "brand": "BEIZRAY",
+   "label_date": "2026-10-19",
+   "boxed_warning": "WARNING: TOXIC DEATHS, HEPATOTOXICITY, NEUTROPENIA, HYPERSENSITIVITY REACTIONS, and FLUID RETENTION Treatment-related mortality associated with BEIZRAY is increased in patients with abnormal liver function, in patients receiving higher doses, and in patients with non- small cell lung carcinoma and a history of prior treatment with platinum-based chemotherapy who receive BEIZRAY as a single agent a",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3538b979-8cac-49ed-b8dc-50f73ce38c72"
+  },
+  "paclitaxel": {
+   "brand": "Paclitaxel protein-bound particles for injectable suspension (albumin-bound)",
+   "label_date": "2026-11-30",
+   "boxed_warning": "WARNING: SEVERE MYELOSUPPRESSION Do not administer paclitaxel protein-bound particles for injectable suspension (albumin-bound) therapy to patients who have baseline neutrophil counts of less than 1,500 cells/mm 3 . [ see Contraindications (4) ]. Monitor for neutropenia, which may be severe and result in infection or sepsis, it is recommended that frequent [ see Warnings and Precautions (5.1, 5.3)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e9d5093-fbfc-470a-8520-811c46a8870c"
+  },
+  "eribulin": {
+   "brand": "Eribulin Mesylate",
+   "label_date": "2026-12-10",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a81f3e9-ac52-4f98-bf62-da7974d012b3"
+  },
+  "trabectedin": {
+   "brand": "EVDI",
+   "label_date": "2026-06-29",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c1d50f5c-4202-27f3-4798-a9708114ddea"
+  },
+  "lurbinectedin": {
+   "brand": "ZEPZELCA",
+   "label_date": "2026-09-30",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=632bb50c-3bcb-4c85-9056-fc33410550ae"
+  },
+  "temozolomide": {
+   "brand": "Temozolomide",
+   "label_date": "2026-12-04",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2d599ccf-8e63-4ff1-aa52-4809744ea97a"
+  },
+  "azacitidine": {
+   "brand": "Azacitidine",
+   "label_date": "2026-09-08",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a6a5ca37-37e8-ab65-bc0b-9c0682ab52f7"
+  },
+  "imetelstat": {
+   "brand": "RYTELO",
+   "label_date": "2026-04-22",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0fab7ca-e578-43c5-9df6-bdaff4182257"
+  },
+  "methotrexate": {
+   "brand": "Methotrexate",
+   "label_date": "2026-12-17",
+   "boxed_warning": "WARNING: EMBRYO-FETAL TOXICITY, HYPERSENSITIVITY REACTIONS AND SEVERE ADVERSE REACTIONS Methotrexate tablets can cause embryo-fetal toxicity, including fetal death. For non-neoplastic diseases, methotrexate tablets are contraindicated in pregnancy. For neoplastic diseases, advise females and males of reproductive potential to use effective contraception [see Contraindications (4) , Warnings and Pr",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2609da8f-80dc-448e-8eba-35d11488ce7f"
+  },
+  "hydroxyurea": {
+   "brand": "Hydroxyurea",
+   "label_date": "2026-11-04",
+   "boxed_warning": "WARNING: MYELOSUPPRESSION and MALIGNANCIES Myelosuppression: Hydroxyurea tablets may cause severe myelosuppression. Monitor blood counts at baseline and throughout treatment. Interrupt treatment and reduce dose as necessary [see Warnings and Precautions (5.1)] . Malignancies: Hydroxyurea is carcinogenic. Advise sun protection and monitor patients for malignancies [see Warnings and Precautions (5.2",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f7b8cae7-7f38-4c17-a9e2-fc123c102e0c"
+  },
+  "gepotidacin": {
+   "brand": "Blujepa",
+   "label_date": "2026-02-10",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80b57cfe-7819-4d95-a57d-014af42f118d"
+  },
+  "zoliflodacin": {
+   "brand": "NUZOLVENCE",
+   "label_date": "2026-10-13",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4beda35a-21b0-4b34-84ea-be6ea8cae50f"
+  },
+  "tenofovir alafenamide": {
+   "brand": "VEMLIDY",
+   "label_date": "2026-12-15",
+   "boxed_warning": "WARNING: POSTTREATMENT SEVERE ACUTE EXACERBATION OF HEPATITIS B Discontinuation of anti-hepatitis B therapy, including VEMLIDY, may result in severe acute exacerbations of hepatitis B. Hepatic function should be monitored closely with both clinical and laboratory follow-up for at least several months in patients who discontinue anti-hepatitis B therapy, including VEMLIDY. If appropriate, resumptio",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2"
+  },
+  "lenacapavir": {
+   "brand": "Yeztugo",
+   "label_date": "2026-12-07",
+   "boxed_warning": "WARNING: RISK OF DRUG RESISTANCE WITH USE OF YEZTUGO FOR HIV-1 PRE-EXPOSURE PROPHYLAXIS (PrEP) IN UNDIAGNOSED HIV-1 INFECTION Individuals must be tested for HIV-1 infection prior to initiating YEZTUGO, and with each subsequent injection of YEZTUGO, using a test approved or cleared by the FDA for the diagnosis of acute or primary HIV-1 infection. Drug-resistant HIV-1 variants have been identified w",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c241af1-ce62-4b0a-9eb7-f6b626174f01"
+  },
+  "inclisiran": {
+   "brand": "LEQVIO",
+   "label_date": "2026-08-19",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44"
+  },
+  "olezarsen": {
+   "brand": "TRYNGOLZA",
+   "label_date": "2026-07-03",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f51aa8e-8475-8cf9-e063-6394a90a6848"
+  },
+  "plozasiran": {
+   "brand": "REDEMPLO",
+   "label_date": "2026-08-25",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7fd37993-f85a-4af1-8bbe-133299f226ed"
+  },
+  "donidalorsen": {
+   "brand": "DAWNZERA",
+   "label_date": "2026-08-31",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ff501e0-f75f-07da-e063-6294a90a0cb7"
+  },
+  "fitusiran": {
+   "brand": "Qfitlia",
+   "label_date": "2025-09-16",
+   "boxed_warning": "WARNING: THROMBOTIC EVENTS AND ACUTE AND RECURRENT GALLBLADDER DISEASE WARNING: THROMBOTIC EVENTS and ACUTE AND RECURRENT GALLBLADDER DISEASE See full prescribing information for complete boxed warning. Thrombotic Events Serious thrombotic events have occurred in QFITLIA-treated patients with risk factors including persistent antithrombin (AT) activity less than 15%, QFITLIA 80 mg once monthly dos",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6dd2f8ac-6f90-4cbf-b197-97d74964135c"
+  },
+  "cemdisiran": {
+   "brand": "LIVSAYIS",
+   "label_date": "2026-11-18",
+   "boxed_warning": "WARNING: SERIOUS MENINGOCOCCAL INFECTIONS LIVSAYIS reduces complement C5-levels, and thereby increases the risk of serious infections caused by Neisseria meningitidis [see Warnings and Precautions (5.1) ] . Life-threatening and fatal meningococcal infections have occurred in patients treated with complement inhibitors. These infections may become rapidly life-threatening or fatal if not recognized",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=122beaf9-5add-45ae-9a2e-457af1a7dddf"
+  },
+  "bepirovirsen": {
+   "brand": "Hibsago",
+   "label_date": "2026-10-20",
+   "boxed_warning": "WARNING: ON-TREATMENT HEPATIC FLARES AND THROMBOCYTOPENIA On-Treatment Hepatic Flares HIBSAGO may cause on-treatment hepatic flares with increases in ALT of >20-40x ULN associated with decline in HBsAg. Some cases were associated with hyperbilirubinemia. Most occurred in the first 12 weeks of treatment and resolved when treatment was interrupted or permanently discontinued [see Warnings and Precau",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2cca7226-d8f9-4917-8d10-83e216acf393"
+  },
+  "vutrisiran": {
+   "brand": "AMVUTTRA",
+   "label_date": "2025-11-06",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8db0facb-81b6-4006-9239-27dc6409c5d3"
+  },
+  "patisiran": {
+   "brand": "Onpattro",
+   "label_date": "2025-09-08",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e87ec36f-b4b4-49d4-aea4-d4ffb09b0970"
+  },
+  "eplontersen": {
+   "brand": "WAINUA",
+   "label_date": "2026-04-15",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d7dcb847-71dd-4fff-82d0-d43a465fc096"
+  },
+  "nusinersen": {
+   "brand": "Spinraza",
+   "label_date": "2026-03-31",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd70cd5f-b0fc-4ba4-a5ea-89a34778bd94"
+  },
+  "tofersen": {
+   "brand": "QALSODY",
+   "label_date": "2026-10-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=81356b45-1cb7-4eef-88ea-e44cc18b47c5"
+  },
+  "zilganersen": {
+   "brand": "ZANVASTRO",
+   "label_date": "2026-09-14",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=af6ca330-46d3-4ed6-b2af-bd6db3133fd1"
+  },
+  "eteplirsen": {
+   "brand": "Exondys 51",
+   "label_date": "2025-06-30",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33bff678-7829-479e-9110-b8e33a0bc0aa"
+  },
+  "avacincaptad pegol": {
+   "brand": "IZERVAY",
+   "label_date": "2026-09-03",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1642fe6a-dc26-4d20-ae6e-654af744e3bd"
+  },
+  "pegcetacoplan": {
+   "brand": "Empaveli",
+   "label_date": "2026-08-21",
+   "boxed_warning": "WARNING: SERIOUS INFECTIONS CAUSED BY ENCAPSULATED BACTERIA EMPAVELI, a complement inhibitor, increases the risk of serious infections, especially those caused by encapsulated bacteria, such as Streptococcus pneumoniae , Neisseria meningitidis , and Haemophilus influenzae type B [see Warnings and Precautions (5.1) ] . Life-threatening and fatal infections with encapsulated bacteria have occurred i",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c23d89e9-b00b-4520-e053-2995a90a95af"
+  },
+  "semaglutide": {
+   "brand": "Ozempic",
+   "label_date": "2026-07-30",
+   "boxed_warning": "WARNING: RISK OF THYROID C-CELL TUMORS • In rodents, semaglutide causes dose-dependent and treatment-duration-dependent thyroid C-cell tumors at clinically relevant exposures. It is unknown whether OZEMPIC causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans as human relevance of semaglutide-induced rodent thyroid C-cell tumors has not been determined [see Warnings ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42bdd912-2393-44c4-b7e0-47672ca28991"
+  },
+  "tirzepatide": {
+   "brand": "Zepbound, ZEPBOUND, Zepbound KwikPen",
+   "label_date": "2026-12-17",
+   "boxed_warning": "WARNING: RISK OF THYROID C-CELL TUMORS In rats, tirzepatide causes dose-dependent and treatment-duration-dependent thyroid C-cell tumors at clinically relevant exposures. It is unknown whether ZEPBOUND causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans as human relevance of tirzepatide-induced rodent thyroid C-cell tumors has not been determined [see Warnings and ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b"
+  },
+  "liraglutide": {
+   "brand": "Liraglutide",
+   "label_date": "2026-11-12",
+   "boxed_warning": "WARNING: RISK OF THYROID C-CELL TUMORS Liraglutide causes dose-dependent and treatment-duration-dependent thyroid C-cell tumors at clinically relevant exposures in both genders of rats and mice. It is unknown whether liraglutide causes thyroid C-cell tumors, including medullary thyroid carcinoma (MTC), in humans, as the human relevance of liraglutide-induced rodent thyroid C-cell tumors has not be",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=625ac780-70a9-41e4-a892-bcba0f803f1c"
+  },
+  "insulin efsitora": {
+   "brand": "ONSWIK KwikPen",
+   "label_date": "2026-09-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e02229e-262c-4e25-9240-9e9de4eb7c1d"
+  },
+  "setmelanotide": {
+   "brand": "Imcivree",
+   "label_date": "2026-11-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70c3ccf7-4df0-4c75-ba07-fede9970c8d9"
+  },
+  "teriparatide": {
+   "brand": "TERIPARATIDE",
+   "label_date": "2026-12-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbb90042-1753-4d84-84e3-76d6be8292d0"
+  },
+  "abaloparatide": {
+   "brand": "Tymlos",
+   "label_date": "2026-08-11",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=712143d9-e21e-4013-bb3b-3426a21060a8"
+  },
+  "octreotide": {
+   "brand": "Sandostatin LAR Depot",
+   "label_date": "2026-12-18",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d0b7fe9e-7000-4b79-ba3b-291ce92c14f9"
+  },
+  "lanreotide": {
+   "brand": "LANREOTIDE ACETATE",
+   "label_date": "2026-09-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e240b3b9-7a07-46b5-bacc-04e915d4ebd4"
+  },
+  "vosoritide": {
+   "brand": "VOXZOGO 0.4mg, VOXZOGO 0.56mg, VOXZOGO 1.2mg",
+   "label_date": "2025-11-25",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=228e8560-04a4-4bb1-a81f-29531a9e4d27"
+  },
+  "navepegritide": {
+   "brand": "Yuviwel",
+   "label_date": "2026-03-25",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e01c1197-338f-414c-b804-808e129ebc8c"
+  },
+  "rusfertide": {
+   "brand": "MIMRYLO",
+   "label_date": "2026-11-07",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=101aff01-31ed-4841-a8b6-0a5a8503189b"
+  },
+  "linaclotide": {
+   "brand": "LINZESS",
+   "label_date": "2026-10-10",
+   "boxed_warning": "WARNING: RISK OF SERIOUS DEHYDRATION IN PEDIATRIC PATIENTS LESS THAN 2 YEARS OF AGE LINZESS is contraindicated in patients less than 2 years of age; in nonclinical studies in neonatal mice, administration of a single, clinically relevant adult oral dose of linaclotide caused deaths due to dehydration [see Contraindications ( 4 ), Warnings and Precautions ( 5.1 ), Use in Specific Populations ( 8.4 ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2d09771d-69da-4c9d-92b6-74374ffa130f"
+  },
+  "bulevirtide": {
+   "brand": "HEPCLUDEX",
+   "label_date": "2026-05-22",
+   "boxed_warning": "WARNING: POSTTREATMENT SEVERE ACUTE EXACERBATION OF HEPATITIS D and B Severe acute exacerbations of hepatitis D and hepatitis B may occur after HEPCLUDEX is discontinued, especially in patients with cirrhosis, who may be at increased risk of more severe flares or progression to hepatic decompensation. Monitor hepatic function closely with both clinical and laboratory follow-up, including hepatitis",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12391cc2-38c2-4cf5-86d3-2be9370127fc"
+  },
+  "terlipressin": {
+   "brand": "Terlivaz",
+   "label_date": "2026-10-23",
+   "boxed_warning": "WARNING: SERIOUS OR FATAL RESPIRATORY FAILURE TERLIVAZ may cause serious or fatal respiratory failure. Patients with volume overload or with acute-on-chronic liver failure (ACLF) Grade 3 are at increased risk [see References (15) ]. Assess oxygenation saturation (e.g., SpO 2 ) before initiating TERLIVAZ. Do not initiate TERLIVAZ in patients experiencing hypoxia (e.g., SpO 2 <90%) until oxygenation",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3a35b86c-f451-4fac-8499-43019e4da354"
+  },
+  "icatibant": {
+   "brand": "Firazyr",
+   "label_date": "2025-07-07",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540"
+  },
+  "tividenofusp alfa": {
+   "brand": "AVLAYAH",
+   "label_date": "2026-03-20",
+   "boxed_warning": "WARNING: HYPERSENSITIVITY REACTIONS INCLUDING ANAPHYLAXIS Patients treated with enzyme replacement therapies, including AVLAYAH, have experienced life-threatening hypersensitivity reactions, including anaphylaxis. Anaphylaxis has occurred during the early course of enzyme replacement therapy and after extended duration of therapy. Initiate AVLAYAH in a healthcare setting with appropriate medical m",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=014d92c1-b643-4680-8ca6-f0b3307da915"
+  },
+  "imiglucerase": {
+   "brand": "Cerezyme",
+   "label_date": "2026-08-27",
+   "boxed_warning": "WARNING: HYPERSENSITIVITY REACTIONS INCLUDING ANAPHYLAXIS Patients treated with enzyme replacement therapies have experienced life-threatening hypersensitivity reactions, including anaphylaxis. Anaphylaxis has occurred during the early course of enzyme replacement therapy and after extended duration of therapy. Initiate CEREZYME in a healthcare setting with appropriate medical monitoring and suppo",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=df60f030-866b-4374-a31f-8ae3f6b45c38"
+  },
+  "pegzilarginase": {
+   "brand": "Loargys",
+   "label_date": "2026-11-24",
+   "boxed_warning": "WARNING: HYPERSENSITIVITY REACTIONS INCLUDING ANAPHYLAXIS Patients treated with enzyme replacement therapies have experienced life-threatening hypersensitivity reactions, including anaphylaxis. Anaphylaxis has occurred during the early course of enzyme replacement therapy and after extended duration of therapy. Initiate LOARGYS in a healthcare setting with appropriate medical monitoring and suppor",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5ceabf2-43a0-4746-9371-d98a39cf6cfc"
+  },
+  "pegloticase": {
+   "brand": "Krystexxa",
+   "label_date": "2026-11-02",
+   "boxed_warning": "WARNING: ANAPHYLAXIS and INFUSION REACTIONS, G6PD DEFICIENCY ASSOCIATED HEMOLYSIS and METHEMOGLOBINEMIA Anaphylaxis and infusion reactions have been reported to occur during and after administration of KRYSTEXXA. ( 5.1 , 5.2 ) Anaphylaxis may occur with any infusion, and generally manifests within 2 hours of the infusion. However, delayed hypersensitivity reactions have also been reported. ( 5.1 )",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e566303-d93a-4130-b764-25749829aa95"
+  },
+  "pegvaliase": {
+   "brand": "Palynziq",
+   "label_date": "2025-10-03",
+   "boxed_warning": "WARNING: ANAPHYLAXIS Anaphylaxis has been reported after administration of PALYNZIQ and may occur at any time during treatment [see Warnings and Precautions (5.1) ] . Administer the initial dose of PALYNZIQ under the supervision of a healthcare provider equipped to manage anaphylaxis, and closely observe patients for at least 60 minutes following injection. Prior to self-injection, confirm patient",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6dba844a-db02-44f8-8593-ce497ed9406c"
+  },
+  "tenecteplase": {
+   "brand": "TNKase",
+   "label_date": "2025-12-15",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=739a3c53-caf6-40d6-a6af-84ce733a948b"
+  },
+  "alteplase": {
+   "brand": "Activase",
+   "label_date": "2026-11-09",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c669f77c-fa48-478b-a14b-80b20a0139c2"
+  },
+  "nogapendekin alfa inbakicept": {
+   "brand": "ANKTIVA",
+   "label_date": "2026-10-27",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eae31db8-3e7a-d9e0-708d-74419d1b50ff"
+  },
+  "tagraxofusp": {
+   "brand": "Elzonris",
+   "label_date": "2024-12-09",
+   "boxed_warning": "WARNING: CAPILLARY LEAK SYNDROME Capillary Leak Syndrome (CLS) which may be life-threatening or fatal, can occur in patients receiving ELZONRIS. Monitor for signs and symptoms of CLS and take actions as recommended [see Warnings and Precautions ( 5.1 )] . WARNING: CAPILLARY LEAK SYNDROME See full prescribing information for complete boxed warning. Capillary Leak Syndrome (CLS), which may be life-t",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80eb1080-fe20-4af0-b2a5-a67999923fa8"
+  },
+  "ropeginterferon alfa-2b": {
+   "brand": "BESREMi, BESREMi Pen",
+   "label_date": "2026-08-25",
+   "boxed_warning": "WARNING: RISK OF SERIOUS DISORDERS Risk of Serious Disorders: Interferon alfa products may cause or aggravate fatal or life-threatening neuropsychiatric, autoimmune, ischemic, and infectious disorders. Patients should be monitored closely with periodic clinical and laboratory evaluations. Therapy should be withdrawn in patients with persistently severe or worsening signs or symptoms of these condi",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9583405d-53a0-49dc-88eb-5e6384ebabcb"
+  },
+  "lerodalcibep": {
+   "brand": "LEROCHOL",
+   "label_date": "2026-08-12",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=78c511a3-bc29-4e67-84b1-b966d1391cbf"
+  },
+  "onasemnogene abeparvovec": {
+   "brand": "Zolgensma",
+   "label_date": "2026-06-16",
+   "boxed_warning": "WARNING: SERIOUS LIVER INJURY and ACUTE LIVER FAILURE Cases of acute liver failure with fatal outcomes have been reported. Acute serious liver injury and elevated aminotransferases can also occur with ZOLGENSMA [see Warnings and Precautions ( 5.1 )]. Patients with preexisting liver impairment may be at higher risk [see Warnings and Precautions ( 5.1 )]. Prior to infusion, assess liver function of ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=68cd4f06-70e1-40d8-bedb-609ec0afa471"
+  },
+  "voretigene neparvovec": {
+   "brand": "LUXTURNA",
+   "label_date": "2022-05-01",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08313a24-e7ce-457a-bb3f-161bc45517ee"
+  },
+  "etranacogene dezaparvovec": {
+   "brand": "HEMGENIX",
+   "label_date": "2026-05-01",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35b2db65-4c6c-4173-ab56-b2bca69193bd"
+  },
+  "delandistrogene moxeparvovec": {
+   "brand": "ELEVIDYS",
+   "label_date": "2026-11-19",
+   "boxed_warning": "WARNING: ACUTE SERIOUS LIVER INJURY AND ACUTE LIVER FAILURE Acute serious liver injury, including life-threatening and fatal acute liver failure, has occurred with ELEVIDYS [see Warnings and Precautions ( 5.1 )]. Patients with preexisting liver impairment may be at higher risk [see Warnings and Precautions ( 5.1 )]. Prior to infusion, assess liver function by clinical examination and laboratory te",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3525abcd-fbd2-46c5-9706-cffdf2e8a361"
+  },
+  "eladocagene exuparvovec": {
+   "brand": "KEBILIDI",
+   "label_date": "2026-11-24",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d6a6401-c6b5-4f29-af11-67707d249482"
+  },
+  "lunsotogene parvec": {
+   "brand": "OTARMENI",
+   "label_date": "2026-04-27",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7a5e936-ab4a-4609-ac10-96efedc89035"
+  },
+  "rebisufligene etisparvovec": {
+   "brand": "FAYUVI",
+   "label_date": "2026-10-01",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=996fc33a-26d3-4fae-bd0c-a2edd7764539"
+  },
+  "pariglasgene brecaparvovec": {
+   "brand": "GENGLYCOS",
+   "label_date": "2026-11-24",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ef9144f5-10c3-47d9-a7c6-ab5ff11e9bf8"
+  },
+  "betibeglogene autotemcel": {
+   "brand": "Zynteglo",
+   "label_date": "2026-07-21",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86931613-c262-47f5-8202-bc31fa69ad3d"
+  },
+  "lovotibeglogene autotemcel": {
+   "brand": "Lyfgenia",
+   "label_date": "2026-07-21",
+   "boxed_warning": "WARNING: HEMATOLOGIC MALIGNANCY Hematologic malignancy has occurred in patients treated with LYFGENIA. Monitor patients closely for evidence of malignancy through complete blood counts at least every 6 months and through integration site analysis at Months 6, 12, and as warranted [see Warnings and Precautions (5.1) ]. WARNING: HEMATOLOGIC MALIGNANCY See full prescribing information for complete bo",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d1b475e-5781-2bd1-e063-6294a90a7311"
+  },
+  "elivaldogene autotemcel": {
+   "brand": "Skysona",
+   "label_date": "2026-07-21",
+   "boxed_warning": "WARNING: HEMATOLOGIC MALIGNANCY Hematologic malignancies, including life-threatening cases of myelodysplastic syndrome and acute myeloid leukemia, have occurred in patients treated with SKYSONA. Patients have been diagnosed between 14 months and 10 years after SKYSONA administration, and the cancers appear to be related to treatment with SKYSONA. Monitor patients closely for evidence of malignancy",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f189502b-dc44-4289-99a6-cfba36918329"
+  },
+  "etuvetidigene autotemcel": {
+   "brand": "WASKYRA",
+   "label_date": "2026-07-23",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=106880df-7a30-4a0f-9e16-9f20fcc7d138"
+  },
+  "marnetegragene autotemcel": {
+   "brand": "KRESLADI",
+   "label_date": "2026-07-01",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97db9c3c-20c2-4dad-890c-bc821805421f"
+  },
+  "prademagene zamikeracel": {
+   "brand": "ZEVASKYN",
+   "label_date": "2026-03-19",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f8782480-8782-4748-9764-b9ed60979d47"
+  },
+  "nadofaragene firadenovec": {
+   "brand": "ADSTILADRIN",
+   "label_date": "2026-12-21",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ca20ed4-da4f-463c-ac2a-ccd6ab3774fa"
+  },
+  "talimogene laherparepvec": {
+   "brand": "Imlygic",
+   "label_date": "2024-11-29",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=64ffb680-ea8c-42fc-9649-9e8c0eb77ddb"
+  },
+  "vusolimogene oderparepvec": {
+   "brand": "Tudriqev",
+   "label_date": "2026-08-17",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=26627b8d-91ac-4f76-a213-7e25efd024d1"
+  },
+  "zopapogene imadenovec": {
+   "brand": "PAPZIMEOS",
+   "label_date": "2025-08-12",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=103db7f1-8540-4bea-935e-217d69e7aa01"
+  },
+  "axicabtagene ciloleucel": {
+   "brand": "YESCARTA",
+   "label_date": "2026-08-06",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME, NEUROLOGIC TOXICITIES and SECONDARY HEMATOLOGICAL MALIGNANCIES Cytokine Release Syndrome (CRS), including fatal or life-threatening reactions, occurred in patients receiving YESCARTA. Do not administer YESCARTA to patients with active infection or inflammatory disorders. Treat severe or life-threatening CRS with tocilizumab or tocilizumab and corticosteroids [se",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b70606e-b99c-4272-a0f1-b5523cce0c59"
+  },
+  "brexucabtagene autoleucel": {
+   "brand": "TECARTUS",
+   "label_date": "2026-06-16",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME, NEUROLOGIC TOXICITIES, and SECONDARY HEMATOLOGICAL MALIGNANCIES Cytokine Release Syndrome (CRS), including life-threatening reactions, occurred in patients receiving TECARTUS. Do not administer TECARTUS to patients with active infection or inflammatory disorders. Treat severe or life-threatening CRS with tocilizumab or tocilizumab and corticosteroids [see Dosage",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a16108c2-7ca7-45af-965e-54bda4713022"
+  },
+  "obecabtagene autoleucel": {
+   "brand": "AUCATZYL",
+   "label_date": "2026-06-23",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME, NEUROLOGIC TOXICITIES, and SECONDARY HEMATOLOGICAL MALIGNANCIES Cytokine Release Syndrome (CRS) occurred in patients receiving AUCATZYL. Do not administer AUCATZYL to patients with active infection or inflammatory disorders. Prior to administering AUCATZYL, ensure that healthcare providers have immediate access to medications and resuscitative equipment to manag",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4fef6986-b988-45e4-8c20-b14f0ef1f538"
+  },
+  "idecabtagene vicleucel": {
+   "brand": "Abecma",
+   "label_date": "2025-11-25",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME, NEUROLOGIC TOXICITIES, HLH/MAS, PROLONGED CYTOPENIA, AND SECONDARY HEMATOLOGICAL MALIGNANCIES • Cytokine Release Syndrome (CRS), including fatal or life-threatening reactions, occurred in patients following treatment with ABECMA. Do not administer ABECMA to patients with active infection or inflammatory disorders. Treat severe or life-threatening CRS with tocili",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b90c1fe7-f5cc-464e-958a-af36e9c26d7c"
+  },
+  "ciltacabtagene autoleucel": {
+   "brand": "CARVYKTI",
+   "label_date": "2025-10-16",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME, NEUROLOGIC TOXICITIES, HLH/MAS, PROLONGED and RECURRENT CYTOPENIA, and SECONDARY HEMATOLOGICAL MALIGNANCIES Cytokine Release Syndrome (CRS), including fatal or life-threatening reactions, occurred in patients following treatment with CARVYKTI. Do not administer CARVYKTI to patients with active infection or inflammatory disorders. Treat severe or life-threatening",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7d040b91-3fb8-41db-ba7f-60a36f06e2c2"
+  },
+  "afamitresgene autoleucel": {
+   "brand": "TECELRA",
+   "label_date": "2026-07-15",
+   "boxed_warning": "WARNING: CYTOKINE RELEASE SYNDROME Cytokine Release Syndrome (CRS), which may be severe or life-threatening, occurred in patients receiving TECELRA. At the first sign of CRS, immediately evaluate patient for hospitalization and institute treatment with supportive care. Ensure that healthcare providers administering TECELRA have immediate access to medications and resuscitative equipment to manage ",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ab24631f-3364-46e1-8074-7244863bcbab"
+  },
+  "lifileucel": {
+   "brand": "AMTAGVI",
+   "label_date": "2025-10-14",
+   "boxed_warning": "WARNING: TREATMENT-RELATED MORTALITY, PROLONGED SEVERE CYTOPENIA, SEVERE INFECTION, CARDIOPULMONARY and RENAL IMPAIRMENT Monitor patients for prolonged severe cytopenia and monitor for internal organ hemorrhage [see Warnings and Precautions (5.1 , 5.2 , 5.3) ]. Administer filgrastim or a biosimilar product to patients beginning Day 1 after AMTAGVI and continuing daily until the absolute neutrophil",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4121bd3f-2d6e-3bdd-e063-6294a90a3088"
+  },
+  "sipuleucel-T": {
+   "brand": "PROVENGE",
+   "label_date": "2025-10-03",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8309b497-5d4e-4408-ac0c-2452c11c8a35"
+  },
+  "remestemcel-L": {
+   "brand": "RYONCIL",
+   "label_date": "2025-09-11",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4e0918f-7444-4694-adeb-d38d98345659"
+  },
+  "donislecel": {
+   "brand": "LANTIDRA",
+   "label_date": "2026-01-13",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24610d9f-0c5a-4f55-93b3-d456300bfd5d"
+  },
+  "revakinagene taroretcel": {
+   "brand": "ENCELTO",
+   "label_date": "2026-08-26",
+   "boxed_warning": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ae9482a-b478-4e21-9166-b5fd52d3ef9c"
+  }
+ }
+}

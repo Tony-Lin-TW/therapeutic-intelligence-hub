@@ -1,0 +1,29 @@
+{
+ "steps": {
+  "guidelines": {
+   "last_result": "154 diseases, 1597 publications",
+   "last_success": "2026-12-25 16:14 UTC"
+  },
+  "trials": {
+   "last_result": "154 diseases",
+   "last_success": "2026-12-25 16:15 UTC"
+  },
+  "labels": {
+   "last_result": "427 of 469 drugs have a US label on file",
+   "last_success": "2026-12-25 16:18 UTC"
+  },
+  "approvals": {
+   "last_result": "35 actions in the last 60 days, 35 kept",
+   "last_success": "2026-12-25 16:18 UTC"
+  },
+  "review": {
+   "last_result": "27 diseases to review",
+   "last_success": "2026-12-25 16:18 UTC"
+  },
+  "exports": {
+   "last_result": "knowledge.db and knowledge.jsonl",
+   "last_success": "2026-12-25 16:18 UTC"
+  }
+ },
+ "generated_at": "2026-12-25 16:18 UTC"
+}

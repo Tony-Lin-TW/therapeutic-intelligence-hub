@@ -1,0 +1,396 @@
+{
+ "generated_at": "2026-12-25 16:18 UTC",
+ "items": [
+  {
+   "disease_id": "heart-failure",
+   "name": "Heart failure",
+   "file": "data_seed/diseases/cardiovascular.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "3 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42822640/",
+      "https://pubmed.ncbi.nlm.nih.gov/42702264/",
+      "https://pubmed.ncbi.nlm.nih.gov/42720139/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "cirrhosis",
+   "name": "Cirrhosis and complications",
+   "file": "data_seed/diseases/gi_hepatology.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42788918/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "ra",
+   "name": "Rheumatoid arthritis",
+   "file": "data_seed/diseases/immunology.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "2 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42767235/",
+      "https://pubmed.ncbi.nlm.nih.gov/42507767/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "sle",
+   "name": "Systemic lupus erythematosus and lupus nephritis",
+   "file": "data_seed/diseases/immunology.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/43020872/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "hiv",
+   "name": "HIV infection",
+   "file": "data_seed/diseases/infectious_disease.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "2 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42847908/",
+      "https://pubmed.ncbi.nlm.nih.gov/42720139/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "viral-hepatitis",
+   "name": "Hepatitis B, C and D",
+   "file": "data_seed/diseases/infectious_disease.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "3 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42847908/",
+      "https://pubmed.ncbi.nlm.nih.gov/42744736/",
+      "https://pubmed.ncbi.nlm.nih.gov/42489254/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "sepsis",
+   "name": "Sepsis and septic shock",
+   "file": "data_seed/diseases/infectious_disease.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "2 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/43173536/",
+      "https://pubmed.ncbi.nlm.nih.gov/42822214/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "tb",
+   "name": "Tuberculosis",
+   "file": "data_seed/diseases/infectious_disease.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/43003221/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "obesity",
+   "name": "Obesity",
+   "file": "data_seed/diseases/metabolic_endocrine.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42630042/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "menopause",
+   "name": "Menopause symptoms",
+   "file": "data_seed/diseases/metabolic_endocrine.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/43049482/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "oa-cartilage",
+   "name": "Osteoarthritis and cartilage defects",
+   "file": "data_seed/diseases/musculoskeletal.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42031224/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "epilepsy",
+   "name": "Epilepsy",
+   "file": "data_seed/diseases/neuroscience.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42929804/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "depression-bipolar",
+   "name": "Major depression and bipolar disorder",
+   "file": "data_seed/diseases/neuroscience.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42976995/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "breast-hr",
+   "name": "HR-positive, HER2-negative breast cancer",
+   "file": "data_seed/diseases/oncology/breast.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "2 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/43085660/",
+      "https://pubmed.ncbi.nlm.nih.gov/42823579/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "breast-her2",
+   "name": "HER2-positive breast cancer",
+   "file": "data_seed/diseases/oncology/breast.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "2 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/43085660/",
+      "https://pubmed.ncbi.nlm.nih.gov/42823579/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "breast-tnbc",
+   "name": "Triple-negative breast cancer",
+   "file": "data_seed/diseases/oncology/breast.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "2 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/43085660/",
+      "https://pubmed.ncbi.nlm.nih.gov/42823579/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "breast-local",
+   "name": "Breast cancer, local treatment and special situations",
+   "file": "data_seed/diseases/oncology/breast.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/43085660/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "hcc",
+   "name": "Hepatocellular carcinoma",
+   "file": "data_seed/diseases/oncology/gi.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "2 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/43135942/",
+      "https://pubmed.ncbi.nlm.nih.gov/42820904/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "prostate-local",
+   "name": "Prostate cancer, localized and biochemical recurrence",
+   "file": "data_seed/diseases/oncology/gu.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42817232/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "prostate-adv",
+   "name": "Prostate cancer, metastatic",
+   "file": "data_seed/diseases/oncology/gu.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42817232/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "urothelial",
+   "name": "Urothelial and bladder cancer",
+   "file": "data_seed/diseases/oncology/gu.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42689553/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "rcc",
+   "name": "Renal cell carcinoma",
+   "file": "data_seed/diseases/oncology/gu.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42120219/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "endometrial",
+   "name": "Endometrial cancer",
+   "file": "data_seed/diseases/oncology/gyn.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42813730/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "myeloma",
+   "name": "Multiple myeloma",
+   "file": "data_seed/diseases/oncology/heme.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42814948/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "nsclc-early",
+   "name": "NSCLC, early and locally advanced",
+   "file": "data_seed/diseases/oncology/thoracic.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "2 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42844226/",
+      "https://pubmed.ncbi.nlm.nih.gov/41708470/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "nsclc-met",
+   "name": "NSCLC, metastatic",
+   "file": "data_seed/diseases/oncology/thoracic.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "2 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42844226/",
+      "https://pubmed.ncbi.nlm.nih.gov/41708470/"
+     ]
+    }
+   ]
+  },
+  {
+   "disease_id": "asthma",
+   "name": "Asthma",
+   "file": "data_seed/diseases/respiratory.yaml",
+   "reasons": [
+    {
+     "type": "guideline",
+     "text": "1 newer guideline publication(s)",
+     "links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42974958/"
+     ]
+    }
+   ]
+  }
+ ]
+}

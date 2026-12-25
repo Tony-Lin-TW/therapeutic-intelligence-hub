@@ -1,0 +1,355 @@
+{
+ "generated_at": "2026-12-25 16:18 UTC",
+ "items": [
+  {
+   "date": "2026-12-17",
+   "brand": "Xofluza",
+   "generic": "baloxavir marboxil",
+   "kind": "New or changed use",
+   "sponsor": "Genentech Inc",
+   "application": "NDA210854",
+   "submission": "SUPPL-27",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210854"
+  },
+  {
+   "date": "2026-12-17",
+   "brand": "Zepbound",
+   "generic": "tirzepatide",
+   "kind": "New or changed use",
+   "sponsor": "Eli Lilly And Co",
+   "application": "NDA217806",
+   "submission": "SUPPL-48",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217806"
+  },
+  {
+   "date": "2026-12-17",
+   "brand": "Darzalex Faspro",
+   "generic": "daratumumab and hyaluronidase-fihj",
+   "kind": "New or changed use",
+   "sponsor": "Janssen Biotech",
+   "application": "BLA761145",
+   "submission": "SUPPL-40",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761145"
+  },
+  {
+   "date": "2026-12-14",
+   "brand": "Khondaya",
+   "generic": "ianalumab-bdux",
+   "kind": "New approval",
+   "sponsor": "Novartis Pharms Corp",
+   "application": "BLA761479",
+   "submission": "ORIG-1",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479"
+  },
+  {
+   "date": "2026-12-11",
+   "brand": "Kindosys",
+   "generic": "sodium dichloroacetate",
+   "kind": "New approval",
+   "sponsor": "Saol International Development Limited",
+   "application": "NDA218679",
+   "submission": "ORIG-1",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218679"
+  },
+  {
+   "date": "2026-12-11",
+   "brand": "Pombiliti",
+   "generic": "cipaglucosidase alfa-atga",
+   "kind": "New or changed use",
+   "sponsor": "Amicus Therap Us",
+   "application": "BLA761204",
+   "submission": "SUPPL-15",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761204"
+  },
+  {
+   "date": "2026-12-11",
+   "brand": "Erzofri",
+   "generic": "paliperidone palmitate",
+   "kind": "New or changed use",
+   "sponsor": "Luye Innomind Pharma",
+   "application": "NDA216352",
+   "submission": "SUPPL-2",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216352"
+  },
+  {
+   "date": "2026-12-11",
+   "brand": "Foundayo",
+   "generic": "orforglipron calcium",
+   "kind": "New or changed use",
+   "sponsor": "Eli Lilly And Co",
+   "application": "NDA220934",
+   "submission": "SUPPL-2",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220934"
+  },
+  {
+   "date": "2026-12-11",
+   "brand": "Opfolda",
+   "generic": "miglustat",
+   "kind": "New or changed use",
+   "sponsor": "Amicus Therap Us",
+   "application": "NDA215211",
+   "submission": "SUPPL-6",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215211"
+  },
+  {
+   "date": "2026-12-10",
+   "brand": "Anzupgo",
+   "generic": "delgocitinib",
+   "kind": "New or changed use",
+   "sponsor": "Leo Pharma As",
+   "application": "NDA219155",
+   "submission": "SUPPL-3",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219155"
+  },
+  {
+   "date": "2026-12-10",
+   "brand": "Venclexta",
+   "generic": "venetoclax",
+   "kind": "New or changed use",
+   "sponsor": "Abbvie",
+   "application": "NDA208573",
+   "submission": "SUPPL-33",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208573"
+  },
+  {
+   "date": "2026-12-10",
+   "brand": "Tecvayli",
+   "generic": "teclistamab-cqyv",
+   "kind": "New or changed use",
+   "sponsor": "Janssen Biotech",
+   "application": "BLA761291",
+   "submission": "SUPPL-19",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761291"
+  },
+  {
+   "date": "2026-12-10",
+   "brand": "Talvey",
+   "generic": "talquetamab-tgvs",
+   "kind": "New or changed use",
+   "sponsor": "Janssen Biotech",
+   "application": "BLA761342",
+   "submission": "SUPPL-22",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761342"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Gomosdi",
+   "generic": "golimumab-akft",
+   "kind": "New approval",
+   "sponsor": "Alvotech Usa Inc",
+   "application": "BLA761462",
+   "submission": "ORIG-1",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761462"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Gomosdi Vici",
+   "generic": "golimumab-akft",
+   "kind": "New approval",
+   "sponsor": "Alvotech Usa Inc",
+   "application": "BLA761461",
+   "submission": "ORIG-1",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761461"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Sybdensi",
+   "generic": "denosumab-bcfi",
+   "kind": "New approval",
+   "sponsor": "Dr Reddys Labs Sa",
+   "application": "BLA761471",
+   "submission": "ORIG-1",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761471"
+  },
+  {
+   "date": "2026-12-04",
+   "brand": "Gazyva",
+   "generic": "obinutuzumab",
+   "kind": "New or changed use",
+   "sponsor": "Genentech",
+   "application": "BLA125486",
+   "submission": "SUPPL-42",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125486"
+  },
+  {
+   "date": "2026-12-03",
+   "brand": "Jyelei",
+   "generic": "aflibercept-cyyn",
+   "kind": "New approval",
+   "sponsor": "Alvotech Usa Inc",
+   "application": "BLA761435",
+   "submission": "ORIG-1",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761435"
+  },
+  {
+   "date": "2026-12-02",
+   "brand": "Ozempic",
+   "generic": "semaglutide",
+   "kind": "New or changed use",
+   "sponsor": "Novo",
+   "application": "NDA213051",
+   "submission": "SUPPL-32",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213051"
+  },
+  {
+   "date": "2026-11-25",
+   "brand": "Sertraline Hydrochloride",
+   "generic": "sertraline hydrochloride",
+   "kind": "New or changed use",
+   "sponsor": "Almatica",
+   "application": "NDA215133",
+   "submission": "SUPPL-3",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215133"
+  },
+  {
+   "date": "2026-11-23",
+   "brand": "Rinvoq",
+   "generic": "upadacitinib",
+   "kind": "New or changed use",
+   "sponsor": "Abbvie",
+   "application": "NDA211675",
+   "submission": "SUPPL-32",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211675"
+  },
+  {
+   "date": "2026-11-20",
+   "brand": "Sogroya",
+   "generic": "somapacitan-beco",
+   "kind": "New or changed use",
+   "sponsor": "Novo Nordisk Inc",
+   "application": "BLA761156",
+   "submission": "SUPPL-17",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761156"
+  },
+  {
+   "date": "2026-11-20",
+   "brand": "Sogroya",
+   "generic": "somapacitan-beco",
+   "kind": "New or changed use",
+   "sponsor": "Novo Nordisk Inc",
+   "application": "BLA761156",
+   "submission": "SUPPL-16",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761156"
+  },
+  {
+   "date": "2026-11-16",
+   "brand": "Apretude",
+   "generic": "cabotegravir",
+   "kind": "New or changed use",
+   "sponsor": "Viiv Hlthcare",
+   "application": "NDA215499",
+   "submission": "SUPPL-10",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215499"
+  },
+  {
+   "date": "2026-11-16",
+   "brand": "Cosentyx",
+   "generic": "secukinumab",
+   "kind": "New or changed use",
+   "sponsor": "Novartis Pharms Corp",
+   "application": "BLA125504",
+   "submission": "SUPPL-101",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125504"
+  },
+  {
+   "date": "2026-11-13",
+   "brand": "Imfinzi",
+   "generic": "durvalumab",
+   "kind": "New or changed use",
+   "sponsor": "Astrazeneca Uk Ltd",
+   "application": "BLA761069",
+   "submission": "SUPPL-59",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761069"
+  },
+  {
+   "date": "2026-11-13",
+   "brand": "Klygefa",
+   "generic": "gefurulimab-gaks",
+   "kind": "New approval",
+   "sponsor": "Alexion Pharm",
+   "application": "BLA761488",
+   "submission": "ORIG-1",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761488"
+  },
+  {
+   "date": "2026-11-13",
+   "brand": "Igalmi",
+   "generic": "dexmedetomidine hydrochloride",
+   "kind": "New or changed use",
+   "sponsor": "Teva",
+   "application": "NDA215390",
+   "submission": "SUPPL-3",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215390"
+  },
+  {
+   "date": "2026-11-13",
+   "brand": "Gazyva",
+   "generic": "obinutuzumab",
+   "kind": "New or changed use",
+   "sponsor": "Genentech",
+   "application": "BLA125486",
+   "submission": "SUPPL-44",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125486"
+  },
+  {
+   "date": "2026-11-12",
+   "brand": "Pebrilzo",
+   "generic": "pertuzumab",
+   "kind": "New approval",
+   "sponsor": "Biocon Biologics Inc",
+   "application": "BLA761501",
+   "submission": "ORIG-1",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761501"
+  },
+  {
+   "date": "2026-11-10",
+   "brand": "Mezofy",
+   "generic": "aripiprazole",
+   "kind": "New or changed use",
+   "sponsor": "Cmg Pharm Co Ltd",
+   "application": "NDA211448",
+   "submission": "SUPPL-1",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211448"
+  },
+  {
+   "date": "2026-11-05",
+   "brand": "Rybrevant Faspro",
+   "generic": "amivantamab and hyaluronidase-lpuj",
+   "kind": "New or changed use",
+   "sponsor": "Janssen Biotech",
+   "application": "BLA761433",
+   "submission": "SUPPL-2",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761433"
+  },
+  {
+   "date": "2026-10-29",
+   "brand": "Ilumya",
+   "generic": "tildrakizumab-asmn",
+   "kind": "New or changed use",
+   "sponsor": "Sun Pharma Global",
+   "application": "BLA761067",
+   "submission": "SUPPL-31",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761067"
+  },
+  {
+   "date": "2026-10-26",
+   "brand": "Talzenna",
+   "generic": "talazoparib tosylate",
+   "kind": "New or changed use",
+   "sponsor": "Pfizer",
+   "application": "NDA217439",
+   "submission": "SUPPL-4",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217439"
+  },
+  {
+   "date": "2026-10-26",
+   "brand": "Talzenna",
+   "generic": "talazoparib tosylate",
+   "kind": "New or changed use",
+   "sponsor": "Pfizer",
+   "application": "NDA211651",
+   "submission": "SUPPL-14",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211651"
+  }
+ ]
+}
